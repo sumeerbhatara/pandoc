@@ -1,0 +1,14 @@
+\frametitle{Animation}
+\begin{itemize}[<+->]
+\tightlist
+\item
+  First step
+\item
+  Second step
+\item
+  Third step
+\end{itemize}
+
+\pause
+
+You can also include pauses with \texttt{.\ .\ .}

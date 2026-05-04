@@ -1,0 +1,459 @@
+---
+title: "SRIR256-V2 datasheet"
+author: "Sumeer Bhatara"
+date: "12/01/2022"
+classoption: twoside,symmetric
+output: 
+  bookdown::pdf_document2:
+    citation_package: biblatex
+    toc: false
+    toc_depth: 2
+    fig_caption: yes
+    keep_tex: yes
+    latex_engine: lualatex
+header-includes:
+    \makeatletter
+    \edef\mytitle{\@title}
+    \makeatother
+    \usepackage{hyperref}
+
+    \hypersetup{
+        colorlinks=true,
+        linkcolor=blue,
+        filecolor=magenta,      
+        urlcolor=cyan,
+        pdftitle={SRIR256-V2 Datasheet},
+        pdfauthor={Steradian Semi}
+    }
+
+    \geometry{
+        letterpaper,
+        headheight=14pt,
+        left=1in,
+        right=1in,
+        top=1in,
+        bottom=1in,
+        centering,
+    }
+    
+
+    \usepackage{caption}
+    \captionsetup{font={small,sf},labelfont=bf,textfont=sf,labelformat={default},figurename={Fig.},tablename={Table},justification=raggedright}
+    
+    \usepackage{setspace}
+    \onehalfspacing
+
+    \makeatletter
+    \usepackage{fancyhdr}
+    \fancyhf{}
+    \pagestyle{fancy}
+
+    \fancypagestyle{normal}{
+        \fancyhf{}
+        \fancyfoot[RO, RE]{\small{\thepage}}
+        \fancyhead[LE, RO]{\small{\mytitle}}
+        \renewcommand{\headrulewidth}{0.4pt}
+        \renewcommand{\footrulewidth}{0.6pt}
+        \fancyfoot[CO,CE]{{~\\ \footnotesize Copyright \textcopyright\ 2021 
+                           Steradian Semiconductors Pvt. Ltd.}}
+    }
+
+    \fancypagestyle{plain}{
+        \fancyhf{}
+        \fancyfoot[R]{\small{\thepage}}
+        \renewcommand{\headrulewidth}{0pt}
+        \renewcommand{\footrulewidth}{0.6pt}
+        \fancyfoot[CO,CE]{{~\\ \footnotesize Copyright \textcopyright\ 2021,
+                           Steradian Semiconductors Pvt. Ltd.}}
+    }
+    \usepackage{titlesec}
+
+    \providecommand{\@maketitle}{}
+    \renewcommand{\@maketitle}{
+        \begin{titlepage}
+            \vspace*{15em}
+            \textcolor{blue!60}{{\sffamily\Huge\textbf{4D Imaging Radar Module\\[1em]SRIR256-V2}}}\\[2em]
+
+            \sffamily{
+                DATASHEET\\[0.5em]
+                STERADIAN SEMICONDUCTORS PVT LTD\\[0.5em]
+                RELEASE 0.94}\\
+
+        \end{titlepage}
+        
+        \clearpage
+        \pagenumbering{roman}
+        \tableofcontents
+        \listoffigures
+        \listoftables
+        \clearpage
+        \pagenumbering{arabic}
+        \pagestyle{normal}
+    }
+
+    \makeatother
+
+    \newcommand{\midsepremove}{\aboverulesep = 0mm \belowrulesep = 0mm}
+    \midsepremove
+    \newcommand{\midsepdefault}{\aboverulesep = 0.605mm \belowrulesep = 0.984mm}
+    \midsepdefault
+
+    \usepackage{float}
+    \floatplacement{figure}{H}
+ 
+#mainfont: "Arial Narrow"
+#sansfont: Calibri
+linestretch: 1.5
+numbersections: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+
+```{r, message = FALSE, echo = FALSE}
+library(tibble)
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+library(dplyr)
+
+df <- tribble(~Version, ~Date,        ~Description,
+              0.8,      "2019-01-19", "Draft for restricted external distribution",
+              0.9,      "2019-06-08", "Mechanical & Interface information added",
+              0.91,     "2019-06-10", "Updated the format of the point cloud and cluster list",
+              0.92,     "2019-06-12", "Added the radial distance to the point list",
+              0.93,     "2019-08-21", "Updated the FOV numbers for USRR and added LRR mode",
+              0.94,     "2019-11-24", "Radar Chipset changed from 4410 to 4414\n
+                                       Changed the images to unit V2\n
+                                       Changed Block Diagram\n
+                                       Changed the Ramp to Ramp and Max Doppler Values\n
+                                       Changed the Processor from FPGA to Jetson Xavier"
+             ) %>%
+  dplyr::mutate(
+    dplyr::across(Version, as.double),
+    dplyr::across(Date, as.Date),
+  )
+df$Date <- format(as.Date(df$Date), "%d %b %Y")
+kable(df, booktabs = T,longtable = T,align=c("l","l","l"), 
+      caption="Revision history") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 8,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1cm")%>%
+  column_spec(2, width = "1.8cm")%>%
+  column_spec(3, width = "7cm")%>%
+  row_spec(0, background = "lightgray")
+```
+\pagestyle{normal}
+
+# Introduction
+
+SRIR256-V2 is a Real time 4D Imaging Radar System. This Radar system is based on
+SVR4414 High Performance CMOS Radar Transceiver Integrated Circuit from
+Steradian Semiconductors. SRIR256-V2 achieves some of the best-in-class spatial
+resolutions by cascading 4 SVR4414 Transceivers each having 4 Independent
+Transmit and 4 Independent Receive channels in a Multi-Input Multi-Output
+Configuration (MIMO). This arrangement of 16 Transmit and 16 Receiver
+Combination produces 256 Virtual channels which is used to sample both
+Horizontal and Vertical space ahead.
+
+SRIR256-V2 for LRR mode can combine up to 3 Independent Transmit Channels in
+phase to maximize the power in the bore-sight direction. This helps detect the
+targets beyond 200m for long range applications. Future revisions of the RF card
+will be able to combine up-to 8 Transmit channels to get un-precedented long
+range detectability.
+
+SRIR256-V2 is equipped with state-of-the-art distributed Object Tracking
+Algorithms based on Non-linear Kalman Filters and Data Association. This allows
+the Radar System to track independent moving objects.
+
+Radar Data from multiple Transceivers is sent to an Integrated Graphics
+Processing Unit (GPU Processor) which does all the Radar Signal Processing steps
+namely: Data De-Compression, data Un-packing, RF Calibrations, Range-Doppler
+Processing, Constant False Alarm Rate Detection, Doppler MIMO De-modulation,
+Angle of Arrival Calculations in both Azimuth and Elevation, Clustering,
+Measurement-Track Association, Objects Tracking and Optional Object
+Classification.
+
+Some of the key aspects of the Radar System are highlighted below:
+
+   * Single Radar for Multiple Range Modes
+   * USRR (4GHz), SRR (2GHz), MRR (1GHz) and LRR (250MHz)
+   * Single Radar can be operated in 76-81 GHz
+   * Real time Point-Cloud Output
+   * Based on Renesas/Steradian SVR4414 High Performance CMOS Radar IC.
+   * Mapping of both Stationary and Independent moving targets.
+   * 256 Aggregate MIMO channels, 16 Transmit and 16 Receive channels.
+   * Custom Development possibility for Azimuth & Elevation Resolution
+   * Azimuth and Elevation Scanning
+   * Compact Size of 15.0cm $\times$ 10.6cm $\times$ 4.2cm
+
+# Functional Diagram
+
+Figure \@ref(fig:functionalDiagram) shows the internal Architecture of SRIR256-V2.
+This is an Edge based Architecture wherein the Multiple Radar Transceivers and
+Processor are all integrated along with Antennas. Data from all 4 Transceivers
+are sent to the Processor using MIPI CSI2 interface. Processor also controls the
+RF Transceivers using SPI interface. Future revisions of the RF board may
+arrange the 32 antennas in optimal ways to achieve advanced features such as 
+$\sim0.5^\circ$ separability in both Azimuth and Elevation planes.
+
+```{r functionalDiagram, out.width="\\linewidth", include=TRUE, fig.align="center", fig.cap=c("SRIR256-V2 functional block diagram"), echo=FALSE}
+knitr::include_graphics("./images/FunctionalDiagram.pdf")
+```
+
+# Applications
+
+SRIR256-V2 enables several applications due to the intrinsic modularity of the
+Radar System. Various combinations of features can be realized to meet specific
+applications. For example, for Security applications over short distances, it
+can be operated in USRR mode giving highest spatial resolutions over short
+distances. Some of the intended applications are
+
+   * Autonomous Vehicles: 4D mapping
+   * Airport Apron Sensing and Apron Management
+   * Advanced Driver Assistance Systems
+   * Collision Avoidance for Drones
+   * Security and Surveillance
+
+# Specifications
+
+## Field of View
+
+SRIR256-V2 Antenna elements (32 antennas = 16 Transmit and 16 Receive) are
+designed to cover the below Field of View values. However, the SNR will drop as
+you go away from the bore-sight due to the antenna pattern. Therefore, it is
+expected that to detect towards the end of the FoV, the target has to be
+brought closer or the target must have higher RCS.
+
+```{r echo=FALSE, message=FALSE}
+library(tibble)
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+library(dplyr)
+
+df <- tribble(~Parameter,                    ~Value,   ~Units, ~Notes,
+              "Antenna Element - Azimuth",   "$\\pm 65$", "Degrees", "",
+              "Antenna Element - Elevation", "$\\pm 15$", "Degrees", "",
+             ) %>%
+  dplyr::mutate(
+    dplyr::across(Parameter, as.character),
+    dplyr::across(Value, as.character),
+  )
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Field of view") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "3.6cm")%>%
+  column_spec(2, width = "0.84cm")%>%
+  column_spec(3, width = "1.08cm")%>%
+  column_spec(4, width = "3.6cm")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+## Sensor Parameters
+
+Sensor performance will vary with the software version. Check the software version for supported performance.
+
+```{r echo=FALSE, message=FALSE}
+library(tibble)
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+library(dplyr)
+
+df <- tribble(~Parameter,                             ~Value,   ~Units, ~Notes, ~Comments,
+              "Maximum Detection Range (bore sight)", linebreak(c("250\n150\n74\n36")), 
+                                                      linebreak(c("meter\nmeter\nmeter\nmeter")), 
+                                                      linebreak(c("LRR (250MHz)\nMRR (1GHz)\nSRR (2GHz)\nUSRR (4 GHz)")), 
+                                                      "LRR and MRR modes will be available in a future software revision",
+              "Range Resolution",                     linebreak(c("0.60\n0.15\n0.075\n0.0375")), 
+                                                      linebreak(c("meter\nmeter\nmeter\nmeter")), 
+                                                      linebreak(c("LRR\nMRR\nSRR\nUSRR")), "",
+              "Maximum Doppler",                      "$\\pm65$",             "m/s",         "At 79GHz center frequency", "",
+              "Doppler Resolution",                   "0.31",                 "m/s",         "At 79GHz center frequency", "",
+              "Azimuth Angle resolution",             "1.2",                  "Degrees",     "At bore-sight (3dB BW of Az-DBF)", "",
+              "Elevation Angle resolution",           "6.5",                  "Degrees",     "At bore-sight (3dB BW of El-DBF)", "",
+              "Azimuth Accuracy",                     "0.1",                  "Degrees",     "1 sigma at 35dB detection SNR", "",
+              "Elevation Accuracy",                   "0.25",                 "Degrees",     "1 sigma at 35dB detection SNR", "",
+             )
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l", "l"),escape = FALSE,
+      caption="Sensor Parameters(1)") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1.5in")%>%
+  column_spec(2, width = "0.5in")%>%
+  column_spec(3, width = "0.5in")%>%
+  column_spec(4, width = "1.5in")%>%
+  column_spec(5, width = "1in")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+```{r, echo = FALSE, message = FALSE}
+df <- tribble(~Parameter,                             ~Value,   ~Units, ~Notes,
+              "Carrier Frequency",                    "76-81",  "GHz",  "",
+              "Type of Modulation",                   "FMCW",   "", "",
+              "Receive Beamforming",                  "Yes",    "Always", "",
+              "Transmit/Analog Beamforming",          "Yes",    "In LRR mode", "",
+              "Number of Transmit Antennas",          "16",     "", "",
+              "Number of Receive Antennas",           "16",     "", "",
+              "Maximum EIRP",                         "32",     "dBm", "TX port power (13) + 3 ABF gain (9.5) + Antenna Element Gain (9.5)",
+              "Maximum ADC Sampling Rate",            "112.5",  "MHz", "")
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Sensor Parameters(2)") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1.5in")%>%
+  column_spec(2, width = "0.5in")%>%
+  column_spec(3, width = "0.5in")%>%
+  column_spec(4, width = "1.5in")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+## Measurement Parameters
+
+Measurement point parameters that will be estimated by the Radar are given in
+Table \@ref(tab:PointCloudAttributeList) and Table 
+\@ref(tab:ClusterAttributeList). All features may not be supported in software.
+Check the software version for supported parameters
+
+```{r, PointCloudAttributeList, echo = FALSE, message = FALSE}
+df <- tribble(~"Attributes for point list", ~Units,
+      "Flag",                              "Valid/Clutter",
+      "Object Index",                      "",
+      "Radial distance",                   "m",
+      "Distance $x$",                      "m",
+      "Distance $y$",                      "m",
+      "Distance $z$",                      "m",
+      "Radial velocity",                   "m/s",
+      "Signal to Noise ratio",             "dB",
+      "Radar cross section",               "$\\mathrm{dBm}^2$",
+      "Cluster ID",                        "[0..N]",)  
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Pointcloud attribute list") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "3.6cm")%>%
+  column_spec(2, width = "1.5cm")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+```{r, ClusterAttributeList, echo = FALSE, message = FALSE}
+df <- tribble(~"Attributes for cluster",   ~Units,
+      "Object Index",                      "",
+      "Length",                            "m",
+      "Width",                             "m",
+      "Height",                            "m",
+      "Position $x$",                      "m",
+      "Position $y$",                      "m",
+      "Position $z$",                      "m",
+      "Yaw Angle",                         "rad",
+      "Yaw Rate",                          "rad/s",
+      "Velocity $x$",                      "m/s",              
+      "Velocity $y$",                      "m/s",              
+      "Velocity $z$",                      "m/s",              
+      "Acceleration $x$",                  "$\\mathrm{m/s^2}$",            
+      "Acceleration $y$",                  "$\\mathrm{m/s^2}$",            
+      "Acceleration $z$",                  "$\\mathrm{m/s^2}$",            
+      "RCS",                               "$\\mathrm{dBm}^2$",
+      "Vehicle Class",                     "")  
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Cluster attribute list") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "3.6cm")%>%
+  column_spec(2, width = "1.5cm")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+## Output and interface
+
+```{r, echo = FALSE, message = FALSE}
+df <- tribble(~Parameter,   ~Value, ~Units, ~Notes,
+      "Output format",      "Point cloud and tracks", "", "",
+      "Processor",          "Nvidia Jetson Xavier NX", "", "",
+      "Data Interface",     "Ethernet/RS485", "", "",
+      "Measurement points", "512", "", "",
+      "Measurement cycle time","56", "ms", "",
+      "Cycle time error",      "2", "ms", "",
+      )  
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Output and interface") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1.5in")%>%
+  column_spec(2, width = "1.0in")%>%
+  column_spec(3, width = "0.5in")%>%
+  column_spec(4, width = "1.5in")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+## Power Consumption
+
+```{r, PowerConsumption, echo = FALSE, message = FALSE}
+df <- tribble(~Parameter,   ~Value, ~Units, ~Notes,
+      "Input Supply Voltage",      "12", "V", "12V/4A supply recommended",
+      "Operating power",          "24", "W", "At 18 fps",
+      )  
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Power consumption") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1.5in")%>%
+  column_spec(2, width = "0.5in")%>%
+  column_spec(3, width = "0.5in")%>%
+  column_spec(4, width = "1.5in")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+## Operating Temperature
+
+```{r, OperatingRange, echo = FALSE, message = FALSE}
+df <- tribble(~Parameter,   ~Value, ~Units, ~Notes,
+      "Operating Range",      "-40 to 65", "$^\\circ C$", "",
+      )  
+kable(df, booktabs = T,longtable = T,align=c("l","c","c","l"),escape = FALSE,
+      caption="Operating temperature") %>%
+kable_styling(latex_options = c("repeat_header", "striped"),
+              bootstrap_options = "bordered",font_size = 9,full_width = F,
+              stripe_color = "gray!6") %>%
+  column_spec(1, width = "1.5in")%>%
+  column_spec(2, width = "0.5in")%>%
+  column_spec(3, width = "0.5in")%>%
+  column_spec(4, width = "1.5in")%>%
+  row_spec(0, bold = F, color = "black", background = "lightgray")
+```
+
+## Mechanical
+
+```{r mechanicalDiagram, out.width="\\linewidth", include=TRUE, fig.align="center", fig.cap=c("Mechanical diagram"), echo=FALSE}
+knitr::include_graphics("./images/MechanicalDiagram.pdf")
+```
+
+# Disclaimer
+
+1. All the specifications mentioned are measured or estimated based on standard
+   design practice and should not be considered as guaranteed.  Specification
+   are subject to change without notice.
+2. FCC (or applicable governing-body) Notice: This radar unit is designed to
+   allow product developers to evaluate electronic components, circuitry, or
+   software associated with the radar unit to determine whether to incorporate
+   such items in a finished product and software developers to write software
+   applications for use with the end-product. This radar unit is not a finished
+   product and when assembled may not be resold or otherwise marketed unless all
+   required equipment authorizations from governing body are first obtained.
+   Operation is subject to the condition that this product does not cause
+   harmful interference to licensed radio stations and that this product accept
+   harmful interference. The operator of the Radar unit must operate under the
+   authority of an FCC (or applicable governing-body) license holder or must
+   secure an experimental authorization.
+
+

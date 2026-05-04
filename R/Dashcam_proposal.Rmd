@@ -1,0 +1,111 @@
+---
+title: "Smart 4K Dash Camera Solution for Automotive Tier-I"
+subtitle: "High-Performance, AI-Enabled, Modular Camera Platform"
+author: "SP"
+date: "23 Jul 2025"
+output:
+  beamer_presentation:
+    theme: CambridgeUS
+    latex_engine: lualatex
+    fonttheme: professionalfonts
+  ioslides_presentation: default
+  slidy_presentation: default
+monofont: "JetBrains Mono NL"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## **Introduction**
+- Overview of proposed solution: A scalable, AI-enabled dashcam platform.
+- Highlights:
+  - Ultra HD video recording
+  - AI-assisted safety features
+  - Modular SoC and camera options for flexible design
+
+---
+
+## **Key Features**
+- **4K 60 FPS Video Recording** with audio (hardware-accelerated)
+- **Inbuilt ISP** for high-quality day/night imaging
+- **Emergency Recording** using accelerometer and audio event triggers
+- **AI Safety Features:**
+  - Sentry/Parking Mode
+  - Forward Collision Warning
+  - Lane Departure Warning
+
+---
+
+## **System Architecture Overview**
+- SoC
+- Camera module
+- Audio capture
+- AI accelerator
+- Storage (uSD card)
+- Connectivity (optional modules: Wi-Fi, LTE)
+
+---
+
+## **SoC Options Overview**
+\fontsize{8}{9}\selectfont
+| SoC   | CPU   | Video Encode | AI Perf | Camera IF | Temp Range | Ideal For |
+|-------|-------|---------------|----------|------------|-------------|------------|
+| RK3588 | 4x A76 | 8K@60 H.264/H.265 | 6 TOPS | 4x MIPI-CSI | -40 to 85°C | High-end, multi-channel dashcam |
+| i.MX 8M Plus | 4x A53 + DSP | 1080p@60 | 2.25 TOPS | 2x MIPI-CSI | -40 to 105°C | Mid-range, dual-channel camera |
+| RZ/V2L | 2x A55 + M33 | 1080p@30 | DRP-AI | 1x MIPI-CSI | -40 to 105°C | Low-power, single-channel camera |
+
+---
+
+## **Camera Module Options**
+\fontsize{9}{10}\selectfont
+| Sensor | Resolution | FPS | Shutter | Notes |
+|--------|------------|-----|---------|-------|
+| IMX477 | 12.3 MP | 4K@60 (cropped), 4K@30 (full) | Rolling | High-quality 1/2.3" sensor |
+| IMX415 | 8.3 MP | 4K@60 | Rolling | Compact, low-power option |
+| IMX274 | 8.5 MP | 4K@30 | Rolling | Automotive-qualified sensor |
+
+---
+
+## **Example Configurations**
+- **Premium Configuration:** RK3588 + IMX477 x2 for DMS and front view
+- **Balanced Configuration:** i.MX 8M Plus + IMX415 dual setup
+- **Low-Power Configuration:** RZ/V2L + IMX274 for front-only with long standby
+
+---
+
+## **AI Feature Highlights**
+- **Sentry Mode:** Passive monitoring when vehicle is parked
+- **FCW & LDW:** Real-time video analytics with low-latency AI engines
+- Efficient wake-up using co-processor or sensor triggers
+
+---
+
+## **Thermal & Automotive Readiness**
+- SoCs with wide industrial temp support
+- Use of automotive-qualified sensors (e.g., IMX274)
+- ARM TrustZone & secure boot support
+
+---
+
+## **Competitive Advantages**
+- Modular SoC + camera approach for tiered product lineup
+- High-performance AI on edge with low power draw
+- Secure, reliable firmware execution with TrustZone
+- Industrial temperature ratings for rugged operation
+
+---
+
+## **Conclusion**
+- Scalable solution for Tier-I OEM needs
+- Flexible to support single to multi-channel setups
+- Advanced AI and image quality with industrial reliability
+
+---
+
+## **Q&A**
+- Thank you
+- Open floor for questions
+
+ 
+

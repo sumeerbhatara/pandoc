@@ -1,0 +1,761 @@
+\frametitle{Flextable}
+\protect\hypertarget{flextable}{}
+\begin{verbatim}
+##
+## Attaching package: 'flextable'
+\end{verbatim}
+
+\begin{verbatim}
+## The following objects are masked from 'package:kableExtra':
+##
+##     as_image, footnote
+\end{verbatim}
+
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.5in}>{\centering\arraybackslash}p{0.4in}>{\centering\arraybackslash}p{0.4in}>{\centering\arraybackslash}p{0.4in}>{\centering\arraybackslash}p{0.4in}>{\raggedright\arraybackslash}p{0.4in}}
+\toprule
+X. & API & Address & Bits & FW.Ver..0.8.0 & Comments\\
+\midrule
+1 & RFIC INIT & 0xAE & 15:0 & 0x6167 & ADD API - BANDGAP ENABLE
+Enables main bandgap\\
+2 & RFIC INIT & 0xD7 & 15:0 & 0x6167 & ADD API - BANDGAP ENABLE
+Enables gptest \vphantom{1} bandgap\\
+3 & RFIC INIT & 0x2B & 15:0 & 0x7FFF & Move to VCO INT (1)\\
+4 & RFIC INIT & 0xAB & 15:0 & 0x7FFF & Move to VCO INT (2)\\
+5 & RFIC INIT & 0x3B & 15:0 & 0x371C & ADD API - PLL LDO INIT (1)
+update reg description
+<14:12> Disable for clocks to DIG. Should be set to 1 for enabling clocks to DIG. Add check in PLL \vphantom{1} INIT\\
+\addlinespace
+6 & RFIC INIT & 0x39 & 15:0 & 0x0066 & ADD API - PLL LDO INIT (1)
+update reg \vphantom{5} description\\
+7 & RFIC INIT & 0x2F & 15:0 & 0x1000 & ADD API - PLL LDO INIT (1)
+update reg \vphantom{4} description\\
+8 & RFIC INIT & 0x3A & 15:0 & 0x2411 & ADD API - PLL LDO INIT (1)
+update reg \vphantom{3} description\\
+9 & RFIC INIT & 0x2D & 15:0 & 0x060E & ADD API - PLL LDO INIT (1)
+Add B<7:6> usage
+Enable hvldo reference
+Enable hvldo self bias cas for amp0 and amp1
+Enable lv ldo self ref
+Enable lvldo cas self \vphantom{1} bias\\
+10 & RFIC INIT & 0x2D & 15:0 & 0x070E & ADD API - PLL LDO INIT (1)
+Why B<8> iref is not enabled \vphantom{1} first?\\
+\addlinespace
+11 & RFIC INIT & 0x3A & 15:0 & 0xA411 & ADD API - PLL LDO INIT (1)
+
+<7:0> hvldo amp cur bias 0001 0001 to what current value?
+<11:8> hvldo res program 0100 - which res and what res value?
+<13:12> hvldo pmos res 10 - what does it do and what is the res value?
+<15> hvldo amp1 start 1 - what does it \vphantom{1} do?\\
+12 & RFIC INIT & DELAY & NA & 5us & What is this delay for?\\
+13 & RFIC INIT & 0x3A & 15:0 & 0xE411 & ADD API - PLL LDO INIT (1)
+<14> Set to 1. Is 1 fast charge enable or \vphantom{1} disable?\\
+14 & RFIC INIT & DELAY & NA & 5us & What is this delay for?\\
+15 & RFIC INIT & 0x2D & 15:0 & 0x162E & ADD API - PLL LDO INIT (1)
+Why B<8> iref is disabled?
+<5> hvldo enable
+<12> lvldo \vphantom{1} enable\\
+\addlinespace
+16 & RFIC INIT & DELAY & NA & 5us & NA\\
+17 & RFIC INIT & 0x3A & 15:0 & 0x2C11 & ADD API - PLL LDO INIT (1)
+<11:8> hvldo res program 1100 - which res and why this value is changed after fast charge?
+<14> hvldo fast charge = 0
+<15> hvldo amp1 start = \vphantom{1} 0\\
+18 & RFIC INIT & 0xBB & 15:0 & 0x371C & ADD API - PLL LDO INIT (2)
+update reg description
+<14:12> Disable for clocks to DIG. Should be set to 1 for enabling clocks to DIG. Add check in PLL INIT\\
+19 & RFIC INIT & 0xB9 & 15:0 & 0x0066 & ADD API - PLL LDO INIT (2)
+update reg \vphantom{2} description\\
+20 & RFIC INIT & 0xAF & 15:0 & 0x1000 & ADD API - PLL LDO INIT (2)
+update reg \vphantom{1} description\\
+\addlinespace
+21 & RFIC INIT & 0xBA & 15:0 & 0x2411 & ADD API - PLL LDO INIT (2)
+update reg description\\
+22 & RFIC INIT & 0xAD & 15:0 & 0x060E & ADD API - PLL LDO INIT (2)
+Add B<7:6> usage
+Enable hvldo reference
+Enable hvldo self bias cas for amp0 and amp1
+Enable lv ldo self ref
+Enable lvldo cas self bias\\
+23 & RFIC INIT & 0xAD & 15:0 & 0x070E & ADD API - PLL LDO INIT (2)
+Why B<8> iref is not enabled first?\\
+24 & RFIC INIT & 0xBA & 15:0 & 0xA411 & ADD API - PLL LDO INIT (2)
+
+<7:0> hvldo amp cur bias 0001 0001 to what current value?
+<11:8> hvldo res program 0100 - which res and what res value?
+<13:12> hvldo pmos res 10 - what does it do and what is the res value?
+<15> hvldo amp1 start 1 - what does it do?\\
+25 & RFIC INIT & DELAY & NA & 5us & What is this delay for?\\
+\addlinespace
+26 & RFIC INIT & 0xBA & 15:0 & 0xE411 & ADD API - PLL LDO INIT (2)
+<14> Set to 1. Is 1 fast charge enable or disable?\\
+27 & RFIC INIT & DELAY & NA & 5us & What is this delay for?\\
+28 & RFIC INIT & 0xAD & 15:0 & 0x162E & ADD API - PLL LDO INIT (2)
+Why B<8> iref is disabled?
+<5> hvldo enable
+<12> lvldo enable\\
+29 & RFIC INIT & DELAY & NA & 5us & What is this delay for?\\
+30 & RFIC INIT & 0xBA & 15:0 & 0x2C11 & ADD API - PLL LDO INIT (2)
+<11:8> hvldo res program 1100 - which res and why this value is changed after fast charge?
+<14> hvldo fast charge = 0
+<15> hvldo amp1 start = 0\\
+\addlinespace
+31 & RFIC INIT & 0x59 & 15:0 & 0x1F03 & ADD API - ADC LDO INIT
+<0> 1-  lvldo cas self bias
+<4:1> 0001 - lvldo current program 0001 - what is the current value?
+<8:5> 1000 - lvldo buffer bias 1000 - what is the voltage/ current value?
+<12:9> 1111 - lvldo refbias 1111 - should be set to 0.81V for WS1 for ADC issue. Code?
+<13> lvldo iref enable set to 0. Why?\\
+32 & RFIC INIT & 0x58 & 15:0 & 0x2861 & ADD API - ADC LDO INIT
+<0> hvldo res reference en
+<6:5> Set to 11 - adc eld set to lowest. Add a check in ADCINIT
+<14:11> Set to 0101 - hvldo voltage set to max 1.7V\\
+33 & RFIC INIT & 0x50 & 15:0 & 0x2E80 & ADD API - ADC LDO INIT
+<3:0> 0000 - UNUSED
+<5:4> 00 - UNUSED
+<7> hvldo enable
+<9> lvldo enable
+<10> vmon adc power supply enable
+<11> Set to 1 - disables pull down of clock to digital and signals from adc to digital.
+<13> Set vmon ADC in reset mode\\
+34 & RFIC INIT & NA & NA & NA & ADD OPTION FOR INPUT PARAMETERS [MASTER/ SLAVE CONFIG, XTAL/ REFCLK (IF MASTER), REF/XTAL FREQ, FRAMERATE, SYNCPULSE, SPISPEED,...]\\
+35 & DCCAL & 0xD5 & 15:0 & 0x0511 & API - Move to GPTEST INIT
+<3:0> 0001 Set VDDH/2 as input to gptest inp
+<7:4> 0001 Set VDDH/2 as input to gptest inm
+<9:8> 01 direct path to gptest amp inp (instead of pmos/ nmos buffered input)
+<11:10> 01 direct path to gptest amp inm (instead of pmos/ nmos buffered input)\\
+\addlinespace
+36 & DCCAL & 0x50 & 0.55000000000000004 & 0x01 & API - Move to VMON ADC ENABLE
+<13:12> 01 Power-up vmon adc\\
+37 & DCCAL & 0xC7 & 7:0 & 0x8B & <2:0> 011 set dfe in mode 3
+<3> set 1 - bypass IQ correction
+<7:4> fo scaling factor set to 1000. What does it do?
+Why not initialize <15:8>?\\
+38 & DCCAL & 0xC8 & 0 & 1 & API - Is this DCCAL ENABLE or DCCAL INIT?
+<0> 1 - Enable vmon adc decimation filter.\\
+39 & GPTEST & 0xD4 & 15:0 & 0x02F0 & API - GPTEST INIT and GPTEST RESET to set all these bits to zero
+Change to 0x00C1
+<0> Enable VDD/2 as gptest vcm
+<5:4> 00 - Enable gptest Amps
+<7:6> 11 - set amp1 and 2 cascode bias mode - what does this do?
+<12:8> UNUSED - set to \vphantom{1} 0\\
+40 & GPTEST & 0xD5 & 15:0 & NA & API - GPTEST INIT
+ADD 0xD5 0x0511
+<3:0> 0001 - vcm to INP
+<7:4> 001 - vcm to INM
+<9:8> 01 - direct path for INP to amp
+<11:10> 01 - direct path for INM to amp\\
+\addlinespace
+41 & GPTEST & 0xD4 & 15:0 & 0x02F0 & API - GPTEST ENABLE/ DISABLE 0x00F1 for enable and 0x00C1 for disable.
+ADD REG WRITE
+<0> Enable VDD/2 as gptest vcm
+<5:4> 11 - Enable gptest Amps
+<7:6> 11 - set amp1 and 2 cascode bias mode - what does this do?
+<12:8> UNUSED - set to 0\\
+42 & GPTEST & 0xD6 & 15:0 & 0x2444 & API - GPTEST INIT
+<3:0> 0100 - amp2 inp resistor trim - define the res value and table
+<7:4> 0100 - amp2 fb resistor trim - define the res value and table
+<11:8> 0100 - define the bits
+<15:12> 0010 - define the bits\\
+43 & GPTEST & 0xD7 & 15:0 & 0x6767 & API - GPTEST INIT
+Enables gptest bandgap\\
+44 & GPTEST & 0xD8 & 15:0 & 0x4401 & API - GPTEST INIT
+<3:0> 0001 amplifier1 (unity gain) ibias trim - define the ibias value and mapping table
+<5:4> 00 amplifier1 (unity gain) o/p stage nmos current trim - define the current value and mapping table
+<7:6> 00 amplifier1 (unity gain) o/p stage pmos current trim - define the current value and mapping table
+<11:8> 0100 amplifier1 (unity gain) compensation cap trim - define the cap value and mapping table
+<15:12> 0100 amplifier1 (unity gain) compensation res trim - define the res value and mapping table\\
+45 & GPTEST & 0xD9 & 15:0 & 0x4401 & API - GPTEST INIT
+<3:0> 0001 amplifier2 (VM-ADC driver) ibias trim - define the ibias value and mapping table
+<5:4> 00 amplifier2 (VM-ADC driver) o/p stage nmos current trim - define the current value and mapping table
+<7:6> 00 amplifier2 (VM-ADC driver) o/p stage pmos current trim - define the current value and mapping table
+<11:8> 0100 amplifier2 (VM-ADC driver) compensation cap trim - define the cap value and mapping table
+<15:12> 0100 amplifier2 (VM-ADC driver) compensation res trim - define the res value and mapping table\\
+\addlinespace
+46 & LDOSETV & NA & NA & NA & ADD API - LDOSETV
+1) ADC HVLDO:  0x58, B<14:11>
+2) PLL1 HVLDO: 0x39, B<2:0>
+3) PLL2 HVLDO: 0xB9, B<2:0>
+4) MIPI LDO: 0x157, B<3:0>
+5) ADC LVLDO: 0x59, B<12:9>
+6) PLL1 LVLDO: 0x3B, B<3:0>
+7) PLL2 LVLDO: 0xBB, B<3:0>\\
+47 & SYNCMODE & 0x165 & 15:0 & 0x0030 & ADD API - SYNCMODE
+<5> set 1 - select SYNC\_IN for what? What is the relationship to external pin SYNC?
+<4> set to 1 - What does sync\_out2 = external sync mean? Does this mean the signal at external pin SYNC will be seen at pin SYNC\_OUT?\\
+48 & PLL LOCK (1) & NA & NA & NA & Define the API calls inside this.\\
+49 & VCO INT (1) & 0x2A & 15:0 & 0xE033 & <1:0> set 10 11 - Enable vco and bias
+<10:4> 0000011 - Vco bias code thermometric.
+<12:11> 00 - External vco bias - define the values
+<15:13> 111 - VCO gain (kvco) set to \vphantom{1} max\\
+50 & VCO INT (1) & 0x30 & 15:0 & 0x0063 & MOVE TO PLL CLK EN API
+Set to 0x0043
+<0> 1 - enables PLL1 slicer and NDIV
+<1> Set to 1 - enables FREF to PLL2
+<2> Power switch for additional NDIV (should be high for CLKMON and CLKTEST MODE)
+<5:3> Set to 000: Unused
+<6> 1 - Enable vco buffer that drives PLL NDIV. Should be enabled only after VCO fanout signal to this buffer is \vphantom{1} enabled.\\
+\addlinespace
+51 & VCO INT (2) & 0xAA & 15:0 & 0xE033 & <1:0> set 10 11 - Enable vco and bias
+<10:4> 0000011 - Vco bias code thermometric.
+<12:11> 00 - External vco bias - define the values
+<15:13> 111 - VCO gain (kvco) set to max\\
+52 & VCO INT (2) & 0xB0 & 15:0 & 0x0063 & MOVE TO PLL CLK EN API
+Set to 0x0043
+<0> 1 - enables PLL1 slicer and NDIV
+<1> Set to 1 - enables FREF from slicer out (output is no-connect, enable to balance loading)
+<2> Power switch for additional NDIV (should be high for CLKMON, PLL2-PLL1 XTAL mode and CLKTEST MODE)
+<5:3> Set to 000: Unused
+<6> 1 - Enable vco buffer that drives PLL NDIV. Should be enabled only after VCO fanout signal to this buffer is enabled.\\
+53 & VCO FANOUT (1) & 0x2C & 2, 0 & B<2,0> 1,1 & IF REFCLK = 160MHz, Set to 0x0015
+IF REFCLK = 40MHz XTAL, Set to 0x0085
+<0> Enable 1st buffer towards tx side and to vco1 out buffer input.
+<2> Enable buffer to rx side
+<4> Set to 1 - selects REFCLK as the PLL1 reference. 0 - selects output of PLL2 2nd NDIV output as the reference for PLL1. Should be checked in API PLL CLK EN
+<7> Set to 1  to enable external 40MHz xtal connection
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{7} qualified)\\
+54 & VCO FANOUT (1) & 0x5A & 15:0 & 0xF85D & Set to 0xF87D
+<0> Set to 1 - enable 2nd buffer towards tx side.
+<5:2> Set to 1111 - ctune of 2nd buffer towards tx side
+<6> Set to 1 - enable 2nd buffer output to tx1 input.
+<11:9> Mixer gain - what should be the value for loop back performane?
+<15:12> Set to 1111 - ctune of txmixer output stage.\\
+55 & VCO FANOUT (2) & 0xAC & 2, 0 & B<2,0> 1,1 & Set to 0x0015
+<0> Enable 1st vco out buffer to adc/ dig side and vco2 out buffers.
+<2> Enable 1st vco out buffer to pll2
+<4> Set to 1 - selects REFCLK out from PLL1 as the PLL2 reference. 0x30 B<1:0> should be set 11 (set in API PLL CLK EN)
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{6} qualified)\\
+\addlinespace
+56 & VCO FANOUT (2) & 0x4B & 15:0 & NA & ADD REG WRITE - Set to 0x7733
+<0> Enable PLL2 1st  CLOCK to MIPI.
+<1> Enable PLL2 clock divider for ADC/ DIG CLK and CLOCK to MIPI.
+<4> 1 - ADC CLK DIV mode set to div2 (5.4GHz for ADC). 0 - DIV set to DIV3
+<5> Set to 1 - Divider mode for PLL2 loopback mode set for PLL2 + PLL2/4.
+<15:8> CTUNE place holder for PLL2. UNUSED\\
+57 & TESTAMR & 0x2C & 5 & NA & ADD API - TESTAMR ENABLE/ DISABLE
+<5> 1 - Converts IRQ, SYNC\_OUT, ERROR\_OUT to high-Z mode and disables pull up/ down of CHIPEN, LATCHEN and SYNC\\
+58 & TESTVDD & 0xAC & 5 & NA & ADD API - VDDTEST ENABLE/ DISABLE
+<5> 1 - VDDH to PDSIG and VDD to PDREF pins. 0 - disable VDDTEST mode.\\
+59 & PLLCLKTEST & NA & NA & NA & ADD API PLLCLKTEST 0 (disable) 1 (pll1 to irq) 2 (pll2 to irq)
+
+PLL1 CLK TO IRQ PIN
+0x30 B<2> set to 1 (enable vdd to additional ndiv and mux). Should be set to 0 in disable only if it was 0 while enabling.
+0x31 B<13> = 1 (disable clock output pull down)
+0x31 B<5> = 1 (enable PLL1 additional NDIV output to IRQ mux input)
+0xAC B<7:6> 01 - PLL13G to IRQ PIN
+
+PLL2 CLK TO IRQ PIN
+0xB0 B<2> set to 1 (enable vdd to additional ndiv and mux). Should be set to 0 in disable only if it was 0 while enabling.
+0xB1 B<13> = 1 (disable clock output pull down)
+0xB1 B<5> = 1 (enable PLL2 additional NDIV output to IRQ mux input)
+0xAC B<7:6> 10 - PLL11G to IRQ PIN\\
+60 & RXVCOFT & 0x62, 0x64, 0x66, 0x68 & 15:0 & 0x8F40 & Set to 0x0F40
+<7:0>: Phase shifter tune - why 8 bits?
+<11:8> 1111 - Set lo6x output to max
+<15> Set to 0 - Global enable for lo6x excluding 13GHz input/ feedthrough stage. Use this in SYNCGEN to power up/ down rx lo.\\
+\addlinespace
+61 & RXVCOFT & 0x61, 0x63, 0x65, 0x67 & 15:0 & 0x0004 & Set to 0x801F and use 0x62, 0x64, 0x66 and 0x68 B<15> to enable/ disable LO
+<1:0> Set to 11 - enable supply to 40/ 80GHz
+<2> Set 1 - vdd to 13GHz input/ feedthrough stage is enabled.
+<4:3> Set 11 - enable bias to 26/ 80GHz doubler
+<12:11> Set to 00 - bias select for 26GHz doubler.
+<14:13> Set to 00 - bias select for 80GHz doubler.
+<15> set to 1 - Enable 80GHz final driver \vphantom{1} supply.\\
+62 & TXVCOFT & 0x42, 0x44, 0x46, 0x48 & 15:0 & 0x8F40 & Set to 0x0F40
+<7:0>: Phase shifter tune - why 8 bits?
+<11:8> 1111 - Set lo6x output to max
+<15> Set to 0 - Global enable for lo6x excluding 13GHz input/ feedthrough stage. Use this in SYNCGEN to power up/ down tx lo.\\
+63 & TXVCOFT & 0x41, 0x43, 0x45, 0x47 & 15:0 & 0x0004 & Set to 0x801F and use 0x42, 0x44, 0x46 and 0x48 B<15> to enable/ disable LO
+<1:0> Set to 11 - enable supply to 40/ 80GHz
+<2> Set 1 - vdd to 13GHz input/ feedthrough stage is enabled.
+<4:3> Set 11 - enable bias to 26/ 80GHz doubler
+<12:11> Set to 00 - bias select for 26GHz doubler.
+<14:13> Set to 00 - bias select for 80GHz doubler.
+<15> set to 1 - Enable 80GHz final driver supply.\\
+64 & PLLCLKEN (2) & 0x30 & NA & B<1,0> & Set to 0x0003, Enable read back in new API debug mode (before write). If  B<4> = 1 then error message - PLL/ VCO1 should be enabled after PLL/ VCO2.
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{5} qualified)\\
+65 & PLLCLKEN (2) & 0x2C & NA & B<7> & 40MHz XTAL MODE
+Set to 0x0080, Enable read back in new API debug mode (before write). If  B<2,0> = 1 then error message - - PLL/ VCO1 should be enabled after PLL/ VCO2.
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{4} qualified)\\
+\addlinespace
+66 & PLLCLKEN (2) & 0xAC & NA & B<4> & Set to 0x0015, Enable read back in new API debug mode (before write). If  B<4,2,0> != 1 then error message - VCO FANOUT (2) should be enabled before PLLCLKEN (2).
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{3} qualified)\\
+67 & PLLCLKEN (2) & 0xB0 & NA & B<6,1,0> & Set to 0x0043
+<0> 1 - enables PLL1 slicer and NDIV
+<1> Set to 1 - enables FREF out2 (unused in PLL2). Enable to balance outputs.
+<2> Power switch for additional NDIV (should be high for CLKMON and CLKTEST MODE)
+<5:3> Set to 000: Unused
+<6> 1 - Enable vco buffer that drives PLL NDIV. Should be enabled only after VCO fanout signal to this buffer is enabled.
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{2} qualified)\\
+68 & PLLCLKEN (1) & 0x2C & NA & B<4> & 160MHz REFCLK MODE
+0x2C =Set to 0x0015, Enable read back in new API debug mode (before write). If  B<4,2,0> != 1 then error message - VCO FANOUT (1) should be enabled before PLLCLKEN (1)
+
+40MHz XTAL MODE
+0x2C =Set to 0x0085, Enable read back in new API debug mode (before write). If B<2,0> != 1 error message - VCO FANOUT(1) should be enabled before PLLCLKEN (1)
+Add switch for legacy (Read and Write only bits till new FW is \vphantom{1} qualified)\\
+69 & PLLCLKEN (1) & 0x30 & 15:0 & B<6,1,0> & Set to 0x0043
+<0> 1 - enables PLL1 slicer and NDIV
+<1> Set to 1 - enables FREF to PLL2
+<2> Power switch for additional NDIV (should be high for CLKMON and CLKTEST MODE)
+<5:3> Set to 000: Unused
+<6> 1 - Enable vco buffer that drives PLL NDIV. Should be enabled only after VCO fanout signal to this buffer is enabled.
+ADD API debug mode - report error if 0x2C B<2,0> != 1, or B<7>|B<4> !=1, error message - VCO FANOUT should be enabled before PLLCLKEN
+Add switch for legacy (Read and Write only bits till new FW is qualified)\\
+70 & RESET\_CT (1) & 0x25 & 15:0 & 0x1010 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed \vphantom{5} description.\\
+\addlinespace
+71 & RESET\_CT (1) & 0x25 & 15:0 & 0x1000 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed \vphantom{4} description.\\
+72 & RESET\_CT (1) & 0x25 & 15:0 & 0x1010 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed \vphantom{3} description.\\
+73 & RESET\_CT (2) & 0xA5 & 15:0 & 0x1010 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed \vphantom{2} description.\\
+74 & RESET\_CT (2) & 0xA5 & 15:0 & 0x1000 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed \vphantom{1} description.\\
+75 & RESET\_CT (2) & 0xA5 & 15:0 & 0x1010 & <4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0010000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? - provide detailed description.\\
+\addlinespace
+76 & RESET\_FG (1) & 0x01 & 15:0 & 0x8084 & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{11} description.\\
+77 & RESET\_FG (1) & 0x01 & 15:0 & 0x0084 & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{10} description.\\
+78 & RESET\_FG (1) & 0x01 & 15:0 & 0x8084 & <2> 1 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{9} description.\\
+79 & RESET\_FG (2) & 0x81 & 15:0 & 0x8084 & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{8} description.\\
+80 & RESET\_FG (2) & 0x81 & 15:0 & 0x0084 & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{7} description.\\
+\addlinespace
+81 & RESET\_FG (2) & 0x81 & 15:0 & 0x8084 & <2> 1 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{6} description.\\
+82 & SPIWNPLL (1) & 0x02 & NA & NA & Calculated value?
+Should the bypass be used during start-up in RAA?
+<4> Deadlock Release Enable for VCO clock.
+<13:5> bypass\_val\_countof4
+<15:14> bypass\_val\_countof5
+
+<1:0> Default=2. Enables restricted BW mode   from 0 to Fmax or Fmin to 0. Provide a table for 00, 01, 10 and 11. What does it do? Show the cal that changes this \vphantom{1} value.\\
+83 & SPIWNPLL (1) & 0x03-0x19 & NA & NA & Calculated values.
+Any document to show the \vphantom{1} calculation?\\
+84 & SPIWNPLL (1) & 0x22 & 15:0 & 0x0101 & <7:0> 00000001 - Hold for Int inside SDM. Use FG\_NDIV instead of this for update rate change. Why is this being used?
+<15:8> 00000001 - Hold for frac inside SDM. Use FG\_NDIV instead of this for update rate change. Why is this being \vphantom{1} used?\\
+85 & SPIWNPLL (1) & 0x23 & 15:0 & NA & Calculated value.
+<15:0> integerN\_in. Integer word used for Coarse tune and \vphantom{1} locking\\
+\addlinespace
+86 & SPIWNPLL (1) & 0x24 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+87 & SPIWNPLL (1) & 0x25 & 15:0 & 0x0025 & <0> EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<2> LD\_REQ. Initiates counter mode. Pull down before initiating again
+<14:5> 0000000001 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from \vphantom{1} RESET\_CT?\\
+88 & SPIWNPLL (1) & 0x26 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+89 & SPIWNPLL (1) & 0x27 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+90 & SPIWNPLL (1) & 0x32 & 15:0 & 0xFFFF & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<0> 1 - d\_en\_cp\_bias. Enables CP bias
+<9:1> Enables 9 CP unit each of 160uA. Total 1.44mA. Should this be set to all 1?
+<10> 1 - d\_en\_cp\_mid\_bias
+<15:11> Add UNUSED in regmap if not \vphantom{1} used.\\
+\addlinespace
+91 & SPIWNPLL (1) & 0x33 & 15:0 & 0x07FE & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<3:0> 1110 - d\_lpf\_c1\_trim. Cap at the output of CP to GND. Constant 60-65pF. <3:2> NU, <1>: 20-22pF and <0>: 10-11pF. Why <0> is set to 0?
+<7:4> 1111 - d\_lpf\_c3\_trim. 1st cap ater the zero from R2 to GND. <3:2> NU, <1>:30pF-33pF and<0>: 30pF-33pF.
+<11:8> 0111 - 2nd RC ater the zero from R3 to GND.  <3> : Spare, <2> NU, <1>:30pF-33pF and<0>: 30pF-33pF.
+<15:14> Mark as UNUSED if not \vphantom{2} used.\\
+92 & SPIWNPLL (1) & 0x34 & 15:0 & 0x0CCF & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<3:0> 1111 - Zero resistor at CP output to C1. All units parallel. <3>: 4.62K, <2> : 0.577K, <1>: 1.155K, <0>: 2.31K
+<7:4> 1100 - res after the zero from CP out to C3 \& R3. <3>:72, <2>:144, <1>:288 and<0>: 576.
+<11:8> 1100 - res after the zero from R2/C3 to Vtune/C4. <3>:72, <2>:144, <1>:288 and<0>: 576.
+<15:12> Mark as UNUSED if not \vphantom{1} used.\\
+93 & SPIWNPLL (1) & 0x35 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+94 & SPIWNPLL (1) & 0x36 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+95 & SPIWNPLL (2) & 0x82 & NA & NA & Calculated value?
+Should the bypass be used during start-up in RAA?
+<4> Deadlock Release Enable for VCO clock.
+<13:5> bypass\_val\_countof4
+<15:14> bypass\_val\_countof5
+
+<1:0> Default=2. Enables restricted BW mode   from 0 to Fmax or Fmin to 0. Provide a table for 00, 01, 10 and 11. What does it do? Show the cal that changes this value.\\
+\addlinespace
+96 & SPIWNPLL (2) & 0x83-0x99 & NA & NA & Calculated values.
+Any document to show the calculation?\\
+97 & SPIWNPLL (2) & 0xA2 & 15:0 & 0x0101 & <7:0> 00000001 - Hold for Int inside SDM. Use FG\_NDIV instead of this for update rate change. Why is this being used?
+<15:8> 00000001 - Hold for frac inside SDM. Use FG\_NDIV instead of this for update rate change. Why is this being used?\\
+98 & SPIWNPLL (2) & 0xA3 & 15:0 & NA & Calculated value.
+<15:0> integerN\_in. Integer word used for Coarse tune and locking\\
+99 & SPIWNPLL (2) & 0xA4 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+100 & SPIWNPLL (2) & 0xA5 & 15:0 & 0x0025 & <0> EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<2> LD\_REQ. Initiates counter mode. Pull down before initiating again
+<14:5> 0000000001 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT?\\
+\addlinespace
+101 & SPIWNPLL (2) & 0xA6 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+102 & SPIWNPLL (2) & 0xA7 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+103 & SPIWNPLL (2) & 0xB2 & 15:0 & 0xFFFF & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<0> 1 - d\_en\_cp\_bias. Enables CP bias
+<9:1> Enables 9 CP unit each of 160uA. Total 1.44mA. Should this be set to all 1?
+<10> 1 - d\_en\_cp\_mid\_bias
+<15:11> Add UNUSED in regmap if not used.\\
+104 & SPIWNPLL (2) & 0xB3 & 15:0 & 0x07FE & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<3:0> 1110 - d\_lpf\_c1\_trim. Cap at the output of CP to GND. Constant 60-65pF. <3:2> NU, <1>: 20-22pF and <0>: 10-11pF. Why <0> is set to 0?
+<7:4> 1111 - d\_lpf\_c3\_trim. 1st cap ater the zero from R2 to GND. <3:2> NU, <1>:30pF-33pF and<0>: 30pF-33pF.
+<11:8> 0111 - 2nd RC ater the zero from R3 to GND.  <3> : Spare, <2> NU, <1>:30pF-33pF and<0>: 30pF-33pF.
+<15:14> Mark as UNUSED if not \vphantom{1} used.\\
+105 & SPIWNPLL (2) & 0xB4 & 15:0 & 0x0CCF & Is there a PLL BW parameter in API? If not, should be added with default value set.
+<3:0> 1111 - Zero resistor at CP output to C1. All units parallel. <3>: 4.62K, <2> : 0.577K, <1>: 1.155K, <0>: 2.31K
+<7:4> 1100 - res after the zero from CP out to C3 \& R3. <3>:72, <2>:144, <1>:288 and<0>: 576.
+<11:8> 1100 - res after the zero from R2/C3 to Vtune/C4. <3>:72, <2>:144, <1>:288 and<0>: 576.
+<15:12> Mark as UNUSED if not used.\\
+\addlinespace
+106 & SPIWNPLL (2) & 0xB5 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+107 & SPIWNPLL (2) & 0xB6 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+108 & CTUNE (1) & 0x37 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+109 & CTUNE (1) & 0x38 & 15:0 & 0x7FFF & Coarse tuning end <14:0>\\
+110 & CTUNE (1) & 0x1A & 15:0 & 0x7F00 & <15> 0 - FINE BYPASS
+<14:8> 1111111 - Fine End <14:8>
+<6:0> 0000000 - Fine \vphantom{1} Start<6:0>\\
+\addlinespace
+111 & CTUNE (1) & 0x1B & 15:0 & 0x7F00 & <15> 0 - UFINE BYPASS
+<14:8> 1111111 - Ufine End <14:8>
+<6:0> 0000000 - Ufine \vphantom{1} Start<6:0>\\
+112 & CTUNE (1) & 0x35 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+113 & CTUNE (1) & 0x36 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+114 & CTUNE (1) & 0x21 & 15:0 & 0x01B9 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 1 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why is this pypassed? How is the frac value taken care in CT, is this compensated by the calculation?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better \vphantom{5} description.\\
+115 & CTUNE (1) & 0x29 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+\addlinespace
+116 & CTUNE (1) & 0x25 & 15:0 & 0x0011 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{1} SPIWNPLL?\\
+117 & CTUNE (1) & 0x32 & 15:0 & 0x0800 & Why is the value different from SPIWNPLL?
+<11> 1 - It is undefined in regmap. Is it \vphantom{1} unused?\\
+118 & CTUNE (1) & 0x31 & NA & NA & Provide calculation for <11:9>
+What about other \vphantom{1} bits?\\
+119 & CTUNE (1) & 0x25 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{5} SPIWNPLL?\\
+120 & CTUNE (2) & 0xB7 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+\addlinespace
+121 & CTUNE (2) & 0xB8 & 15:0 & 0x7FFF & Coarse tuning end <14:0>\\
+122 & CTUNE (2) & 0x9A & 15:0 & 0x7F00 & <15> 0 - FINE BYPASS
+<14:8> 1111111 - Fine End <14:8>
+<6:0> 0000000 - Fine Start<6:0>\\
+123 & CTUNE (2) & 0x9B & 15:0 & 0x7F00 & <15> 0 - UFINE BYPASS
+<14:8> 1111111 - Ufine End <14:8>
+<6:0> 0000000 - Ufine Start<6:0>\\
+124 & CTUNE (2) & 0xB5 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+125 & CTUNE (2) & 0xB6 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+\addlinespace
+126 & CTUNE (2) & 0xA1 & 15:0 & 0x01B9 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 1 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why is this pypassed? How is the frac value taken care in CT, is this compensated by the calculation?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better \vphantom{4} description.\\
+127 & CTUNE (2) & 0xA9 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+128 & CTUNE (2) & 0xA5 & 15:0 & 0x0011 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000000000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and SPIWNPLL?\\
+129 & CTUNE (2) & 0xB2 & 15:0 & 0x0800 & Why is the value different from SPIWNPLL?
+<11> 1 - It is undefined in regmap. Is it unused?\\
+130 & CTUNE (2) & 0xB1 & NA & NA & Provide calculation for <11:9>
+What about other bits?\\
+\addlinespace
+131 & CTUNE (2) & 0xA5 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{4} SPIWNPLL?\\
+132 & CWLOCK (1) & 0x25 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{3} SPIWNPLL?\\
+133 & CWLOCK (1) & 0x01 & NA & B<15> & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> 1 - Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed description. This was already set in RESET\_FG step 3, why is this written again?Is there a sequence to be used for CWLOCK (like RESET, CTUNE? If yes, add API debug mode to check \vphantom{1} this.\\
+134 & CWLOCK (1) & 0x21 & 15:0 & 0x01B1 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 0 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why was this pypassed in CT?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better \vphantom{3} description.\\
+135 & CWLOCK (1) & 0x31 & 15:0 & 0x0872 & <1> 1 - d\_enintbias. Enables internal bias ((VDDH-Vth)/R)
+<4:2> 100 - R-ladder before CP to generate VDD\_HV-VDD\_LV for boosted CP '100: 1.1V. <5> 1 - d\_en\_ndiv\_clk2test. NDIV replica clk2 test enable. Needs testmux to be ON (Bit 13). Why is this on?
+<6> 1 - Enables pfd
+<11:9> 100 - 'R-ladder at LPF used during CT, '100: 1.0V. What happened to the calc done in \vphantom{3} CTUNE?\\
+\addlinespace
+136 & CWLOCK (1) & 0x32 & 15:0 & 0xFFFF & This is already written in SPIWNPLL, why is this used again? Add API debug mode to report error if SPIWNPLL is not written prior to that.
+Is there a PLL BW parameter in API? If not, should be added with default value set.
+Why is the value different from \vphantom{2} CTUNE?\\
+137 & CWLOCK (1) & 0x01 & 15:0 & 0x808B & <0> 1 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac)
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 1 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from RESET\_FG.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{5} description.\\
+138 & CWLOCK (1) & DELAY & NA & 1ms & What is this delay for?\\
+139 & CWLOCK (1) & SYNC & NA & NA & NA\\
+140 & CWLOCK (1) & DELAY & NA & 1ms & What is this delay for?\\
+\addlinespace
+141 & CWLOCK (1) & 0x36 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+142 & CWLOCK (1) & 0x01 & 15:0 & 0x808A & <0> 0 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac). Change from CWLOCK step 6.
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 1 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from RESET\_FG.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{4} description.\\
+143 & CWLOCK (2) & 0xA5 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{2} SPIWNPLL?\\
+144 & CWLOCK (2) & 0x81 & NA & B<15> & <2> 1 - Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Why is this set?
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> 1 - Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed description. This was already set in RESET\_FG step 3, why is this written again?Is there a sequence to be used for CWLOCK (like RESET, CTUNE? If yes, add API debug mode to check this.\\
+145 & CWLOCK (2) & 0xA1 & 15:0 & 0x01B1 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 0 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why was this pypassed in CT?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better \vphantom{2} description.\\
+\addlinespace
+146 & CWLOCK (2) & 0xB1 & 15:0 & 0x0872 & <1> 1 - d\_enintbias. Enables internal bias ((VDDH-Vth)/R)
+<4:2> 100 - R-ladder before CP to generate VDD\_HV-VDD\_LV for boosted CP '100: 1.1V. <5> 1 - d\_en\_ndiv\_clk2test. NDIV replica clk2 test enable. Needs testmux to be ON (Bit 13). Why is this on?
+<6> 1 - Enables pfd
+<11:9> 100 - 'R-ladder at LPF used during CT, '100: 1.0V. What happened to the calc done in \vphantom{2} CTUNE?\\
+147 & CWLOCK (2) & 0xB2 & 15:0 & 0xFFFF & This is already written in SPIWNPLL, why is this used again? Add API debug mode to report error if SPIWNPLL is not written prior to that.
+Is there a PLL BW parameter in API? If not, should be added with default value set.\\
+148 & CWLOCK (2) & 0x81 & 15:0 & 0x808B & <0> 1 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac)
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 1 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from RESET\_FG.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{3} description.\\
+149 & CWLOCK (2) & DELAY & NA & 1ms & What is this delay for?\\
+150 & CWLOCK (2) & SYNC & NA & NA & NA\\
+\addlinespace
+151 & CWLOCK (2) & DELAY & NA & 1ms & What is this delay for?\\
+152 & CWLOCK (2) & 0xB6 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+153 & CWLOCK (2) & 0x81 & 15:0 & 0x808A & <0> 0 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac). Change from CWLOCK step 6.
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 1 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from RESET\_FG.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{2} description.\\
+154 & FMCW SINGLESYNC (1) & 0x25 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and \vphantom{1} SPIWNPLL?\\
+155 & FMCW SINGLESYNC (1) & 0x01 & 15:0 & 0x8083 & <0> 1 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac). Change from CWLOCK step 11.
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 0 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from CWLOCK step 11.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed \vphantom{1} description.\\
+\addlinespace
+156 & FMCW SINGLESYNC (1) & 0x21 & 15:0 & 0x01B1 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 0 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why was this pypassed in CT?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better \vphantom{1} description.\\
+157 & FMCW SINGLESYNC (1) & 0x31 & 15:0 & 0x0872 & <1> 1 - d\_enintbias. Enables internal bias ((VDDH-Vth)/R)
+<4:2> 100 - R-ladder before CP to generate VDD\_HV-VDD\_LV for boosted CP '100: 1.1V. <5> 1 - d\_en\_ndiv\_clk2test. NDIV replica clk2 test enable. Needs testmux to be ON (Bit 13). Why is this on?
+<6> 1 - Enables pfd
+<11:9> 100 - 'R-ladder at LPF used during CT, '100: 1.0V. What happened to the calc done in \vphantom{1} CTUNE?\\
+158 & FMCW SINGLESYNC (1) & 0x32 & 15:0 & 0xFFFF & This is already written in SPIWNPLL and CTUNE, why is this used again? Add API debug mode to report error if SPIWNPLL is not written prior to that.
+Is there a PLL BW parameter in API? If not, should be added with default value set.
+Why is the value different from \vphantom{1} CTUNE?\\
+159 & OUTSIDE & 0x33 & 15:0 & 0x0FFE & Why is this written outside?
+Is there a PLL BW parameter in API? If not, should be added with default value set.
+<3:0> 1110 - d\_lpf\_c1\_trim. Cap at the output of CP to GND. Constant 60-65pF. <3:2> NU, <1>: 20-22pF and <0>: 10-11pF. Why <0> is set to 0?
+<7:4> 1111 - d\_lpf\_c3\_trim. 1st cap ater the zero from R2 to GND. <3:2> NU, <1>:30pF-33pF and<0>: 30pF-33pF.
+<11:8> 1111 - 2nd RC ater the zero from R3 to GND.  <3> : Spare, <2> NU, <1>:30pF-33pF and<0>: 30pF-33pF. <3> is un used, why is this written again (SPIWNPLL)?
+<15:14> Mark as UNUSED if not used.\\
+160 & FMCW SINGLESYNC (2) & 0xA5 & 15:0 & 0x0213 & <0> 1 - EN\_VCOAUTOTUNE. Enables VCO Autotune block. Needed even in CT bypass mode.
+<1> 1 - CT\_REQ. Initiates CT. Pull down before initiating again
+<4> Autotune reset, 0 reset and 1 release reset? Provide correct description.
+<14:5> 0000010000 - FREF\_DIVN (compare time/ cycle = FREF/ (2*FREF\_DIVN)? Why is the value different from RESET\_CT and SPIWNPLL?\\
+\addlinespace
+161 & FMCW SINGLESYNC (2) & 0x81 & 15:0 & 0x8083 & <0> 1 - EN\_FUNCGEN. 1: Enables waveform gen mode. 0: Used for CW lock (Int or Frac). Change from CWLOCK step 11.
+<1> 1 - EN\_MOD. 0: Disables the waveform gen block. Used only during PWDN.
+<2> 0 -Enables infinite mode pulse gen. Needs a trigger(Sync pulse) to start. Change from RESET\_FG.
+<3> 0 - Enables finite pulse gen mode. Needs a trigger(Sync pulse)at periodic interval. Change from CWLOCK step 11.
+<14:7> 00000001 - FG\_NDIV Update rate, what does this do? Provide detailed description.
+<15> Reset for Funcgen and SDM. Is 0 reset and 1 release reset? Provide detailed description.\\
+162 & FMCW SINGLESYNC (2) & 0xA1 & 15:0 & 0x01B1 & <0> 1 - EN\_SDM\_MASTER. Needed in all modes including Integer mode.
+<3> 0 - EN\_BYPASS. Int word Bypasses SDM. Enable in Integer mode. Why was this pypassed in CT?
+<4> 1 - INV\_VCO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<5> 1 - INV\_DIVRATIO\_CLOCK. VCO clk and Divratio clock go in sync. Provide better description.
+<9:6> 0110 - integer\_delay\_in. Used for synchronizing SDM output and Int change during large BW modulation. Ideally, 6 or 7 should suffice. Provide better description.\\
+163 & FMCW SINGLESYNC (2) & 0xB1 & 15:0 & 0x0872 & <1> 1 - d\_enintbias. Enables internal bias ((VDDH-Vth)/R)
+<4:2> 100 - R-ladder before CP to generate VDD\_HV-VDD\_LV for boosted CP '100: 1.1V. <5> 1 - d\_en\_ndiv\_clk2test. NDIV replica clk2 test enable. Needs testmux to be ON (Bit 13). Why is this on?
+<6> 1 - Enables pfd
+<11:9> 100 - 'R-ladder at LPF used during CT, '100: 1.0V. What happened to the calc done in CTUNE?\\
+164 & FMCW SINGLESYNC (2) & 0xB2 & 15:0 & 0xFFFF & This is already written in SPIWNPLL and CTUNE, why is this used again? Add API debug mode to report error if SPIWNPLL is not written prior to that.
+Is there a PLL BW parameter in API? If not, should be added with default value set.
+Why is the value different from CTUNE?\\
+165 & RXRFINIT & 0x69, 0x6B, 0x6D, 0x6F & 15:0 & 0x6E00 & <9> 1 - enables supply to rx
+<11:10> 11 - gain programming for lna. Add the gain table.
+<14:12> 0110 - bias programming for lo. Add the table with values for each settings.\\
+\addlinespace
+166 & RXRFINIT & 0x6A, 0x6C, 0x6E, 0x70 & 15:0 & 0x00FF & <3:0> 1111 - bias programming for lna1. Add a table with values for each settings.
+<7:4> 1111 - bias programming for lna2. Add a table with values for each settings.\\
+167 & RXRFINIT & NA & NA & NA & Which bits are modified according to the gain table?
+Which bits are changed to enable/ disable RXRF in syncgen?\\
+168 & RXIFINIT & 0x74 & B<11:0>,
+B<15:12> & 0x907 & IFA1
+<3:0> 0111 - RC differential signal path zero with 228Ohm on each side and trimmable cap in between. <3>:NU, <2>: 128f, <1>:128f, <0>:64f
+<11:8> 1001 - Parallel C-trim for Cfb. <3:0> (288f is constant cap).  <3>: 1.128p, <2>: 564f, <1>: 288f, <0>:141f. Why is this not changed with gain?
+<15:12> As per the gain. Parallel R-trim for Rfb. <7:4>. <7>: 0.511K, <6>: 1.02K, <5>: 2.04K, <4>: 4.09K. Add mapping used in FW.\\
+169 & RXIFINIT & 0x77 & 15:0 & 0x40F3,
+0x4FF3 & IFA2 - Gain = 0: 0x40F3
+<3:0> 0011 - Input C from Amp1 out to Amp2 In with 155Ohm in series with constant 5.72pF and trimmable C. <3:2>: NU, <1>: 1.5pF and <0>: 0.75pF. Verify the values.
+<7:4> 1111 - RC differential signal path zero with 310 Ohm on each side and trimmable cap in between. Constant 100f. <7>:NU, <6>: 128f, <5>:128f, <4>:64f. Verify the values.
+<11:8>  0000 - Constant 2.8pF and trimmable C, <3:2.: NU, <1>: 1pF and <0>: 0.25pF.<15:12> 0100 - Feedback RC for Amp2. <7> : NU, <6>: 400K , <5>: 200K , <4>: 100K.
+
+IFA2 - Gain = 1: 0x4FF3
+<11:8>  1111 - Constant 2.8pF and trimmable C, <3:2.: NU, <1>: 1pF and <0>: 0.25pF. Why is the capacitor increased for gain 1 and why the resistor is not changed?\\
+170 & RXIFINIT & 0x7A & 15:0 & 0xCA40,
+0xCA43 & IFA2 - Gain = 0: 0xCA40
+<7:4> 0100 - Feedback RC for Amp2. <7> : NU, <6>: 400K , <5>: 200K , <4>: 100K
+<9:8> 10 - This will change Differential Amp and CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<11:10> 10 - This will change only CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<15:12> 1100 - Controls R value in the bias generation of the Cascode NMOS in input stage. Parallel res implementation. <7>:8.18K, <6>:4.09K, <5>:2.04K,<4>:1.02K
+
+IFA2 - Gain = 1: 0xCA43
+<3:0>  0011 - Feedback RC for Amp2. Constant 2.8pF and trimmable C, <3:2.: NU, <1>: 1pF and <0>: 0.25pF. Why is the capacitor increased for gain 1 and why the resistor is not changed?\\
+\addlinespace
+171 & RXIFINIT & 0x73 & 15:0 & 0x0A0A & <2:0> 010 -  3 level programming for Vcm (1V, 0.9V and 0.8V). Is it one-hot format?
+<3> 1 - Enable R-ladder for VCM,
+<10:8> 010 -  3 level programming for Vcm (1V, 0.9V and 0.8V). Is it one-hot format?
+<11> 1 - Enable R-ladder for VCM,\\
+172 & RXIFINIT & 0x75 & 15:0 & 0x00CA & AMP1 ibias
+<1:0>: 10 - This will change Differential Amp and CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<3:2> 10 - This will change only CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<7:4> 1100 - Controls R value in the bias generation of the Cascode NMOS in input stage. Parallel res implementation. <7>:8.18K, <6>:4.09K, <5>:2.04K,<4>:1.02K
+<15:8> AMp1 compensation - why is this all zeros?\\
+173 & RXIFINIT & 0x76 & 15:0 & 0x130F & <3:0> 1111 - Pole zero comp with constant 56Ohm res and trimmable cap to GND in parallel. <3>: 1.6p, <2>: 0.8p, <1>: 0.4p, <0>: 0.2p
+<11:8> 0011 - Pole zero comp for CMFB Amp. Parallel trim for C, <3>:NU, <2>:400f, <1>:200f, <0>: 100f
+<15:12> 0001 -  Pole zero comp for CMFB Amp.  Parallel trim for R, <7>:2K, <6>:4K, <5>:8K, <4>:16K\\
+174 & RXIFINIT & 0x78 & 15:0 & 0x0DCA & AMP2 ibias
+<1:0>: 10 - This will change Differential Amp and CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<3:2> 10 - This will change only CMFB current. 10 Nom, 00 50\% higher current, 01 Nom, 11 50\% lower current.
+<7:4> 1100 - Controls R value in the bias generation of the Cascode NMOS in input stage. Parallel res implementation. <7>:8.18K, <6>:4.09K, <5>:2.04K,<4>:1.02K
+AMP2 compensation
+<11:8> 1110 - Compensation throuhg Pole-Zero scheme. Constant 56Ohm res and trimmable cap to GND in parallel. <3>: 0.8p, <2>: 0.8p, <1>: 0.4p, <0>: 0.2p
+<15:12> 0000 - Compensation through Miller path. <7:6>: NU, <5>: 1.6K in series with 288f, <4> : 1.6K in series with 288f. Why is this all zeros?\\
+175 & RXIFINIT & 0x79 & 15:0 & 0x7111 & <3:0> 0001 - AMP2 cmfb - Pole zero comp for CMFB Amp. Parallel trim for C. <3>:NU, <2>:400f, <1>:200f, <0>: 100f
+<7:4> 0001 - AMP2 cmfb - Pole zero comp for CMFB Amp. Parallel trim for R. <7>:2K, <6>:4K, <5>:8K, <4>:16K
+<11:8> 0001 - Input C from Amp1 out to Amp2 In with 155Ohm in series with constant 5.72pF and trimmable C. <11:10>: NU, <9>: 1.5pF and <8>: 0.75pF. Is this amp2 to amp3?
+<15:12> 0111 - Amp3 RC differential signal path zero with 310 Ohm on each side and trimmable cap in between. Constant 100f. <15>:NU, <14>: 128f, <13>:128f, <12>:64f\\
+\addlinespace
+176 & RXIFINIT & 0x7B & 15:0 & 0x1705 & <3:0> 0101 - Amp3 compensation. Compensation throuhg Pole-Zero scheme. Constant 56 Ohm res and trimmable cap to GND in parallel. <3>: 0.8p, <2>: 0.8p, <1>: 0.4p, <0>: 0.2p
+<7:4> 0000 - Amp3 compensation through Miller path. <7:6>: NU, <5>: 1.6K in series with 288f, <4> : 1.6K in series with 288f
+<11:8> 0111 - Pole zero comp for CMFB Amp3. Parallel trim for C. <11>:NU, <10>:400f, <9>:200f, <8>: 100f<7>:2K, <6>:4K, <5>:8K, <4>:16K11>:NU, <10>:400f, <9>:200f, <8>: 100f
+<15:12> 0001 - Pole zero comp for CMFB Amp3. Parallel trim for R. <15>:2K, <14>:4K, <13>:8K, <12>:16K\\
+177 & RXIFINIT & 0x159 & 15:0 & NA & Add description for BBF input offset correction.\\
+178 & RXIFINIT & 0x15A & 15:0 & NA & Add description for BBF input offset correction.\\
+179 & RXIFINIT & 0x15B & 15:0 & NA & Add description for BBF input offset correction.\\
+180 & RXADCINIT & 0x4B & 15:0 & 0x8833 & ADC 112.5MSPS - 0x8833
+<0> 1 - Enable 10.8GHz clock buffer and repeater to MIPI (Default:1)
+<1> 1 - Enable 10.8GHz/ 2 or 3 clock divider (Default:1)
+<4> 1 - 1st clock divider mode 1=div2, 0=div3 (Default:1)  .. Clock to ADC and DAC blocks
+<5> 1 - 10.8GHz Mixer Clock divider mode 1=10.8+10.8/4, 0=10.8+ 10.8/6(Use only 1)
+<11:8> 1000 - TUNE for Enable 10.8GHz clock buffer and repeater to MIPI (Default:0111) - unused
+<15:12> 1000 - CTUNE for  (10.8GHz + 10.8GHz/4) Mixer output buffer (Default:0111) - unused
+
+ADC 80MSPS - 0x8823
+<4> 0 - 1st clock divider mode 1=div2, 0=div3 (Default:1)  .. Clock to ADC and DAC blocks\\
+\addlinespace
+181 & RXADCINIT & 0x50 & 15:0 & 0x2E93 & Remove this since it is already written in RFICINIT (ADCLDOINIT) Set to 0x2E80
+<3:0> 0000 - UNUSED
+<5:4> 00 - UNUSED
+<7> 1 - Enable HV-LDO (Default:1)
+<9> 1 - Enable LV-LDO (Default:1)
+<10> 1 - Enable power supply for monitoring ADC
+<11> 1 - Disable Clock pulldown and ADC o/p pull down (Default:1 to disable pull down before enabling LDO's)
+<13:12> 10 - VMON ADC reset and enable. 01 enable, 10 disable in reset mode.\\
+182 & RXADCINIT & 0x52 & 15:0 & 0x0000 & ADC test mux. Is this written in any other API?\\
+183 & RXADCINIT & 0x53 & 15:0 & 0x0000 & ADC test mux. Is this written in any other API?\\
+184 & RXADCINIT & 0x54 & 15:0 & 0x0000 & ADC test mux. Is this written in any other API?\\
+185 & RXADCINIT & 0x55 & 15:0 & 0x7382 & <1:0> 10 - ISINK K3 DAC TRIM (Default: 01)
+<7> 1 - VCM-Flash-INT3out trim 0.9V/0.975V(Default:0)
+<11:8> 0011 - ISINK K1 DAC TRIM (Default:0100)
+<15:12> 0111 - FLREFBIAS TRIM (Default:0110)\\
+\addlinespace
+186 & RXADCINIT & 0x56 & 15:0 & 0x5007 & <3:0> 0111 - ISINK K0 DAC TRIM (Default:0111)
+<13:12> 01 - AMP2 CMFB CURRENT TRIM (Default:01)
+<15:14> 01 - AMP2 TAIL CURRENT TRIM (Default:01)\\
+187 & RXADCINIT & 0x57 & 15:0 & 0xE410 & <5:4> 01 - k01ff coefficient trim (Default: 00)
+<11:9> 010 - VCASCP trim (Default: 010)
+<13> 1 - Enable external bias (Default: 1)
+<14> 1 - Invert data out launch in digital (Default: 0)
+<15> 1 - Invert 5.4G clock in analog(Default: 0)\\
+188 & RXADCENABLE & 0x51 & 15:0 & NA & User input.
+ADD VMON Enable.\\
+189 & RXRFENABLE & 0x69, 0x6B, 0x6D, 0x6F & NA & NA & 26dB: 0x623C
+24dB: 0x663C
+22dB: 0x6A3C
+20dB: 0x6E3C
+DISABLE: 0x6E00\\
+190 & RXIFENABLE & 0x71 & NA & B<11:0> & Set 0x1FFF - Enable
+Set 0x1000 - Disable
+<12>: 1 - En \vphantom{1} Intbias\\
+\addlinespace
+191 & RXIFENABLE & 0x72 & NA & B<11:0> & Set 0x1FFF - Enable
+Set 0x1000 - Disable
+<12>: 1 - En Intbias\\
+192 & MIPICFG & 0x113 & 15:0 & 0x0003 & <0> 1 - (MIPI?) Controller Enable
+<1> 1 - MIPI Digital Enable\\
+193 & MIPICFG & 0x14C & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+194 & MIPICFG & 0x14D & 15:0 & 0x0010 & Set as if PRBS 0x0050 else 0x0010
+<4> 1 - Clock Lane LP swap
+<6> PRBS Test mode\\
+195 & MIPICFG & 0x14E & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+\addlinespace
+196 & MIPICFG & 0x152 & 15:0 & 0x0000 & Why to set to 0? Is this register being set in any other API?\\
+197 & MIPICFG & 0x153 & 15:0 & 0x0000 & Set as if PRBS 0x00E4 else 0x0000
+<3:2> 01 - PRBS data lane 1 delay. What does this do?
+<5:4> 10 - PRBS data lane 2 delay. What does this do?
+<7:6> 11 - PRBS data lane 3 delay. What does this do?\\
+198 & MIPIANAINIT & 0x154 & 15:0 & NA & 3.6Gbps: 0xD3E3  ((add for other data rates ...Gireesh))
+<0> 1 - enables lo buff
+<1> 1 - enables11 GHz div
+<4> 0 - d\_en\_mode\_diva. Set 1 for div2 mode.
+<5> 1 - d\_en\_csi2\_clk.
+<9:6> 1111 - Enable tx4, 3, 2, 1. This should be set based on MIPI number of lanes parameter. Where is this set?
+<11> 0 - d\_en\_csi2\_eq\_mode. API should support equalizer mode.
+<12> 1 - d\_en\_ldo\_1p1. Is this set in MIPILDO INIT API as part of RFIC INIT?
+<14> 1 - d\_en\_mipi\_iref. Is this set in MIPILDO INIT API as part of RFIC INIT?
+<15> 1 - d\_en\_mipi\_divider\\
+199 & MIPIANAINIT & 0x157 & 15:0 & NA & 3.6Gbps: 0x0616 ((add for other data rates ...Gireesh))
+<3:0> 0110 - sets ref voltage for MIPI ldo, 0000 - 1.05V, 1111 - 1.35V. Is this set in MIPILDO INIT API as part of RFIC INIT?
+<6:4> 001 - enables current bleeder for LDO - default value - 001. Is this set in MIPILDO INIT API as part of RFIC INIT?
+<9:7> 100 - enables resistor load for LDO, 000 - no load, 111 - full load. Is this set in MIPILDO INIT API as part of RFIC INIT?
+<14:10> 00001 - selects mipi divider ratio 0000 - div0 mode, 1111 - div16 mode. What is div0 and why is this set to 1 for 3.6Gbps? There are 5 bits not 4.\\
+200 & MIPIANAINIT & 0x155 & NA & B<3:0> & <3:0> programs gain for equalization, 0000 - min gain , 1111 - max gain. How is this set based on API?\\
+\addlinespace
+201 & MIPIANAINIT & 0x156 & 15:0 & 0x0015 & Half power mode 0x0015
+Default mode 0x001A
+<3:0> programs mipi gain 0000 - lowest gain, 1111 - max gain, default - 1010, half swing mode - 0101.
+<4> 1- Marked as unused. Correct the description if it is set to 1 else set to 0.\\
+202 & MIPIEN & 0x112 & NA & B<0> & <0> toggle with 1ms delay? MIPI Transmission Start. This bit will be used to start the MIPI Transmission.Even though it is enabled ,the transmission will only start when it has configured number of  datas.Clear and Set this bit for next MIPI Transmission. Why is this toggled and why is there a 1ms delay?
+Where are the remaining parameters set, like device id, virtual channel, compression mode, fft size etc?\\
+203 & MIPIEN & 0x113 & NA & B<0>,
+B<1> & <0> 1 - Controller Enable. 0x0 -- Resets all the blocks except SPI Slaves ,SYNC Generator and MIPI Controller
+<1> 1 - MIPI Digital Enable. 0x0 -- Resets MIPI Digital Controller except MIPI SPI Slave
+Why not write the entire register as 0x0003? Which other API is writing this register?\\
+204 & LOOUTEN (1) & 0xB0 & NA & B<7> & Should be classified as a test mode API.
+<7> 0 - Enable for LO Out mode (for cascading). PLL2 LO OUT is disabled.\\
+205 & LOOUTEN (1) & 0x30 & NA & B<7> & <7> 1 - Enable for LO Out mode (for cascading). PLL1 LO OUT is enabled.\\
+\addlinespace
+206 & LOOUTEN (2) & 0x30 & NA & B<7> & <7> 0 - Enable for LO Out mode (for cascading). PLL1 LO OUT is disabled.\\
+207 & LOOUTEN (2) & 0xB0 & NA & B<7> & <7> 1 - Enable for LO Out mode (for cascading). PLL2 LO OUT is enabled.\\
+208 & LOOUTDIS (1) & 0x30 & NA & B<7> & Should be classified as a test mode API.
+<7> 0 - Enable for LO Out mode (for cascading). PLL1 LO OUT is disabled.\\
+209 & LOOUTDIS (2) & 0xB0 & NA & B<7> & <7> 0 - Enable for LO Out mode (for cascading). PLL2 LO OUT is disabled.\\
+210 & CASCADE\_LOOUTEN & 0x30 & NA & B<7> & Set 0x00C3
+ADD API debug mode, read before write. If 0x30, B<6,1,0> !=1 Error PLL1CLKEN should be active before cascading LO.
+ADD API debug mode - report error if 0x2C B<2,0> != 1, or B<7>|B<4> !=1, error message - VCO FANOUT should be enabled before CASCADE\_LOOUTEN\\
+\bottomrule
+\end{tabular}

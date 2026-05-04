@@ -1,0 +1,197 @@
+---
+title: "Makefile Tutorial"
+author: "Quantum Learn"
+date: "2025-05-08"
+output:
+  beamer_presentation:
+    theme: CambridgeUS
+    latex_engine: lualatex
+    fonttheme: professionalfonts
+  ioslides_presentation: default
+  slidy_presentation: default
+monofont: "JetBrains Mono NL"
+---
+
+```{r setup, include=FALSE, warning=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Simple Makefile Tutorial with Examples
+
+Makefiles are used to automate the build process of software projects. This 
+tutorial covers the basics of writing Makefiles with practical examples.
+
+Why use Makefiles?
+
+- Automation: Automates repetitive compilation tasks.
+
+- Efficiency: Only recompile files that have changed, saving time.
+
+- Organization: Organizes the build process in a clear, structured way.
+
+- Portability: Provides a consistent build process across different systems.
+
+- Scalability: Handles complex projects with many source files.
+
+## Table of Contents
+1. [Basic Structure](#basic-structure)
+
+2. [Variables](#variables)
+
+3. [Pattern Rules](#pattern-rules)
+
+4. [Phony Targets](#phony-targets)
+
+5. [Advanced Features](#advanced-features)
+
+6. [Complete Example](#complete-example)
+
+## Basic Structure
+
+A Makefile consists of rules with the following format:
+
+```makefile
+target: dependencies
+    command
+```
+
+- **target**: The file to be generated
+- **dependencies**: Files needed to create the target
+- **command**: Action to create the target (must be indented with TAB)
+
+## Example 1: Simple Compilation
+
+```makefile
+# Compile a single C program
+hello: hello.c
+    gcc hello.c -o hello
+```
+
+Run with:
+```bash
+make hello
+```
+
+## Variables
+
+Variables make Makefiles more maintainable.
+
+```makefile
+# Define variables
+CC = gcc
+CFLAGS = -Wall -g
+
+# Use variables
+hello: hello.c
+    $(CC) $(CFLAGS) hello.c -o hello
+```
+
+## Pattern Rules
+
+Use patterns to handle multiple files of the same type.
+
+```makefile
+# Pattern rule for .c to .o
+%.o: %.c
+    $(CC) $(CFLAGS) -c $< -o $@
+
+# $< = first dependency
+# $@ = target name
+```
+
+## Phony Targets
+
+Targets that don't represent files (like "clean").
+
+```makefile
+.PHONY: clean
+
+clean:
+    rm -f *.o hello
+```
+
+Run with:
+```bash
+make clean
+```
+
+## Advanced Features
+
+- Automatic Variables
+
+- Functions
+
+
+## Automatic Variables:
+
+- `$@`: Target name
+
+- `$<`: First dependency
+
+- `$^`: All dependencies
+
+- `$?`: All newer dependencies
+
+## Functions:
+```makefile
+# Get all .c files
+SRCS = $(wildcard *.c)
+
+# Convert .c to .o
+OBJS = $(patsubst %.c,%.o,$(SRCS))
+```
+
+## Complete Example
+
+Here's a complete Makefile for a multi-file C project:
+
+```makefile
+# Variables
+CC = gcc
+CFLAGS = -Wall -g
+SRCS = $(wildcard *.c)
+OBJS = $(patsubst %.c,%.o,$(SRCS))
+TARGET = myprogram
+
+# Default target
+$(TARGET): $(OBJS)
+    $(CC) $(CFLAGS) $^ -o $@
+
+# Pattern rule
+%.o: %.c
+    $(CC) $(CFLAGS) -c $< -o $@
+
+# Phony targets
+.PHONY: clean
+
+clean:
+    rm -f $(OBJS) $(TARGET)
+
+# Help target
+.PHONY: help
+help:
+    @echo "Available targets:"
+    @echo "  all     - Build the program (default)"
+    @echo "  clean   - Remove generated files"
+    @echo "  help    - Show this help message"
+```
+
+## Common Commands
+
+```bash
+make            # Build default target (first one)
+make target     # Build specific target
+make -n         # Dry run (show commands without executing)
+make -j4        # Run with 4 parallel jobs
+make clean      # Clean up
+```
+
+This covers the basics of Makefiles. They can become much more complex, but these fundamentals will handle most small to medium projects.
+
+## Resources
+
+- GNU Make Manual: https://www.gnu.org/software/make/manual/
+
+- Online tutorials (search for "Makefile tutorial")
+
+- Example Makefiles from open-source projects.

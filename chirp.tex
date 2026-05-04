@@ -1,0 +1,3451 @@
+\documentclass[pstricks, 11pt]{article}
+\usepackage{amsmath}
+\usepackage{esint}
+\usepackage{changepage}
+%\usepackage{newpxtext}
+%\usepackage{fontspec}
+%\usepackage[fullfamily,opticals,footnotefigures]{MinionPro}
+%\usepackage[T1]{fontenc}
+%\usepackage{MyriadPro}
+%\usepackage[medfamily,footnotefigures]{MyriadPro}
+\usepackage{tikz}
+\usepackage{siunitx}
+\usepackage{carshapes}
+\usepackage{media9}
+\usepackage[customcolors]{hf-tikz}
+\usepackage{pdflscape}
+%\usepackage{kpfonts}
+%\usepackage[active,graphics,tightpage]{preview}
+\usetikzlibrary{patterns}
+\usetikzlibrary{arrows}
+\usetikzlibrary{positioning}
+\usetikzlibrary{decorations.text}
+\usetikzlibrary{decorations.pathmorphing}
+\usetikzlibrary{decorations.pathreplacing}
+\usetikzlibrary{mindmap,trees,shadows}
+\usetikzlibrary{bending,arrows.meta}
+\usetikzlibrary{shadows,arrows.meta,positioning,backgrounds,fit,chains,scopes}
+\usetikzlibrary{shapes.geometric}
+\usetikzlibrary{shapes.misc, positioning}
+\usetikzlibrary{intersections}
+\usepackage[most]{tcolorbox}
+\usepackage{varwidth}
+\usepackage{pgfplots}
+\usepackage{tikz-3dplot}
+\usepackage{amsmath}
+%\usetikzlibrary{tikzmark}
+\usetikzlibrary{math}
+\usetikzlibrary{calc}
+\usetikzlibrary{fit}
+\usepackage{lscape}
+\usepackage{tikz-dimline}
+\usepackage[dvipsnames]{xcolor}
+\usetikzlibrary{trees}
+%\usepackage{inconsolata}
+
+\usepackage[usenames,dvipsnames]{pstricks}
+\usepackage{helvet}
+\usepackage{pst-grad} 
+\usepackage{pst-plot}
+
+\addmediapath{./Movies/}
+
+%\renewcommand{\familydefault}{\sfdefault}
+
+%\usepackage{fontspec}
+%\setmainfont[]{Palatino Linotype}
+%\usepackage{fontspec}
+%\setmainfont{Arial}
+%\usepackage{helvet}
+%\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{fontspec}
+\newfontfamily{\arial}{Arial}
+\newfontfamily{\arialbold}{Arial Bold}
+\newfontfamily{\arialnarrow}{Arial Narrow}
+
+%\usepackage{kpfonts,baskervald}
+
+%\renewcommand{\sfdefault}{fav}
+%\newenvironment{calibrifont}{\fontfamily{calibri}\selectfont}{\par}
+\renewcommand{\rmdefault}{phv} % Arial
+\renewcommand{\sfdefault}{phv} % Arial
+
+\pgfdeclarepatternformonly{north east lines wide}{\pgfqpoint{-1pt}{-1pt}}{\pgfqpoint{10pt}{10pt}}{\pgfqpoint{9pt}{9pt}}%
+{
+  \pgfsetlinewidth{0.4pt}
+  \pgfpathmoveto{\pgfqpoint{0pt}{0pt}}
+  \pgfpathlineto{\pgfqpoint{9.1pt}{9.1pt}}
+  \pgfusepath{stroke}
+}
+
+\makeatletter
+% Standard Values for Parameters
+\newcommand{\tikzcuboid@shiftx}{0}
+\newcommand{\tikzcuboid@shifty}{0}
+\newcommand{\tikzcuboid@dimx}{3}
+\newcommand{\tikzcuboid@dimy}{3}
+\newcommand{\tikzcuboid@dimz}{3}
+\newcommand{\tikzcuboid@scale}{1}
+\newcommand{\tikzcuboid@densityx}{1}
+\newcommand{\tikzcuboid@densityy}{1}
+\newcommand{\tikzcuboid@densityz}{1}
+\newcommand{\tikzcuboid@rotation}{0}
+\newcommand{\tikzcuboid@anglex}{0}
+\newcommand{\tikzcuboid@angley}{90}
+\newcommand{\tikzcuboid@anglez}{225}
+\newcommand{\tikzcuboid@scalex}{1}
+\newcommand{\tikzcuboid@scaley}{1}
+\newcommand{\tikzcuboid@scalez}{sqrt(0.5)}
+\newcommand{\tikzcuboid@linefront}{black}
+\newcommand{\tikzcuboid@linetop}{black}
+\newcommand{\tikzcuboid@lineright}{black}
+\newcommand{\tikzcuboid@fillfront}{white}
+\newcommand{\tikzcuboid@filltop}{white}
+\newcommand{\tikzcuboid@fillright}{white}
+\newcommand{\tikzcuboid@shaded}{N}
+\newcommand{\tikzcuboid@shadecolor}{black}
+\newcommand{\tikzcuboid@shadeperc}{25}
+\newcommand{\tikzcuboid@emphedge}{N}
+\newcommand{\tikzcuboid@emphstyle}{thick}
+
+% Definition of Keys
+\define@key{tikzcuboid}{shiftx}[\tikzcuboid@shiftx]{\renewcommand{\tikzcuboid@shiftx}{#1}}
+\define@key{tikzcuboid}{shifty}[\tikzcuboid@shifty]{\renewcommand{\tikzcuboid@shifty}{#1}}
+\define@key{tikzcuboid}{dimx}[\tikzcuboid@dimx]{\renewcommand{\tikzcuboid@dimx}{#1}}
+\define@key{tikzcuboid}{dimy}[\tikzcuboid@dimy]{\renewcommand{\tikzcuboid@dimy}{#1}}
+\define@key{tikzcuboid}{dimz}[\tikzcuboid@dimz]{\renewcommand{\tikzcuboid@dimz}{#1}}
+\define@key{tikzcuboid}{scale}[\tikzcuboid@scale]{\renewcommand{\tikzcuboid@scale}{#1}}
+\define@key{tikzcuboid}{densityx}[\tikzcuboid@densityx]{\renewcommand{\tikzcuboid@densityx}{#1}}
+\define@key{tikzcuboid}{densityy}[\tikzcuboid@densityy]{\renewcommand{\tikzcuboid@densityy}{#1}}
+\define@key{tikzcuboid}{densityz}[\tikzcuboid@densityz]{\renewcommand{\tikzcuboid@densityz}{#1}}
+\define@key{tikzcuboid}{rotation}[\tikzcuboid@rotation]{\renewcommand{\tikzcuboid@rotation}{#1}}
+\define@key{tikzcuboid}{anglex}[\tikzcuboid@anglex]{\renewcommand{\tikzcuboid@anglex}{#1}}
+\define@key{tikzcuboid}{angley}[\tikzcuboid@angley]{\renewcommand{\tikzcuboid@angley}{#1}}
+\define@key{tikzcuboid}{anglez}[\tikzcuboid@anglez]{\renewcommand{\tikzcuboid@anglez}{#1}}
+\define@key{tikzcuboid}{scalex}[\tikzcuboid@scalex]{\renewcommand{\tikzcuboid@scalex}{#1}}
+\define@key{tikzcuboid}{scaley}[\tikzcuboid@scaley]{\renewcommand{\tikzcuboid@scaley}{#1}}
+\define@key{tikzcuboid}{scalez}[\tikzcuboid@scalez]{\renewcommand{\tikzcuboid@scalez}{#1}}
+\define@key{tikzcuboid}{linefront}[\tikzcuboid@linefront]{\renewcommand{\tikzcuboid@linefront}{#1}}
+\define@key{tikzcuboid}{linetop}[\tikzcuboid@linetop]{\renewcommand{\tikzcuboid@linetop}{#1}}
+\define@key{tikzcuboid}{lineright}[\tikzcuboid@lineright]{\renewcommand{\tikzcuboid@lineright}{#1}}
+\define@key{tikzcuboid}{fillfront}[\tikzcuboid@fillfront]{\renewcommand{\tikzcuboid@fillfront}{#1}}
+\define@key{tikzcuboid}{filltop}[\tikzcuboid@filltop]{\renewcommand{\tikzcuboid@filltop}{#1}}
+\define@key{tikzcuboid}{fillright}[\tikzcuboid@fillright]{\renewcommand{\tikzcuboid@fillright}{#1}}
+\define@key{tikzcuboid}{shaded}[\tikzcuboid@shaded]{\renewcommand{\tikzcuboid@shaded}{#1}}
+\define@key{tikzcuboid}{shadecolor}[\tikzcuboid@shadecolor]{\renewcommand{\tikzcuboid@shadecolor}{#1}}
+\define@key{tikzcuboid}{shadeperc}[\tikzcuboid@shadeperc]{\renewcommand{\tikzcuboid@shadeperc}{#1}}
+\define@key{tikzcuboid}{emphedge}[\tikzcuboid@emphedge]{\renewcommand{\tikzcuboid@emphedge}{#1}}
+\define@key{tikzcuboid}{emphstyle}[\tikzcuboid@emphstyle]{\renewcommand{\tikzcuboid@emphstyle}{#1}}
+% Commands
+\newcommand{\tikzcuboid}[1]{
+    \setkeys{tikzcuboid}{#1} % Process Keys passed to command
+    \pgfmathsetmacro{\vectorxx}{\tikzcuboid@scalex*cos(\tikzcuboid@anglex)}
+    \pgfmathsetmacro{\vectorxy}{\tikzcuboid@scalex*sin(\tikzcuboid@anglex)}
+    \pgfmathsetmacro{\vectoryx}{\tikzcuboid@scaley*cos(\tikzcuboid@angley)}
+    \pgfmathsetmacro{\vectoryy}{\tikzcuboid@scaley*sin(\tikzcuboid@angley)}
+    \pgfmathsetmacro{\vectorzx}{\tikzcuboid@scalez*cos(\tikzcuboid@anglez)}
+    \pgfmathsetmacro{\vectorzy}{\tikzcuboid@scalez*sin(\tikzcuboid@anglez)}
+    \begin{scope}[xshift=\tikzcuboid@shiftx, yshift=\tikzcuboid@shifty, scale=\tikzcuboid@scale, rotate=\tikzcuboid@rotation, x={(\vectorxx,\vectorxy)}, y={(\vectoryx,\vectoryy)}, z={(\vectorzx,\vectorzy)}]
+    \pgfmathsetmacro{\steppingx}{1/\tikzcuboid@densityx}
+    \pgfmathsetmacro{\steppingy}{1/\tikzcuboid@densityy}
+    \pgfmathsetmacro{\steppingz}{1/\tikzcuboid@densityz}
+    \newcommand{\dimx}{\tikzcuboid@dimx}
+    \newcommand{\dimy}{\tikzcuboid@dimy}
+    \newcommand{\dimz}{\tikzcuboid@dimz}
+    \pgfmathsetmacro{\secondx}{2*\steppingx}
+    \pgfmathsetmacro{\secondy}{2*\steppingy}
+    \pgfmathsetmacro{\secondz}{2*\steppingz}
+    \foreach \x in {\steppingx,\secondx,...,\dimx}
+    {   \foreach \y in {\steppingy,\secondy,...,\dimy}
+        {   \pgfmathsetmacro{\lowx}{(\x-\steppingx)}
+            \pgfmathsetmacro{\lowy}{(\y-\steppingy)}
+            \filldraw[fill=\tikzcuboid@fillfront,draw=\tikzcuboid@linefront] (\lowx,\lowy,\dimz) -- (\lowx,\y,\dimz) -- (\x,\y,\dimz) -- (\x,\lowy,\dimz) -- cycle;
+
+        }
+    }
+    \foreach \x in {\steppingx,\secondx,...,\dimx}
+    {   \foreach \z in {\steppingz,\secondz,...,\dimz}
+        {   \pgfmathsetmacro{\lowx}{(\x-\steppingx)}
+            \pgfmathsetmacro{\lowz}{(\z-\steppingz)}
+            \filldraw[fill=\tikzcuboid@filltop,draw=\tikzcuboid@linetop] (\lowx,\dimy,\lowz) -- (\lowx,\dimy,\z) -- (\x,\dimy,\z) -- (\x,\dimy,\lowz) -- cycle;
+        }
+    }
+    \foreach \y in {\steppingy,\secondy,...,\dimy}
+    {   \foreach \z in {\steppingz,\secondz,...,\dimz}
+        {   \pgfmathsetmacro{\lowy}{(\y-\steppingy)}
+            \pgfmathsetmacro{\lowz}{(\z-\steppingz)}
+            \filldraw[fill=\tikzcuboid@fillright,draw=\tikzcuboid@lineright] (\dimx,\lowy,\lowz) -- (\dimx,\lowy,\z) -- (\dimx,\y,\z) -- (\dimx,\y,\lowz) -- cycle;
+        }
+    }
+    \ifthenelse{\equal{\tikzcuboid@emphedge}{Y}}%
+        {\draw[\tikzcuboid@emphstyle](0,\dimy,0) -- (\dimx,\dimy,0) -- (\dimx,\dimy,\dimz) -- (0,\dimy,\dimz) -- cycle;%
+        \draw[\tikzcuboid@emphstyle] (0,0,\dimz) -- (0,\dimy,\dimz) -- (\dimx,\dimy,\dimz) -- (\dimx,0,\dimz) -- cycle;%
+        \draw[\tikzcuboid@emphstyle](\dimx,0,0) -- (\dimx,\dimy,0) -- (\dimx,\dimy,\dimz) -- (\dimx,0,\dimz) -- cycle;%
+        }%
+        {}
+    \end{scope}
+}
+
+\makeatother
+
+\definecolor{darkblue}{HTML}{1f4e79}
+\definecolor{lightblue}{HTML}{00b0f0}
+\definecolor{salmon}{HTML}{ff9c6b}
+
+% Define parallelepiped shape:
+\makeatletter
+\pgfkeys{/pgf/.cd,
+  parallelepiped offset x/.initial=2mm,
+  parallelepiped offset y/.initial=2mm
+}
+\pgfdeclareshape{parallelepiped}
+{
+  \inheritsavedanchors[from=rectangle] % this is nearly a rectangle
+  \inheritanchorborder[from=rectangle]
+  \inheritanchor[from=rectangle]{north}
+  \inheritanchor[from=rectangle]{north west}
+  \inheritanchor[from=rectangle]{north east}
+  \inheritanchor[from=rectangle]{center}
+  \inheritanchor[from=rectangle]{west}
+  \inheritanchor[from=rectangle]{east}
+  \inheritanchor[from=rectangle]{mid}
+  \inheritanchor[from=rectangle]{mid west}
+  \inheritanchor[from=rectangle]{mid east}
+  \inheritanchor[from=rectangle]{base}
+  \inheritanchor[from=rectangle]{base west}
+  \inheritanchor[from=rectangle]{base east}
+  \inheritanchor[from=rectangle]{south}
+  \inheritanchor[from=rectangle]{south west}
+  \inheritanchor[from=rectangle]{south east}
+  \backgroundpath{
+    % store lower right in xa/ya and upper right in xb/yb
+    \southwest \pgf@xa=\pgf@x \pgf@ya=\pgf@y
+    \northeast \pgf@xb=\pgf@x \pgf@yb=\pgf@y
+    \pgfmathsetlength\pgfutil@tempdima{\pgfkeysvalueof{/pgf/parallelepiped
+      offset x}}
+    \pgfmathsetlength\pgfutil@tempdimb{\pgfkeysvalueof{/pgf/parallelepiped
+      offset y}}
+    \def\ppd@offset{\pgfpoint{\pgfutil@tempdima}{\pgfutil@tempdimb}}
+    \pgfpathmoveto{\pgfqpoint{\pgf@xa}{\pgf@ya}}
+    \pgfpathlineto{\pgfqpoint{\pgf@xb}{\pgf@ya}}
+    \pgfpathlineto{\pgfqpoint{\pgf@xb}{\pgf@yb}}
+    \pgfpathlineto{\pgfqpoint{\pgf@xa}{\pgf@yb}}
+    \pgfpathclose
+    \pgfpathmoveto{\pgfqpoint{\pgf@xb}{\pgf@ya}}
+    \pgfpathlineto{\pgfpointadd{\pgfpoint{\pgf@xb}{\pgf@ya}}{\ppd@offset}}
+    \pgfpathlineto{\pgfpointadd{\pgfpoint{\pgf@xb}{\pgf@yb}}{\ppd@offset}}
+    \pgfpathlineto{\pgfpointadd{\pgfpoint{\pgf@xa}{\pgf@yb}}{\ppd@offset}}
+    \pgfpathlineto{\pgfqpoint{\pgf@xa}{\pgf@yb}}
+    \pgfpathmoveto{\pgfqpoint{\pgf@xb}{\pgf@yb}}
+    \pgfpathlineto{\pgfpointadd{\pgfpoint{\pgf@xb}{\pgf@yb}}{\ppd@offset}}
+  }
+}
+\makeatother
+
+\tikzset{%
+    body/.style={inner sep=0pt,outer sep=0pt,shape=rectangle,draw,thick,pattern=north east lines wide},
+    dimen/.style={<->,>=latex,thin,every rectangle node/.style={fill=white,midway}},
+    symmetry/.style={dashed,thin},
+}
+
+\tikzset{
+  % Dark blue blocks
+  block/.style={
+    parallelepiped,fill=white, draw,
+    minimum width=0.8cm,
+    minimum height=2.4cm,
+    parallelepiped offset x=0.5cm,
+    parallelepiped offset y=0.5cm,
+    path picture={
+      \draw[top color=darkblue,bottom color=darkblue]
+        (path picture bounding box.south west) rectangle 
+        (path picture bounding box.north east);
+    },
+    text=white,
+  },
+  % Orange-ish blocks
+  conv/.style={
+    parallelepiped,fill=white, draw,
+    minimum width=0.8cm,
+    minimum height=2.4cm,
+    parallelepiped offset x=0.5cm,
+    parallelepiped offset y=0.5cm,
+    path picture={
+      \draw[top color=salmon,bottom color=salmon]
+        (path picture bounding box.south west) rectangle 
+        (path picture bounding box.north east);
+    },
+    text=white,
+  },
+  % Taller Light blue blocks:
+  plate/.style={
+    parallelepiped,fill=white, draw,
+    minimum width=0.1cm,
+    minimum height=7.4cm,
+    parallelepiped offset x=0.5cm,
+    parallelepiped offset y=0.5cm,
+    path picture={
+      \draw[top color=lightblue,bottom color=lightblue]
+        (path picture bounding box.south west) rectangle 
+        (path picture bounding box.north east);
+    },
+    text=white,
+  },
+  % Arrows between blocks:
+  link/.style={
+    color=lightblue,
+    line width=2mm,
+  },
+}
+
+\newcommand{\transreceptor}[3]{%
+  \path [linepart] (#1.east) -- node [above] {\scriptsize #2} (#3);}
+
+\newdimen\parboxheight
+
+\makeatletter
+\newcommand*{\org@iiiparbox}{}
+\let\org@iiiparbox\@iiiparbox
+\renewcommand*{\@iiiparbox}[2]{%
+  \ifx\relax#2%
+    \setlength{\parboxheight}{0pt}%
+  \else
+    \setlength{\parboxheight}{#2}%
+  \fi
+  \org@iiiparbox{#1}{#2}%
+}
+\makeatother
+
+\begin{document}
+\usetikzlibrary {math} 
+\setlength{\fboxsep}{-.1\fboxrule}
+\setlength{\fboxrule}{0.6pt}
+
+%\PreviewEnvironment{tikzpicture}
+
+Hello from Steradian Radar team!
+
+\tikzset{declare function={f(\x)=sin(540*\x);}}
+\begin{tikzpicture}
+ \draw[thick,-latex] (0,-2) -- (0,5)node[right] {$\varphi$};
+ \draw[thick,-latex] (-1,0) -- (10,0)node[below] {$x$};
+ \draw[domain=0:9.5,variable=\x,samples=500] plot
+ ({\x-0.4*exp(-(\x-2)*(\x-2))-0.4*exp(-(\x-8)*(\x-8))},{f(\x)});
+   %\draw[smooth,samples=1000,domain=0.0:2.2]
+   %  plot(\x,{8*\x-32.4*\x^2+53.48*\x^3-42.11*\x^4+17.594*\x^5
+   %  -3.99*\x^6+0.465713*\x^7-0.0217374*\x^8});
+ \draw[latex-latex] (1,2) -- (7,2) node[midway,above]{$\lambda$};
+\end{tikzpicture}
+
+%\begin{tikzpicture}
+% \draw[thick,-latex] (0,-2) -- (0,5)node[right] {$\varphi$};
+% \draw[thick,-latex] (-1,0) -- (10,0)node[below] {$x$};
+% \draw[domain=0:9.5,variable=\x,samples=500] plot
+% ({\x-0.4*exp(-(\x-2)*(\x-2))-0.4*exp(-(\x-8)*(\x-8))},{f(\x)});
+% \draw[latex-latex] (1,2) -- (7,2) node[midway,above]{$\lambda$};
+%\end{tikzpicture}
+\vspace{1cm}
+\begin{tikzpicture}[xscale=2.5]
+ \draw[thin,dashed,gray] (2,6.5) -- (2,0);
+ \draw[thin,dashed,gray] (2.5,6.5) -- (2.5,0);
+ \draw[thin,dashed,gray] (3.5,6.5) -- (3.5,0);
+ \draw[thin,dashed,gray] (4.5,6.5) -- (4.5,0);
+ \draw[thin,dashed,gray] (6.5,6.5) -- (6.5,0);
+ \draw[thin,dashed,gray] (6.3,5) -- (6.8,5);
+ \draw[thin,dashed,gray] (4.2,3) -- (6.8,3);
+ \draw[ultra thick] (1,4) -- (2,5);
+ \draw[thick] (2,5) -- (2.5,2);
+ \draw[thick,dashed,blue] (2.5,2) -- (3.5,2) node [midway, above] {Wait};
+ \draw[thick,red, align=left] (3.5,2) -- (4.0,2.5) node[midway, below=0.07cm, rotate=23] {Pre-ramp};
+ %\draw[thick,red][decoration={text along path,
+ %   text={pre-ramp},text align={center}},decorate] (3.5,2) -- (4.0,2.5);
+ \draw[thick,green, align=left] (4.0,2.5) -- (4.5,3) node[midway, below=0.07cm, rotate=23] {Sample \\discard};
+ \draw[ultra thick] (4.5,3) -- (6.5,5);
+ \node [rotate=23] at (5.5,4) {$\iint$};
+ \draw[thick]     (6.5,5) -- (6.67,4);
+ \draw[latex-latex] (2,6.2) -- (2.5,6.2) node[midway, above=0.07cm] {$1.2 \mu$s}
+                                         node[midway, below=0.07cm] {Rampdown};
+ \draw[dimen] (2.5,6.2) -- (6.5,6.2) node[midway] {$27.6 \mu$s (Ramp up time)};
+ \draw[dimen] (4.5,5.2) -- (6.5,5.2) node[midway] {$25.6 \mu$s (valid samples)};
+ \draw[dimen] (3.5,4.5) -- (4.5,4.5) node[midway, above] {$2 \mu s$} 
+                                     node[midway, below] {sync delay};
+ \draw[dimen] (2,5.2) -- (3.5,5.2) node[midway, above] {$8 \mu$s} 
+                                   node[midway, below] {Quiescent time};                                          
+ \draw[dimen] (2,1.3) -- (4.5,1.3) node[midway, below] {Retrace period 10 $\mu$s};
+ \draw[latex-latex,magenta] (6.7,3) -- (6.7,5) node[midway, below, rotate=90] {Net deviation};
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\begin{adjustwidth*}{-4em}{}
+\begin{center}
+    \begin{tikzpicture}[scale=0.7, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, rounded corners, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{130 ramp x 1 TX};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Doppler $\mathrm{FFT_{130}}$};
+        \path (p2.east)+(3.0,0.0) \practica{3}{RX FFT4};
+        \path (p3.east)+(3.0,0.0) \practica{4}{EN, Max in Az};
+        \path (p4.south)+(0.0,-4.0) \practica{5}{CFAR detection};
+        \path (p5.west)+(-3.0,0.0) \practica{6}{LSF (Least Square Filter)};
+        \path (p5.south)+(0.0,-3.0) \practica{9} {10 ramp 13 TX};        
+        \path (p6.west)+(-3.0,0.0) \practica{7}{Doppler correction};
+        \path (p7.west)+(-3.0,0.0) \practica{8}{AoA estimation};
+        \path [line] (p8.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+                
+        % Draw arrows between elements
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.south) -- (p5.north);
+        \path [arr] (p5.west) -- (p6.east);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p9.north) -- (p5.south);
+
+        \path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {}; 
+        \node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, Ramp = $130$}};
+        
+        \path [linelight] (p2.east) +(0.5,0.0) -- +(0.5,2.4) node (t3) {};
+        \node (t4) [above=0.01cm of t3] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, } 
+                                         \textcolor{blue}{DFFT = $1024$}};
+               
+        \path [linelight] (p3.east) +(0.5,0.0) -- +(0.5,1.8) node (t5) {};
+        \node (t6) [above=0.01cm of t5] {\textcolor{black}{Range = $512-\Delta$, }
+                                        \textcolor{blue}{AZ = $16$, }
+                                        \textcolor{black}{DFFT = $1024$}};
+
+        \path [linelight] (p4.south) +(0.0,-1.5) -- +(0.5,-1.5) node (t6) {};
+        \node (t7) [right=-0.2cm of t6] {\textcolor{black}{Range = $512-\Delta$, Doppler = $1024$}};
+
+        \path [linelight] (p5.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t7) {};
+        \node (t8) [below=0.01cm of t7] {\textcolor{black}{$\{R_k,D_k\}$}};
+        
+        \node () [above=0.05cm of p6] {Amplitude $[A]$ estimation};
+
+        \path [linelight] (p6.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t9) {};
+        \node (t10) [below=0.01cm of t9] {\textcolor{black}{$\{R_k,D_k, A_k\}$}};
+
+        \path [linelight] (p9.north) +(0.0,1.0) -- +(0.5,1.0) node (t10) {};
+        \node (t11) [right=-0.2cm of t10,align=left] 
+                             {\parbox[t]{5cm}{\textcolor{black}{Range = $512-\Delta$, RX= $16$, \\ Ramp = $10$, TX = $13$}}};
+
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.south) -- (p5.north);
+        \path [arr] (p5.west) -- (p6.east);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        %\path [arr] (p9.north) -- (p5.south);              
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\tdplotsetmaincoords{70}{110}
+\begin{tikzpicture}[tdplot_main_coords]
+    \draw[thick,->] (0,0,0) -- (3,0,0) node[anchor=north east]{$x$};
+    \draw[thick,->] (0,0,0) -- (0,3,0) node[anchor=north west]{$y$};
+    \draw[thick,->] (0,0,0) -- (0,0,3) node[anchor=south]{$z$};
+    
+    \pgfmathsetmacro{\ax}{1}
+    \pgfmathsetmacro{\ay}{1}
+    \pgfmathsetmacro{\az}{1}
+    
+    \draw[->,red] (0,0,0) -- (\ax,\ay,\az);
+    \draw[dashed,red] (0,0,0) -- (\ax,\ay,0) -- (\ax,\ay,\az);
+    \tdplotgetpolarcoords{\ax}{\ay}{\az}
+    
+    \tdplotsetthetaplanecoords{\tdplotresphi}
+    \tdplotdrawarc[tdplot_rotated_coords]{(0,0,0)}{1}{0}%
+        {\tdplotrestheta}{anchor=west}{$\theta = \tdplotrestheta$}
+        {\tdplotresphi}{anchor=east}{$\phi = \tdplotresphi$}
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}
+    \node[] at (0,0) {STERADIANSEMI};
+\end{tikzpicture}
+
+\begin{tikzpicture}
+\foreach \x in{0,...,4}
+{   
+    \draw (0,\x ,4) -- (4,\x ,4);
+    \draw (\x ,0,4) -- (\x ,4,4);
+    \draw (4,\x ,4) -- (4,\x ,0);
+    \draw (\x ,4,4) -- (\x ,4,0);
+    \draw (4,0,\x ) -- (4,4,\x );
+    \draw (0,4,\x ) -- (4,4,\x );
+}
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\begin{tikzpicture}
+    \tikzcuboid{%
+        shiftx=16cm,%
+        shifty=8cm,%
+        scale=1.00,%
+        rotation=0,%
+        densityx=2,%
+        densityy=2,%
+        densityz=2,%
+        dimx=6,%
+        dimy=3,%
+        dimz=8,%
+        linefront=green!75!black,%
+        linetop=green!50!black,%
+        lineright=green!50!black,%
+        fillfront=blue!25!white,%
+        filltop=green!50!white,%
+        fillright=green!50!white,%
+        emphedge=Y,%
+        emphstyle=thin,
+    }
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\begin{tikzpicture}
+    \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                         minimum height=1.5em,drop shadow]
+    \tikzstyle{box} = [materia, text width=1.8cm, minimum width=2cm,
+                       minimum height=5em, drop shadow]
+    \tikzstyle{boxBig} = [materia, text width=1.8cm, minimum width=5cm,
+                       minimum height=5em, drop shadow]          
+    \tikzstyle{boxSmall} = [materia, text width=0.9cm, minimum width=1cm,
+                       minimum height=5em, drop shadow]                
+    \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+    \tikzstyle{line} = [draw, thick, color=black!50]
+    \tikzstyle{linelight} = [draw, thick, color=black!20]
+
+    \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+    \newcommand{\practicaBig}[2]{node (p#1) [boxBig] {#2}}
+    \newcommand{\practicaSmall}[2]{node (p#1) [boxSmall] {#2}}
+
+    \path \practica {1}{Block1};
+    \path (p1.east)+(1.0,0.0) \practica{2}{Block2};
+    \path (p2.east)+(1.0,0.0) \practica{3}{Block3};
+    \path (p3.east)+(3.0,0.0) \practica{4}{Block$n$};
+    \path (p1.south)+(-2.5,-4.0) \practicaSmall{5}{Chirp Cfg};
+    \path (p5.east)+(0.55,0.0) \practicaSmall{6}{Chirp Cfg};
+    \path (p6.east)+(0.55,0.0) \practicaSmall{7}{Chirp Cfg};
+    \path (p7.east)+(2.55,0.0) \practicaSmall{8}{Chirp Cfg};
+
+    \path [line] (p1.south west) -- (p5.north west);
+    \path [line] (p1.south east) -- (p8.north east);
+    
+    \path [] (p3.east) +(0.5,0.0) -- +(1.0,0.0) node (t1) {$\cdots \cdots$};
+    \path [] (p7.east) +(0.5,0.0) -- +(1.0,0.0) node (t2) {$\cdots \cdots$}; 
+    \path [] (p3.north) +(0.0,0.5) -- +(0.0,0.5) node (t3) {Frame};
+    
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\begin{tikzpicture}
+    \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                         minimum height=1.5em,drop shadow]
+    \tikzstyle{box} = [materia, text width=1.8cm, minimum width=2cm,
+                       minimum height=5em, drop shadow]
+    \tikzstyle{boxBig} = [materia, text width=1.8cm, minimum width=5cm,
+                       minimum height=5em, drop shadow]          
+    \tikzstyle{boxSmall} = [materia, text width=0.9cm, minimum width=1cm,
+                       minimum height=5em, drop shadow]                
+    \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+    \tikzstyle{line} = [draw, thick, color=black!50]
+    \tikzstyle{linelight} = [draw, thick, color=black!20]
+
+    \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+    \newcommand{\practicaBig}[2]{node (p#1) [boxBig] {#2}}
+    \newcommand{\practicaSmall}[2]{node (p#1) [boxSmall] {#2}}
+
+    \path \practica {1}{Block1};
+    \path [] (p1.east) + (0,0) -- +(0.5,0) node(b1) {$\cdots$};
+    \path (b1.east)+(1.0,0.0) \practica{2}{Block1};
+    \path (p2.east)+(1.0,0.0) \practica{3}{Block2};
+    \path [] (p3.east) + (0,0) -- +(0.5,0) node(b2) {$\cdots$};
+    \path (b2.east)+(1.0,0.0) \practica{4}{Block2};
+    \path (p4.east)+(1.0,0.0) \practica{5}{Block3};
+    \path [] (p5.east) + (0,0) -- +(0.5,0) node(b3) {$\cdots$};
+    \path (b3.east)+(1.0,0.0) \practica{6}{Block3};
+    \path [] (p6.east) + (0,0) -- +(0.5,0) node(b3) {$\cdots$};
+    %\path (p1.south)+(-2.5,-4.0) \practicaSmall{7}{Chirp Cfg};
+    %\path (p7.east)+(0.55,0.0) \practicaSmall{8}{Chirp Cfg};
+    %\path (p8.east)+(0.55,0.0) \practicaSmall{9}{Chirp Cfg};
+    %\path (p9.east)+(2.55,0.0) \practicaSmall{10}{Chirp Cfg};
+
+    %\path [line] (p1.south west) -- (p7.north west);
+    %\path [line] (p1.south east) -- (p10.north east);
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p1.west)+(0,1.1) -- ([yshift=1.1cm]p2.east) node [black,midway,yshift=0.5cm] {\footnotesize Repeat $n_1$ times};
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p3.west)+(0,1.1) -- ([yshift=1.1cm]p4.east) node [black,midway,yshift=0.5cm] {\footnotesize Repeat $n_2$ times};
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p5.west)+(0,1.1) -- ([yshift=1.1cm]p6.east) node [black,midway,yshift=0.5cm] {\footnotesize Repeat $n_3$ times};
+    
+    %\path [] (p3.east) +(0.5,0.0) -- +(1.0,0.0) node (t1) {$\cdots \cdots$};
+    %\path [] (p7.east) +(0.5,0.0) -- +(1.0,0.0) node (t2) {$\cdots \cdots$}; 
+    \path [] (p3.north) +(0.0,1.5) -- +(0.0,1.5) node (t3) {Frame};
+    
+\end{tikzpicture}
+
+\vspace{4cm}
+\begin{landscape}
+\begin{adjustwidth*}{}{-8em}
+\begin{tikzpicture}
+    \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                         minimum height=1.5em,drop shadow]
+    \tikzstyle{box} = [materia, text width=1.8cm, minimum width=2cm,
+                       minimum height=5em, drop shadow]
+    \tikzstyle{boxBig} = [materia, text width=1.8cm, minimum width=5cm,
+                       minimum height=5em, drop shadow]          
+    \tikzstyle{boxSmall} = [materia, text width=0.9cm, minimum width=1cm,
+                       minimum height=5em, drop shadow]                
+    \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+    \tikzstyle{line} = [draw, thick, color=black!50]
+    \tikzstyle{linelight} = [draw, thick, color=black!20]
+
+    \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+    \newcommand{\practicaBig}[2]{node (p#1) [boxBig] {#2}}
+    \newcommand{\practicaSmall}[2]{node (p#1) [boxSmall] {#2}}
+
+    \path \practica {1}{Block1\\\scriptsize{$TX_a$}};
+    \path [] (p1.east) + (1,0) \practica {2}{Block2\\\scriptsize{$TX_b$}};
+    \path [] (p2.east) + (0,0) -- +(0.5,0) node(b1) {$\cdots$};
+    \path (b1.east)+(1.0,0.0) \practica{3}{Block$n$\\\scriptsize{$TX_c$}};
+    \path (p3.east)+(1.0,0.0) \practica{4}{Block$n+1$\\\scriptsize{$TX_d$}};
+    \path (p4.east)+(1.0,0.0) \practica{5}{Block$n+2$\\\scriptsize{$TX_d$}};
+    \path [] (p5.east) + (0,0) -- +(0.5,0) node(b2) {$\cdots$};
+    \path (b2.east)+(1.0,0.0) \practica{6}{Block$m$\\\scriptsize{$TX_f$}};
+    \path (p6.east)+(1.0,0.0) \practica{7}{Block$m+1$\\\scriptsize{$TX_g$}};
+    \path (p7.east)+(1.0,0.0) \practica{8}{Block$m+2$\\\scriptsize{$TX_h$}};
+    \path [] (p8.east) + (0,0) -- +(0.5,0) node(b3) {$\cdots$};
+    \path (b3.east)+(1.0,0.0) \practica{9}{Block$p$\\\scriptsize{$TX_i$}};
+    %\path [] (p6.east) + (0,0) -- +(0.5,0) node(b3) {$\cdots$};
+
+    %\path (p1.south)+(-2.5,-4.0) \practicaSmall{7}{Chirp Cfg};
+    %\path (p7.east)+(0.55,0.0) \practicaSmall{8}{Chirp Cfg};
+    %\path (p8.east)+(0.55,0.0) \practicaSmall{9}{Chirp Cfg};
+    %\path (p9.east)+(2.55,0.0) \practicaSmall{10}{Chirp Cfg};
+
+    %\path [line] (p1.south west) -- (p7.north west);
+    %\path [line] (p1.south east) -- (p10.north east);
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p1.west)+(0,1.1) -- ([yshift=1.1cm]p3.east) node [black,midway,yshift=0.7cm] {\footnotesize $n_1$ chirps of ramp to ramp time $t_1$};
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p4.west)+(0,1.1) -- ([yshift=1.1cm]p6.east) node [black,midway,yshift=0.7cm] {\footnotesize $n_2$ chirps of ramp to ramp time $t_2$};
+    \draw [decorate,decoration={brace,amplitude=10pt},xshift=-4pt,yshift=10pt](p7.west)+(0,1.1) -- ([yshift=1.1cm]p9.east) node [black,midway,yshift=0.7cm] {\footnotesize $n_3$ chirps of ramp to ramp time $t_3$};
+    
+    %\path [] (p3.east) +(0.5,0.0) -- +(1.0,0.0) node (t1) {$\cdots \cdots$};
+    %\path [] (p7.east) +(0.5,0.0) -- +(1.0,0.0) node (t2) {$\cdots \cdots$}; 
+    \path [] (p3.north) +(0.0,1) -- +(3,2) node (t3) {Frame consisting of $n_1+n_2+n_3$ chirps};  
+\end{tikzpicture}
+\end{adjustwidth*}
+\end{landscape}
+
+\vspace{4cm}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.7, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {0}{IRU256 HW};
+        %\path \practica {1}{Raw Radar Data};
+        \path (p0.east)+(3.0,0.0) \practica{1}{Raw Radar Data};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Sensor Calibration};
+        \path (p2.east)+(3.0,0.0) \practica{3}{Range and Doppler};
+        \path (p3.east)+(3.0,0.0) \practica{4}{MIMO demodulation};
+        \path (p4.east)+(3.0,0.0) \practica{5}{CFAR detection};
+        \path (p5.south)+(0.0,-3.0) \practica{6}{AoA and point cloud};
+        \path (p6.west)+(-3.0,0.0) \practica{7} {Aoa Refinement};        
+        \path (p7.west)+(-3.0,0.0) \practica{8}{Clustering};
+        \path (p8.west)+(-3.0,0.0) \practica{9}{Tracking/\\Identification};
+        %\path [line] (p8.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \path [line] (p9.west) -- +(-1.0,0.0) node (h1) {};
+        %\node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+        
+        \node[inner sep=0pt, left=0.0cm of h1] (pointcloud) {\includegraphics[width=0.6\textwidth]{pointcloud.png}};
+        \node (h3) [below=0.05cm of pointcloud] {\textcolor{black}{Visualizer}};
+                
+        % Draw arrows between elements
+        \path [arr] (p0.east) -- (p1.west);
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.east) -- (p5.west);
+        \path [arr] (p5.south) -- (p6.north);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p8.west) -- (p9.east);
+        %\path [arr] (p9.north) -- (p5.south);
+
+        %\path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {}; 
+        %\node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, Ramp = $130$}};
+        
+        %\path [linelight] (p2.east) +(0.5,0.0) -- +(0.5,2.4) node (t3) {};
+        %\node (t4) [above=0.01cm of t3] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, } 
+        %                                 \textcolor{blue}{DFFT = $1024$}};
+               
+        %\path [linelight] (p3.east) +(0.5,0.0) -- +(0.5,1.8) node (t5) {};
+        %\node (t6) [above=0.01cm of t5] {\textcolor{black}{Range = $512-\Delta$, }
+        %                                \textcolor{blue}{AZ = $16$, }
+        %                                \textcolor{black}{DFFT = $1024$}};
+
+        %\path [linelight] (p4.south) +(0.0,-1.5) -- +(0.5,-1.5) node (t6) {};
+        %\node (t7) [right=-0.2cm of t6] {\textcolor{black}{Range = $512-\Delta$, Doppler = $1024$}};
+
+        %\path [linelight] (p5.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t7) {};
+        %\node (t8) [below=0.01cm of t7] {\textcolor{black}{$\{R_k,D_k\}$}};
+        
+        %\node () [above=0.05cm of p6] {Amplitude $[A]$ estimation};
+
+        %\path [linelight] (p6.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t9) {};
+        %\node (t10) [below=0.01cm of t9] {\textcolor{black}{$\{R_k,D_k, A_k\}$}};
+
+        %\path [linelight] (p9.north) +(0.0,1.0) -- +(0.5,1.0) node (t10) {};
+        %\node (t11) [right=-0.2cm of t10,align=left] 
+        %                     {\parbox[t]{5cm}{\textcolor{black}{Range = $512-\Delta$, RX= $16$, \\ Ramp = $10$, TX = $13$}}};
+
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        %\path [arr] (p4.south) -- (p5.north);
+        %\path [arr] (p5.west) -- (p6.east);
+        %\path [arr] (p6.west) -- (p7.east);
+        %\path [arr] (p7.west) -- (p8.east);            
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{4cm}
+
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.7, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {0}{SRIR144v3/ SRIR256v2};
+        \path (p0.east)+(3.0,0.0) \practica{1}{Range FFT};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Sensor Calibration};
+        \path (p2.east)+(3.0,0.0) \practica{3}{Doppler and Angle FFT};
+        \path (p3.east)+(3.0,0.0) \practica{4}{CFAR detection};
+        \path (p4.east)+(3.0,0.0) \practica{5}{MIMO demod};
+        \path (p5.south)+(0.0,-3.0) \practica{6}{AoA};
+        \path (p6.west)+(-3.0,0.0) \practica{7} {PC generation/\\Radar mounting correction};        
+        \path (p7.west)+(-3.0,0.0) \practica{8}{Clustering};
+        \path (p8.west)+(-3.0,0.0) \practica{9}{Tracking/\\Identification};
+        %\path [line] (p8.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \path [line] (p9.west) -- +(-1.0,0.0) node (h1) {};
+        %\node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+        
+        \node[inner sep=0pt, left=0.0cm of h1] (pointcloud) {\includegraphics[width=0.6\textwidth]{pointcloud.png}};
+        \node (h3) [below=0.05cm of pointcloud] {\textcolor{black}{Visualizer}};
+                
+        % Draw arrows between elements
+        \path [arr] (p0.east) -- (p1.west);
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.east) -- (p5.west);
+        \path [arr] (p5.south) -- (p6.north);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p8.west) -- (p9.east);
+        %\path [arr] (p9.north) -- (p5.south);
+
+        %\path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {}; 
+        %\node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, Ramp = $130$}};
+        
+        %\path [linelight] (p2.east) +(0.5,0.0) -- +(0.5,2.4) node (t3) {};
+        %\node (t4) [above=0.01cm of t3] {\textcolor{black}{Range = $512-\Delta$, RX = $16$, } 
+        %                                 \textcolor{blue}{DFFT = $1024$}};
+               
+        %\path [linelight] (p3.east) +(0.5,0.0) -- +(0.5,1.8) node (t5) {};
+        %\node (t6) [above=0.01cm of t5] {\textcolor{black}{Range = $512-\Delta$, }
+        %                                \textcolor{blue}{AZ = $16$, }
+        %                                \textcolor{black}{DFFT = $1024$}};
+
+        %\path [linelight] (p4.south) +(0.0,-1.5) -- +(0.5,-1.5) node (t6) {};
+        %\node (t7) [right=-0.2cm of t6] {\textcolor{black}{Range = $512-\Delta$, Doppler = $1024$}};
+
+        %\path [linelight] (p5.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t7) {};
+        %\node (t8) [below=0.01cm of t7] {\textcolor{black}{$\{R_k,D_k\}$}};
+        
+        %\node () [above=0.05cm of p6] {Amplitude $[A]$ estimation};
+
+        %\path [linelight] (p6.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t9) {};
+        %\node (t10) [below=0.01cm of t9] {\textcolor{black}{$\{R_k,D_k, A_k\}$}};
+
+        %\path [linelight] (p9.north) +(0.0,1.0) -- +(0.5,1.0) node (t10) {};
+        %\node (t11) [right=-0.2cm of t10,align=left] 
+        %                     {\parbox[t]{5cm}{\textcolor{black}{Range = $512-\Delta$, RX= $16$, \\ Ramp = $10$, TX = $13$}}};
+
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        %\path [arr] (p4.south) -- (p5.north);
+        %\path [arr] (p5.west) -- (p6.east);
+        %\path [arr] (p6.west) -- (p7.east);
+        %\path [arr] (p7.west) -- (p8.east);            
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{4cm}
+
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.9, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{arr} = [draw, very thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{Radar Module};
+        \path (p1.east)+(6.0,0.0) \practica{2}{PC with Nvidia GPU};
+        \path (p2.east)+(6.0,0.0) \practica{3}{Visualizer};
+        
+        \path [line] (p1.north) -- +(0.0,1.8) -- +(0.3,2.1) node (t1) {}; 
+        \path [line] (p1.north) -- +(0.0,1.8) -- +(-0.3,2.1) node (t2) {}; 
+        
+        \path [] (p1.east) +(2.0,0.0) node (t3) {};
+        \node () [below=0.05cm of t3] {Ethernet};
+        
+        \path [line] (p2.east) -- +(1.8,1.6) node (t4) {};
+        \path [line] (p2.east) -- +(1.8,-1.6) node (t5) {};
+        \path [line] (p3.west) -- +(-1.8,1.6) node (t6) {};
+        \path [line] (p3.west) -- +(-1.8,-1.6) node (t7) {};
+
+        \path [] (p2.east) -- +(2.0,2.0) node (t8) {Pointcloud};
+        \path [] (p2.east) -- +(2.0,-2.0) node (t8) {Cluster};
+                              
+        % Draw arrows between elements
+        \path [arr] (p1.east) -- (p2.west);
+        %\path [arr] (p2.east) -- (p3.west);
+           
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+%\includemedia[width=0.6\linewidth,height=0.6\linewidth,activate=pageopen,
+%passcontext,
+%transparent,
+%addresource=Sample.mp4,
+%flashvars={source=Sample.mp4}
+%]{\includegraphics[width=0.6\linewidth]{penguins}}{VPlayer.swf}
+
+%\includemedia[
+%width=0.6\linewidth,height=0.3375\linewidth, % 16:9
+%activate=pageopen,
+%flashvars={
+%    modestbranding=1 % no YT logo in control bar
+%    &autohide=1      % controlbar autohide
+%    &showinfo=0      % no title and other info before start
+%    &rel=0           % no related videos after end
+%}
+%]{}{http://www.youtube.com/v/r382kfkqAF4?rel=0}
+
+\tcbset{before title={\textcolor{yellow}{\large Important:}~},colback=red!5!white,colframe=red!75!black,fonttitle=\bfseries}
+\begin{tcolorbox}[before={},title=My title]
+   This is a \textbf{tcolorbox}.
+\end{tcolorbox}
+
+$\alpha + \beta = \delta$
+
+\def\centerarc[#1](#2)(#3:#4:#5);%
+%Syntax: [draw options] (center) (initial angle:final angle:radius)
+    {
+    %\draw[#1] ($(#2)+({#5*cos(#3)},{#5*sin(#3)})$) arc (#3:#4:#5);
+    \draw[#1]([shift=(#3:#5)]#2) arc (#3:#4:#5);
+    }
+\begin{tikzpicture}
+ \draw[thick,-latex] (0,-2) -- (0,6)node[right] {$y$};
+ \draw[thick,-latex] (-3,0) -- (5,0)node[below] {$x$};
+ \draw[thick] (0,0) -- (3,4);
+ \draw[thick] (0,0) -- (-1.964,4.598);
+ \foreach \Point/\PointLabel in {(3,4)/{A (3,4)}, (-1.964,4.598)/B}
+        \draw[fill=black] \Point circle (0.05) node[above right] {$\PointLabel$};
+ \centerarc[thick,-latex,black](0,0)(53.13:113.13:1cm);
+ \node [rotate=0] at (0.4,1.3) {$60^\circ$};
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\begin{tikzpicture}[cross/.style={path picture={ 
+  \draw[black]
+(path picture bounding box.south east) -- (path picture bounding box.north west) (path picture bounding box.south west) -- (path picture bounding box.north east);
+}},scale=1.0]
+ \node [draw,circle,cross,minimum width=1 cm](B) at (3,0) {}; 
+ \draw[thick,-latex] node[above] {$x(t)$} (0,0) -- (2.5,0);
+ \draw[thick,-latex] node[below=2.5cm of B] {$f_s$} (3,-3) -- (3,-0.5);
+ \draw[thick,-latex] (3.5,0) -- (6,0) node[above] {$y[n]$};
+\end{tikzpicture}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{blue}
+\begin{equation*}\label{e:barwq}\begin{split}\tikzmarkin{a}(0.2,-0.5)(-0.2,0.65)
+H_c&=\frac{1}{2n} \sum^n_{l=0}(-1)^{l}(n-{l})^{p-2}
+\sum_{l _1+\dots+ l _p=l}\prod^p_{i=1} \binom{n_i}{l _i}\\
+&\quad\cdot[(n-l )-(n_i-l _i)]^{n_i-l _i}\cdot
+\Bigl[(n-l )^2-\sum^p_{j=1}(n_i-l _i)^2\Bigr].\tikzmarkend{a}
+\end{split}\end{equation*}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.8, transform shape, xshift=-8cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{materia2}=[draw, fill=yellow!30,
+                             minimum height=1.5em, drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thick, color=black!50']
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{MIPI PKT 0\\VC0};
+        \path (p1.east)+(1.7,0.0) \practica{2}{MIPI PKT 1\\VC1};
+        \path (p2.east)+(1.7,0.0) \practica{3}{MIPI PKT 2\\VC2};
+        \path (p3.east)+(1.7,0.0) \practica{4}{MIPI PKT 3\\VC3};
+        \path (p4.east)+(3.0,0.0) \practica{5}{MIPI PKT $M-1$};
+        
+        \path [] (p4.east) +(0.2,0.0) -- +(0.7,0.0) node (t1) {$\cdots$};
+        
+        \path (p1.east)+(-1.5,-4.0) \practicaBig{6}{
+                     $ I_{0,0},Q_{0,0},I_{0,1},Q_{0,1},\cdots,I_{0,N-1},Q_{0,N-1}$\hfill\hfill \textbf{[Ramp0]}\\
+                     $ I_{1,0},Q_{1,0},I_{1,1},Q_{1,1},\cdots,I_{1,N-1},Q_{1,N-1}$\hfill\hfill \textbf{[Ramp1]}\\
+                     $ \mathrel{\phantom{I_{1,0},Q_{1,0},I_{1,1},.....=}}\vdots$\\ 
+                     $ I_{k-1,0},Q_{k-1,0},I_{k-1,1},Q_{k-1,1},\cdots,I_{k-1,N-1},Q_{k-1,N-1}$\hfill\hfill \textbf{[Ramp $k-1$]}
+        };
+        
+%        \path (p1.east)+(-2.0,-4.0) \practicaBig{6}{
+%             \begin{equation*}
+%                 \begin{split}
+%                     %\tikzmarkin{b}(0.2,-0.5)(-0.2,0.65)
+%                     & I_{0,0},Q_{0,0},I_{0,1},Q_{0,1},\cdots,I_{0,N-1},Q_{0,N-1}\\
+%                     & I_{1,0},Q_{1,0},I_{1,1},Q_{1,1},\cdots,I_{1,N-1},Q_{1,N-1}\\
+%                     & \mathrel{\phantom{I_{1,0},Q_{1,0},I_{1,1},....=}}\vdots\\
+%                     & I_{k-1,0},Q_{k-1,0},I_{k-1,1},Q_{k-1,1},\cdots,I_{k-1,N-1},Q_{k-1,N-1}
+%                     %\tikzmarkend{b}
+%                \end{split}
+%            \end{equation*}
+%            };
+        \path [line] (p1.south west) -- (p6.north west);
+        \path [line] (p1.south east) -- (p6.north east);
+        
+        \node (n1) [right=1cm of p6] {\parbox[t]{5cm}{\textcolor{black}{$M$ MIPI packets per frame\\ 
+                                                                        $N$ samples per ramp\\ 
+                                                                        $k$ ramps per MIPI packet\\}}};
+        \node (n2) [below=1cm of p6] {\parbox[t]{10cm}{\textcolor{black}{\textbf{For example:} For a frame configuration of 256 ramps/frame, 
+                                                                         4 receivers, 1024 samples/ramp, FFT is disabled, 
+                                                                         MIPI packet size is 32 KB, Data/frame is 4 MB,\\
+                                                                         $M$ = 4MB/32KB = 128, $N$ = 1024, $k$ = 8 
+                                                                         i.e., each MIPI packet consists of data from
+                                                                         8 ramps (each receiver)}}};                    
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{1cm}
+\begin{center}
+    \begin{tikzpicture}
+	    \node [sedan top,body color=blue!50,window color=black!70,minimum width=4cm] at (0,0) {};
+	    \node [sedan top,draw=black!,fill=black!50,minimum width=4cm,rotate=0] at (5,0) {}; 
+	\end{tikzpicture}
+		%\caption{Sedan top.}
+\end{center}
+
+\vspace{1cm}
+
+\begin{adjustwidth*}{-8em}{}
+\begin{center}
+    \begin{tikzpicture}[scale=0.7, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, rounded corners, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{Range FFT};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Range Cal};
+        \path (p2.east)+(3.0,0.0) \practica{3}{MIMO demod};
+        \path (p3.east)+(3.0,0.0) \practica{4}{Phase magnitude cal};
+        \path (p4.east)+(3.0,0.0) \practica{5}{Doppler $\mathrm{FFT_{128}}$};
+        \path (p5.south)+(0.0,-4.0) \practica{6}{RX FFT16};
+        \path (p6.west)+(-3.0,0.0) \practica{7}{CFAR detection};    
+        \path (p7.west)+(-3.0,0.0) \practica{8}{Doppler correction};
+        \path (p8.west)+(-3.0,0.0) \practica{9}{AoA estimation};
+        \path [line] (p9.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+                
+        % Draw arrows between elements
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.east) -- (p5.west);
+        \path [arr] (p5.south) -- (p6.north);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p8.west) -- (p9.east);
+        %\path [arr] (p9.west) -- (p10.east);
+
+        \path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {}; 
+        \node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512$, RX = $4$, Ramp = $64$}};
+        
+        %\path [linelight] (p2.east) +(0.5,0.0) -- +(0.5,2.4) node (t3) {};
+        %\node (t4) [above=0.01cm of t3] {\textcolor{black}{Range = $512-\Delta$, RX = $4$, } 
+        %                                 \textcolor{blue}{DFFT = $128$}};
+               
+        %\path [linelight] (p3.east) +(0.5,0.0) -- +(0.5,1.8) node (t5) {};
+        %\node (t6) [above=0.01cm of t5] {\textcolor{black}{Range = $512$, }
+        %                                \textcolor{black}{RX = $4$, }
+        %                                \textcolor{blue}{DFFT = $128$}};
+
+        %\path [linelight] (p4.south) +(0.0,-1.5) -- +(0.5,-1.5) node (t6) {};
+        %\node (t7) [right=-0.2cm of t6] {\textcolor{black}{Range = $512-\Delta$, Doppler = $1024$}};
+
+        %\path [linelight] (p5.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t7) {};
+        %\node (t8) [below=0.01cm of t7] {\textcolor{black}{$\{R_k,D_k\}$}};
+        
+        %\node () [above=0.05cm of p6] {Amplitude $[A]$ estimation};
+
+        %\path [linelight] (p6.west) +(-0.5,0.0) -- +(-0.5,-1.5) node (t9) {};
+        %\node (t10) [below=0.01cm of t9] {\textcolor{black}{$\{R_k,D_k, A_k\}$}};
+
+        %\path [linelight] (p9.north) +(0.0,1.0) -- +(0.5,1.0) node (t10) {};
+        %\node (t11) [right=-0.2cm of t10,align=left] 
+        %                     {\parbox[t]{5cm}{\textcolor{black}{Range = $512-\Delta$, RX= $16$, \\ Ramp = $10$, TX = $13$}}};
+
+        %\path [arr] (p1.east) -- (p2.west);
+        %\path [arr] (p2.east) -- (p3.west);
+        %\path [arr] (p3.east) -- (p4.west);
+        %\path [arr] (p4.south) -- (p5.north);
+        %\path [arr] (p5.west) -- (p6.east);
+        %\path [arr] (p6.west) -- (p7.east);
+        %\path [arr] (p7.west) -- (p8.east);
+        %\path [arr] (p9.north) -- (p5.south);              
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=0.8]
+ \draw[thick] (0,0) -- (0,0.2) -- (0.2,0.2) -- (0.2,0.1) -- (0.4,0.1) -- (0.4,0.3) -- (0.6,0.3) -- (0.6,0.2) --
+              (0.8,0.2) -- (0.8,0.4) -- (1.0,0.4) -- (1.0,0.3) -- (1.2,0.3) -- (1.2,0.5) -- (1.4,0.5) --
+              (1.4,0.4) -- (1.6,0.4) -- (1.6,0.6) -- (1.8,0.6) -- (1.8,0.5) -- (2.0,0.5) -- (2.0, 0.7) -- (2.2, 0.7);
+ \draw[thick] (6,1.9) -- (6,2.1) -- (6.2,2.1) -- (6.2,2) -- (6.4,2) -- (6.4,2.2) -- (6.6,2.2) -- (6.6,2.1) --
+              (6.8,2.1) -- (6.8,2.3) -- (7.0,2.3) -- (7.0,2.2) -- (7.2,2.2) -- (7.2,2.4) -- (7.4,2.4);
+ \draw[thin,dashed,gray] (0,0) -- (7.4,2.4);
+ 
+ \draw[thin,dashed,gray] (-0.55,0) -- (0,0);
+ \draw[thin,dashed,gray] (-0.55,2.4) -- (7.4,2.4);
+
+ \draw[latex-latex] (-0.5,0) -- (-0.5,2.4) node[midway](m1){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_1$}};
+
+ \draw[thin,gray] (7.4,-0.7) -- (7.4,2.6);
+ %\draw[thick] (7.4,2.4) -- (7.6,2.4) -- (7.6,2.1) -- (7.7,2.1) -- (7.7,1.8) -- (7.8,1.8) -- (7.8,1.5) --
+ %             (7.9,1.5) -- (7.9,1.2) -- (8,1.2) -- (8,0.9) -- (8.1,0.9) -- (8.1,0.6) -- (8.2,0.6) --
+ %             (8.2,0.3) -- (8.3,0.3) -- (8.3,0.0);
+ \draw[thick] (7.4,2.4) -- (7.4,2.1) -- (7.5,2.1) -- (7.5,1.8) -- (7.6,1.8) -- (7.6,1.5) --
+              (7.7,1.5) -- (7.7,1.2) -- (7.8,1.2) -- (7.8,0.9) -- (7.9,0.9) -- (7.9,0.6) -- (8,0.6) --
+              (8,0.3) -- (8.1,0.3) -- (8.1,0.0);
+ \draw[thin,dashed,gray] (7.4,2.4) -- (8.1,0);
+
+ \draw[thin,gray] (0,-0.7) -- (0,0.2);
+ %\draw[thin,gray] (7.4,-0.7) -- (7.4,2.6);
+ \draw[thin,gray] (8.1,-0.7) -- (8.1,0.2);
+ \draw[latex-latex] (0,-0.5) -- (7.4,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (7.4,-0.5) -- (8.1,-0.5) node[midway,above](m3){$t_3$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=1]
+ \draw[thin,dashed,gray] (-0.55,2.5) -- (0.55,2.5);
+ \draw[thin,dashed,gray] (-1.55,0) -- (0,0);
+ \draw[thick] (0,0) -- (0.5,2.5) -- (1.2,0) -- (2,4) -- (3,0);
+ \draw[thin,dashed,gray] (-1.55,4) -- (2.05,4);
+ \draw[latex-latex] (-0.5,0) -- (-0.5,2.5) node[midway](m1){};
+ \draw[latex-latex] (-1.5,0) -- (-1.5,4) node[midway](m2){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_1$}};
+ \node (l2) [left=-0.25cm of m2] {\textcolor{black}{$BW_2$}};
+ \draw[thin,gray] (0,-0.7) -- (0,0.2);
+ \draw[thin,gray] (0.5,-0.7) -- (0.5,2.7);
+ \draw[thin,gray] (1.2,-0.7) -- (1.2,0.2);
+ \draw[thin,gray] (2,-0.7) -- (2,4.2);
+ \draw[thin,gray] (3,-0.7) -- (3,0.2);
+ \draw[latex-latex] (0,-0.5) -- (0.5,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (0.5,-0.5) -- (1.2,-0.5) node[midway,above](m4){$t_2$};
+ \draw[latex-latex] (1.2,-0.5) -- (2,-0.5) node[midway,above](m4){$t_3$};
+ \draw[latex-latex] (2,-0.5) -- (3.0,-0.5) node[midway,above](m5){$t_4$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=1]
+ \draw[thin,dashed,gray] (-0.55,2) -- (1.05,2);
+ \draw[thin,dashed,gray] (-1.55,0) -- (0,0);
+ \draw[thick] (0,0) -- (0.5,4) -- (1,2) -- (2,4) -- (3,0);
+ \draw[thin,dashed,gray] (-1.55,4) -- (2.05,4);
+ \draw[latex-latex] (-0.5,2) -- (-0.5,4) node[midway](m1){};
+ \draw[latex-latex] (-1.5,0) -- (-1.5,4) node[midway](m2){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_2$}};
+ \node (l2) [left=-0.25cm of m2] {\textcolor{black}{$BW_1$}};
+ \draw[thin,gray] (0,-0.7) -- (0,0.2);
+ \draw[thin,gray] (0.5,-0.7) -- (0.5,4.2);
+ \draw[thin,gray] (1,-0.7) -- (1,2.2);
+ \draw[thin,gray] (2,-0.7) -- (2,4.2);
+ \draw[thin,gray] (3,-0.7) -- (3,0.2);
+ \draw[latex-latex] (0,-0.5) -- (0.5,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (0.5,-0.5) -- (1.0,-0.5) node[midway,above](m4){$t_2$};
+ \draw[latex-latex] (1,-0.5) -- (2,-0.5) node[midway,above](m4){$t_3$};
+ \draw[latex-latex] (2,-0.5) -- (3.0,-0.5) node[midway,above](m5){$t_4$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=1]
+ \draw[thin,dashed,gray] (-1.55,3) -- (3.7,3);
+ \draw[thin,dashed,gray] (-0.55,2) -- (6.0,2);
+ \draw[thin,dashed,gray] (-1.55,0) -- (0,0);
+ \draw[thick] (0,0) -- (3.5,3.0) -- (3.8,0) -- (5.8,2) -- (6.1,0);
+ \draw[latex-latex] (-1.5,0) -- (-1.5,3) node[midway](m1){};
+ \draw[latex-latex] (-0.5,0) -- (-0.5,2) node[midway](m2){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_1$}};
+ \node (l2) [left=-0.25cm of m2] {\textcolor{black}{$BW_2$}};
+ \draw[thin,gray] (0,-0.7) -- (0,0.2);
+ \draw[thin,gray] (3.5,-0.7) -- (3.5,3.2);
+ \draw[thin,gray] (3.8,-0.7) -- (3.8,0.2);
+ \draw[thin,gray] (5.8,-0.7) -- (5.8,2.2);
+ \draw[thin,gray] (6.1,-0.7) -- (6.1,0.2);
+ \draw[latex-latex] (0,-0.5) -- (3.5,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (3.5,-0.5) -- (3.8,-0.5) node[midway,above](m4){$t_2$};
+ \draw[latex-latex] (3.8,-0.5) -- (5.8,-0.5) node[midway,above](m4){$t_3$};
+ \draw[latex-latex] (5.8,-0.5) -- (6.1,-0.5) node[midway,above](m5){$t_4$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=1]
+ \draw[thin,dashed,gray] (-1.55,2) -- (1.45,2);
+ \draw[thin,dashed,gray] (-0.55,0) -- (0.75,0);
+ \draw[thick] (0,2) -- (0.7,0) -- (1.4,2) -- (3,4) -- (3.8,2);
+ \draw[thin,dashed,gray] (-1.55,4) -- (3.05,4);
+ \draw[latex-latex] (-0.5,0) -- (-0.5,2) node[midway](m1){};
+ \draw[latex-latex] (-1.5,2) -- (-1.5,4) node[midway](m2){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_1$}};
+ \node (l2) [left=-0.25cm of m2] {\textcolor{black}{$BW_2$}};
+ \draw[thin,gray] (0,-0.7) -- (0,2.2);
+ \draw[thin,gray] (0.7,-0.7) -- (0.7,0.2);
+ \draw[thin,gray] (1.4,-0.7) -- (1.4,2.2);
+ \draw[thin,gray] (3,-0.7) -- (3,4.2);
+ \draw[thin,gray] (3.8,-0.7) -- (3.8,2.2);
+ \draw[latex-latex] (0,-0.5) -- (0.7,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (0.7,-0.5) -- (1.4,-0.5) node[midway,above](m4){$t_2$};
+ \draw[latex-latex] (1.4,-0.5) -- (3,-0.5) node[midway,above](m4){$t_3$};
+ \draw[latex-latex] (3,-0.5) -- (3.8,-0.5) node[midway,above](m5){$t_4$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[xscale=1.5]
+ \draw[thick] (0,0) parabola bend (0,0) (2,4);
+ \draw[thick] (2,4) parabola bend (2,4) (4,0);
+ \draw[thin,dashed,gray] (-0.30,0) -- (0,0);
+ \draw[thin,dashed,gray] (-0.30,4) -- (2,4);
+ \draw[latex-latex] (-0.25,0) -- (-0.25,4.0) node[midway](m1){};
+ \node (l1) [left=-0.25cm of m1] {\textcolor{black}{$BW_1$}};
+ \draw[thin,gray] (0,-0.7) -- (0,0.2);
+ \draw[thin,gray] (2,-0.7) -- (2,4.2);
+ \draw[thin,gray] (4,-0.7) -- (4,0.2);
+ \draw[latex-latex] (0,-0.5) -- (2,-0.5) node[midway,above](m3){$t_1$};
+ %\draw[<->] (0,-0.5) -- (2,-0.5) node[midway,above](m3){$t_1$};
+ \draw[latex-latex] (2,-0.5) -- (4,-0.5) node[midway,above](m3){$t_3$};
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+\draw circle(2);
+\draw [thick,fill=cyan!20](230:2)--(0,0)--(130:2) arc (130:230:2)--cycle;
+\draw [->](0,0)--node[above]{$r$} (10:2);
+\draw [|<->|](130:2.3) arc (130:230:2.3) node[left,pos=.5]{$L$};
+\draw [<->]  (130:1)   arc (130:230:1)   node[left,pos=.5]{$\theta$};
+\end{tikzpicture}
+
+\vspace{2cm}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+\begin{tikzpicture}[scale=0.6, >={[inset=0,angle'=27]Stealth}]
+  \newcount\yearOne; \yearOne=0
+  \def\w{24}    % width of axes
+  \def\n{6}     % number of decades
+  \def\lt{0.40} %  ten tick length
+  \def\lf{0.36} % five tick length
+  \def\lo{0.30} %  one tick length
+  % axis
+  %\draw[thick] (0,0) -- (\w,0);
+  \draw[-,thick] (0.0,0) -- (\w*1.1,0);
+ 
+  % ticks
+  \foreach \tick in {0,1,...,\n}{
+    \def\x{{\tick*\w/\n}}
+    \def\year{\the\numexpr \yearOne+\tick*40 \relax}
+  	\draw[thick] (\x,\lt) -- (\x,-\lt) % ten tick
+	             node[below]{\scriptsize \year m};
+ 
+%	\ifnum \tick<\n
+%	  \draw[thick] ({(\x+\w/\n/2)},0) -- ({(\x+\w/\n/2)},\lf); % five tick
+%      \foreach \ticko in {1,2,3,4,6,7,8,9}{
+%        \def\xo{{(\x+\ticko*\w/\n/10)}}
+%  	    \draw[thick] (\xo,0) -- (\xo,\lo);  % one tick
+%	}\fi
+  }
+\draw [thick,blue,fill=blue!40, opacity=0.5](-65:1.8)--(0,0)--(65:1.8) arc (65:-65:1.8)--cycle;
+\draw [thin, blue!50](0,0)--(65:1.8) node[above,pos=1]{\small{\textcolor{black}{$\pm65^\circ$}}};
+\draw [thick,green,fill=yellow!40, opacity=0.5](-45:3.7)--(0,0)--(45:3.7) arc (45:-45:3.7)--cycle;
+\draw [thick,green,fill=green!40, opacity=0.5](-45:7.5)--(0,0)--(45:7.5) arc (45:-45:7.5)--cycle;
+\draw [thin, green!50](0,0)--(45:7.5) node[above,pos=1]{\small{\textcolor{black}{$\pm45^\circ$}}};
+\draw [thick,red,fill=red!40, opacity=0.5](-9:25)--(0,0)--(9:25) arc (9:-9:25)--cycle;
+\draw [thin, red!50](0,0)--(9:25) node[above,pos=1]{\small{\textcolor{black}{$\pm9^\circ$}}};
+
+\draw [blue, fill=blue!40] (8,-6) rectangle (9,-5) node[right=0.2cm,pos=0.5]{\textcolor{black}{\scriptsize USRR}};
+\draw [green, fill=yellow!40] (11,-6) rectangle (12,-5) node[right=0.2cm,pos=0.5]{\textcolor{black}{\scriptsize SRR}};
+\draw [green, fill=green!40] (14,-6) rectangle (15,-5) node[right=0.2cm,pos=0.5]{\textcolor{black}{\scriptsize MRR}};
+\draw [red, fill=red!40] (17,-6) rectangle (18,-5) node[right=0.2cm,pos=0.5]{\textcolor{black}{\scriptsize LRR}};
+
+\end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\tcbset{
+        enhanced,
+        colback=red!5!white,
+        boxrule=0.1pt,
+        colframe=red!75!black,
+        fonttitle=\bfseries
+       }
+
+%fast chirp
+\vspace{1cm}
+\begin{adjustwidth*}{}{-6em}
+\begin{center}
+\begin{tikzpicture}[xscale=2,>={[inset=0,angle'=27]Stealth}]
+  \tikzstyle{materia}=[draw, fill=blue!20, text width=0.5cm, text centered,
+                       minimum height=1.5em]
+  \tikzstyle{box} = [materia, text width=0.5cm, minimum width=1cm,
+                     minimum height=0.5cm, rounded corners]
+  \tikzstyle{materia2}=[draw, fill=blue!20, text width=1.1cm, text centered,
+                       minimum height=1.5em]
+  \tikzstyle{materia3}=[draw, fill=blue!20, text width=0.5cm, text centered,
+                       minimum height=1.6em]
+  \tikzstyle{box2} = [materia2, text width=1.3cm, minimum width=1.95cm, text centered,
+                     minimum height=0.4cm, rounded corners]
+  \tikzstyle{box3} = [materia3, text width=0.4cm, minimum width=0.75cm,
+                     minimum height=0.55cm, rounded corners]
+  \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+  \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+  \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+  \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+  \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+
+ \draw[thin,dashed,gray] (2,6.5) -- (2,-1.8);
+ \draw[thin,dashed,gray] (2.1,0.8) -- (2.1,-1.8);
+ \draw[thin,dashed,gray] (3.6,6.5) -- (3.6,-1.8);
+ \draw[thin,dashed,gray] (5.5,6.5) -- (5.5,1);
+ \draw[thin,dashed,gray] (6,6.5) -- (6, -1.8);
+ \draw[thin,dashed,gray] (6.5,6.5) -- (6.5, -1.8);
+ \draw[thin,dashed,gray] (7,6.5) -- (7,-1.8);
+
+ %\draw[<->] (3,1.5) -- (3.5,1.5) node[midway, above] {\scriptsize{2 $\mu$s}};
+ %\draw[<->] (3.5,1.5) -- (3.8,1.5) node[midway, above] {\scriptsize{0.6 $\mu$s}};
+ %\draw[<->] (3.8,1.5) -- (5,1.5) node[midway, above] {$T_{acq} = 11 \mu$s};
+ \draw[<->] (2,1.2) -- (7,1.2) node[midway, below] {Ramp to ramp time = 16 $\mu$s};
+ \draw[<->] (2,6.3) -- (6,6.3) node[midway, above] {$T_{rampup} = 13.6 \mu$s};
+ \draw[<->] (6,6.3) -- (6.5,6.3) node[midway, above=0.4cm] {$T_{rampdn} = 1.7 \mu$s};
+ \draw[-] (6,6.8) -- (6.25, 6.3);
+ \draw[<->] (6.5,6.3) -- (7,6.3) node[midway, above right] {$T_{quiescent} = 0.7 \mu$s};
+ \draw[-] (6.75,6.3) -- (6.9, 6.5);
+
+ \draw[ultra thick,orange] (0,5) -- (1,6);
+ \draw[ultra thick,red] (1,6) -- (1.5,2);
+ \draw[ultra thick,red] (1.5,2) -- (2,2) node [] {};
+ \draw[ultra thick,dashed,blue] (2,2) -- (2.5,2.5);
+ \draw[ultra thick,dashed,red] (2.5,2.5) -- (2.8,2.8);
+ \draw[ultra thick,orange] (2.8,2.8) -- (6,6);
+ \draw[ultra thick,red] (6,6) -- (6.5,2);
+ \draw[ultra thick,red] (6.5,2) -- (7,2);
+ \draw[ultra thick,dashed,blue] (7,2) -- (7.5,2.5);
+ \draw[ultra thick,dashed,red] (7.5,2.5) -- (7.8,2.8);
+ \draw[ultra thick,orange] (7.8,2.8) -- (8,3);
+
+ \draw[ultra thick, green] (1.5,-1.5) -- (2,-1.5) -- (2,-0.5) -- 
+                           (2.1,-0.5) -- (2.1,-1.5) -- (3.6,-1.5) -- (3.6,-0.5) -- 
+                           (5.5,-0.5) -- (5.5,-1.5) -- (7,-1.5) -- (7,-0.5) -- 
+                           (7.1,-0.5) -- (7.1,-1.5) -- (8.47,-1.5) -- (8.47,-0.5);
+ \draw[->]  (1.8, -0.2) -- (2,-0.2) node[midway, above]{\textsf{\textcolor{black}{$\mathrm{tsync_1}$}}};
+ \draw[<->] (2.1,-0.2) -- (3.6,-0.2) node[midway, above]{\textsf{\textcolor{black}{$\mathrm{tidle_2} = 4.4 \mu$s}}};
+ \draw[<->] (3.6,-0.2) -- (5.5,-0.2) node[midway, above]{\textsf{\textcolor{black}{$\mathrm{tsync_2} \sim7.15 \mu$s}}};
+ \draw[<->] (5.5,-0.2) -- (7,-0.2) node[midway, above]{\textsf{\textcolor{black}{$\mathrm{tidle_1} = 4.4 \mu$s}}};
+ \draw[<->] (5.5,-0.8) -- (6,-0.8) node[midway, above]{\scriptsize{\textsf{\textcolor{black}{$2 \mu$s}}}};
+ \draw[<->] (6,-0.8) -- (7,-0.8) node[midway, above]{\scriptsize{\textsf{\textcolor{black}{$2.4 \mu$s}}}};
+
+ %\draw[<->] (6.1,-0.8) -- (6.5,-0.8) node[midway, above]{\scriptsize{\textsf{\textcolor{black}{$2 \mu$s}}}};
+
+ \draw[] (0.85,-1.3) node[] {Sync pulse}; 
+
+ \path [-] (2,-0.5) -- (2,-1.5) node (n0) {};
+ \path [-] (5.5,-0.5) -- (5.5,-1.5) node (n1) {};
+ \path (n1.east) +(0.2,0.3) \practica {1}{P1};
+ \path (p1.east) +(0.48,0) \practicb {2}{P2};
+ \path (p2.east) +(0.3,0) \practicc {3}{P3};
+ \path (n0.east) +(0.3,0.3) \practica {4}{P3};
+ \path (p4.east) +(0.48,0) \practicb {5}{\footnotesize{Dummy}};
+ \path (p3.east) +(0.48,0) \practicb {6}{\footnotesize{Dummy}};
+ \path [linelight] (p1.south) -- +(-3.6,-1) node (t6) {};
+ \node (t7) [below=-0.2cm of t6] {\small{\textsf{\begin{tcolorbox}[hbox,
+                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+                                    {black!50!white}]
+                                       \begin{varwidth}{\textwidth} \texttt{0x2093[2:2] = 0} (Chirp Mask Dis)\\
+                                                                    \texttt{0x32[15:0] = 0xFFFF}\\ 
+                                                                    \texttt{0x34[15:0] = 0x0CCF}\\
+                                                                    \texttt{0x36[15:0] = 0}\\
+                                                                    \texttt{0x24[3:3] = 1}\\
+                                                                    \texttt{0x24[3:3] = 0}\\
+                                           6 registers take 2.293333 $\mu$s 
+                                       \end{varwidth}
+                                    \end{tcolorbox}}}};
+ \path [linelight] (p2.south) -- +(-1,-1) node (t8) {};
+ \node (t9) [below=-0.2cm of t8] {\small{\textsf{\begin{tcolorbox}[hbox,
+                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+                                    {black!50!white}]
+                                       \begin{varwidth}{\textwidth} \texttt{0x32[15:0] = 0xFFFF}\\
+                                                                    \texttt{0x34[15:0] = 0x0CCF}\\
+                                                                    \texttt{0x36[15:8] = 0x0}\\
+                                                                    \texttt{0x24[3:3] = 1}\\
+                                                                    \texttt{0x24[3:3] = 0}\\
+                                           5 registers take 1.911111 $\mu$s
+                                       \end{varwidth}
+                                    \end{tcolorbox}}}};
+ \path [linelight] (p3.south) -- +(1.3,-1) node (t10) {};
+ \node (t11) [below=-0.2cm of t10] {\small{\textsf{\begin{tcolorbox}[hbox,
+                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+                                    {black!50!white}]
+                                       \begin{varwidth}{\textwidth}
+                                                  \texttt{0x32[15:0] = 0xFFFF}\\ 
+                                                  \texttt{0x34[15:0] = 0x0CCF}\\
+                                                  \texttt{0x36[15:0] = 0}\\
+                                                  \texttt{0x24[3:3] = 1}\\
+                                                  \texttt{0x24[3:3] = 0}\\
+                                                  \texttt{0x2093[2:2] = 1} (Chirp Mask En)\\
+                                           6 registers take 2.293333 $\mu$s
+                                       \end{varwidth}
+                                    \end{tcolorbox}}}};
+ \node (t12) [below=0.1cm of p2.south] {\scriptsize{even ramps}};
+ \node (t13) [below=0.1cm of p5.south] {\scriptsize{odd ramps}};
+
+ \draw[<-] (2.1,-1.7) -- (2.3,-1.7);
+ \draw[->] (1.8,-1.7) -- (2,-1.7) node[below]{\scriptsize{6 clocks $\sim 0.05 \mu s$}};
+\end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\usetikzlibrary{positioning}
+\makeatletter
+\tikzset{
+    block filldraw/.style={% only the fill and draw styles
+        draw, fill=yellow!20},
+    block rect/.style={% fill, draw + rectangle (without measurements)
+        block filldraw, rectangle},
+    block/.style={% fill, draw, rectangle + minimum measurements
+        block rect, minimum height=0.8cm, minimum width=6em},
+    from/.style args={#1 to #2}{% without transformations
+        above right={0cm of #1},% needs positioning library
+        /utils/exec=\pgfpointdiff
+            {\tikz@scan@one@point\pgfutil@firstofone(#1)\relax}
+            {\tikz@scan@one@point\pgfutil@firstofone(#2)\relax},
+        minimum width/.expanded=\the\pgf@x,
+        minimum height/.expanded=\the\pgf@y}}
+\makeatother
+
+%fast chirp2
+\vspace{1cm}
+%\fbox{
+  \begin{minipage}[t]{0.8\linewidth}
+    \hspace*{-0.4\linewidth}
+    \rule[-2cm]{0pt}{6cm}
+	\begin{tikzpicture}[xscale=1.8,>={[inset=0,angle'=27]Stealth},   
+	    myrect/.style={
+		  rectangle,
+		  draw = black,
+		  inner sep = 0pt,
+	         align = center,
+	         text centered,
+	         text width = 0.3cm,
+	         text depth = 0.5em,
+	         minimum width = 1em,
+	         minimum height = 0.5em,
+	         text height = 1em,
+		  fit=#1}
+	  ]
+	
+	  \tikzstyle{materia}=[draw, fill=blue!20, text width=0.5cm, text centered,
+	                       minimum height=1.5em]
+	  \tikzstyle{box} = [materia, text width=0.4cm, minimum width=0.8cm,
+	                     minimum height=0.5cm, rounded corners]
+	  \tikzstyle{materia2}=[draw, fill=blue!20, text width=1.1cm, text centered,
+	                       minimum height=1.5em]
+	  \tikzstyle{materia3}=[draw, fill=blue!20, text width=0.5cm, text centered,
+	                       minimum height=1.6em]
+	  \tikzstyle{box2} = [materia2, text width=0.4cm, minimum width=1.285cm, text centered,
+	                     minimum height=0.5cm, rounded corners]
+	  \tikzstyle{box3} = [materia3, text width=0.4cm, minimum width=0.75cm,
+	                     minimum height=0.5cm]
+	  \tikzstyle{box4} = [materia3, text width=0.4cm, minimum width=6.15cm,
+	                     minimum height=0.5cm, rounded corners]
+	  \tikzstyle{box5} = [materia, text width=0.4cm, minimum width=0.9cm,
+	                     minimum height=0.5cm, rounded corners]
+	  \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+	  \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+	  \tikzstyle{linelight} = [draw, thick, color=black!20]
+	        
+	  \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+	  \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+	  \newcommand{\practicc}[2]{node (p#1) [box] {#2}}
+	  \newcommand{\practicd}[2]{node (p#1) [box4] {#2}}
+	  \newcommand{\practice}[2]{node (p#1) [box5] {#2}}
+	  \newcommand{\practicBW}[2]{node (p#1) [box3] {#2}}
+	
+	  \tikzmath{
+	      \startx   = 2;
+	      \starty   = 2;
+	      \rampHt   = 4;
+	      \upWd     = 4;
+	      \holdWd   = 0.3;
+	      \downWd   = 0.5;
+	      \quiWd    = 0.5;
+	      \settleWd = 0.5;
+	      \settleHt = 0.5;
+	      \rampup   = 21.6;
+	      \ramphold = 0.8;
+	      \rampdown = 1.6;
+	      \quiescent = 1.6;
+	      \tsync     = 6/112.5;
+	      \slope = \rampHt/\upWd;
+	  }
+	
+	  \draw[thin,dashed,gray] (\startx,{\starty+\rampHt+0.5}) -- (\startx,{\starty-3.8});
+	  \draw[thin,dashed,gray] ({\startx},{\starty+\rampHt+0.5}) -- 
+	                          ({\startx},{\starty+\slope*\settleWd-1.5});
+	  \draw[thin,dashed,gray] ({\startx+\settleWd},{\starty+\quiWd+1}) -- 
+	                          ({\startx+\settleWd},{\starty+\slope*\settleWd-1.5});
+	  \draw[thin,dashed,gray] ({\startx+\upWd},{\starty+\rampHt+0.5}) -- ({\startx+\upWd},{\starty-3.8});
+	  \draw[thin,dashed,gray] ({\startx+\upWd+\holdWd},{\starty+\rampHt+0.5}) -- ({\startx+\upWd+\holdWd},{\starty-3.8});
+	  \draw[thin,dashed,gray] ({\startx+\upWd+\holdWd+\downWd},{\starty+\rampHt+0.5}) -- 
+	                          ({\startx+\upWd+\holdWd+\downWd}, {\starty-3.8});
+	  \draw[thin,dashed,gray] ({\startx+\upWd+\holdWd+\downWd+\quiWd},{\starty+\rampHt+0.5}) -- 
+	                          ({\startx+\upWd+\holdWd+\downWd+\quiWd},{\starty-3.8});
+	
+	  \pgfmathsetmacro\rampTime{\rampup+\ramphold+\rampdown+\quiescent}
+	  \pgfmathsetmacro\settleTime{\rampup-18.204}
+	  \pgfmathsetmacro\tidle{\rampTime-\tsync}
+	  %\draw[<->] (\startx,{\starty-0.8}) -- ({\startx+\quiWd+\upWd+\holdWd+\downWd},{\starty-0.8}) 
+	  %           node[midway, below] {\footnotesize{Ramp to ramp time = 
+	  %                                $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\rampTime}\mu$s}};
+	  \dimline[line style = {line width=0.6, arrows={[inset=0,angle'=27]Stealth}-{[inset=0,angle'=27]Stealth}}]
+	            {(\startx, {\starty-1.2})}{({\startx+\quiWd+\upWd+\holdWd+\downWd},{\starty-1.2})}
+	            {\footnotesize{Ramp to ramp time = $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\rampTime}\mu$s}};
+	  \draw[<->] (\startx,{\starty+\rampHt+0.3}) -- ({\startx+\upWd},{\starty+\rampHt+0.3}) 
+	            node[midway, above] 
+	            {\footnotesize{Rampup = $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\rampup}\mu$s}};
+	  %\dimline[line style = {line width=0.5}]{(\startx, {\starty+\rampHt+0.3})}
+	  %                      {({\startx+\upWd},{\starty+\rampHt+0.3})}
+	  %                      {\footnotesize{Rampup = $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\rampup}\mu$s}};
+	  \draw[<->] ({\startx+\upWd},{\starty+\rampHt+0.3}) -- ({\startx+\upWd+\holdWd},{\starty+\rampHt+0.3}) 
+	             node[midway, above left=0.5cm and 0cm] (rhText) {\footnotesize{Ramphold = 
+	                                  $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\ramphold}\mu$s}};
+      \draw[thin, gray] (\startx+\upWd+0.5*\holdWd,\starty+\rampHt+0.3) -- (rhText.south);
+	  %\dimline[line style = {line width=0.5}, label style={above=0.8ex,font=\tiny}]{({\startx+\upWd}, {\starty+\rampHt+0.3})}
+	  %                      {({\startx+\upWd+\holdWd},{\starty+\rampHt+0.3})}
+	  %                      {\footnotesize{Ramphold = 
+	  %                                     $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\ramphold}\mu$s}};
+	  \dimline[color=red,
+	           line style = {line width=0.45, arrows={dimline reverse-dimline reverse}},
+	           label style={above=0.8ex,font=\scriptsize},
+	           extension start length=1,
+	           extension end length=1]
+	                        {(\startx, {\starty+\settleWd*\slope+0.4})}
+	                        {({\startx+\settleWd},{\starty+\settleWd*\slope+0.4})}
+	                        {\fcolorbox{yellow!10}{yellow!10}{\parbox[t]{1.3cm}{
+                                         \fontsize{9}{10}\selectfont{{$T_{settle} = \\
+	                                  \pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\settleTime}\mu$s}}}}};
+	  \draw[<->] ({\startx+\upWd+\holdWd},{\starty+\rampHt+0.3}) -- 
+                    ({\startx+\upWd+\holdWd+\downWd},{\starty+\rampHt+0.3}) 
+	             node[midway, above right=0.5cm and -0.5cm] (rdText) {\footnotesize{Rampdown = 
+	                                        $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\rampdown}\mu$s}};
+       \draw[thin, gray] (\startx+\upWd+\holdWd+0.5*\downWd,\starty+\rampHt+0.3) -- (rdText.south);
+
+	  \draw[<->] ({\startx+\upWd+\holdWd+\downWd},{\starty+\rampHt+0.3}) -- 
+	             ({\startx+\upWd+\holdWd+\downWd+\quiWd},{\starty+\rampHt+0.3}) 
+	             node[midway, above right] {\footnotesize{Quiescent = 
+	                                        $\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\quiescent}\mu$s}};
+	  \draw[ultra thick,red]  (\startx,\starty) -- ({\startx+\settleWd}, {\starty+\settleWd*\slope});
+	  \draw[ultra thick,blue] ({\startx+\settleWd}, {\starty+\settleWd*\slope}) --
+	                          ({\startx+\upWd}, {\starty+\rampHt}) -- 
+	                          ({\startx+\upWd+\holdWd},{\starty+\rampHt}) -- 
+	                          ({\startx+\upWd+\holdWd+\downWd},\starty) -- 
+	                          ({\startx+\upWd+\holdWd+\downWd},\starty) -- 
+	                          ({\startx+\upWd+\holdWd+\downWd+\quiWd}, \starty);
+	
+	  \draw[ultra thick, green] ({\startx-0.5},{\starty-3.5}) -- (\startx,{\starty-3.5}) -- (\startx,{\starty-2.5}) -- 
+	                           ({\startx+0.1},{\starty-2.5}) -- ({\startx+0.1},{\starty-3.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd},{\starty-3.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd},{\starty-3.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd},{\starty-3.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd},{\starty-2.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd+0.1},{\starty-2.5}) --
+	                           ({\startx+\upWd+\holdWd+\downWd+0.1},{\starty-3.5}) -- 
+	                           ({\startx+\upWd+\holdWd+\downWd+0.1+0.5},{\starty-3.5});
+	  \draw[->]  (\startx-0.2, \starty-2.2) -- (\startx,\starty-2.2) node[midway, above]
+	                           {\textsf{\textcolor{black}{$\mathrm{tsync}$}}};
+       \draw[thin, dashed, gray] (\startx+0.1,\starty) -- (\startx+0.1,\starty-3.8);
+
+	  \draw[<->] (\startx+0.1,\starty-2.2) -- (\startx+\upWd+\holdWd+\quiWd,\starty-2.2) node[midway, above]
+	                           {\textsf{\textcolor{black}{$\mathrm{tidle} = \tidle \mu$s}}};
+	
+	  \draw[] (\startx-1.0,\starty-3.5+0.2) node[] {Sync pulse}; 
+	
+	  %\path [-] (\startx,\starty) -- (\starty,\starty-3.5) node (a0) {a0};
+
+	  \coordinate (A) at (\startx,\starty - 0.8);
+	  \coordinate (B) at (\startx+\upWd,\starty - 0.3);
+	  \coordinate (C) at (\startx+\upWd+\holdWd+\downWd+\quiWd,\starty - 0.8);
+	  \node[myrect={(A) (B)}, fill = green!10, minimum height=0.2cm, minimum width = 0.5cm] (a1) {\scriptsize{Low BW}}; 
+	  \node[myrect={(B) (C)}, fill = blue!10, minimum height=0.2cm, minimum width = 0.5cm] {\scriptsize{High BW}}; 
+	
+	  \path [-] (\startx,\starty-2.5) -- (\starty,\starty-3.5) node (n0) {};
+	  \path [-] (\startx+\upWd,\starty-2.5) -- (\startx+\upWd,\starty-3.5) node (n1) {};
+	
+	  \coordinate (A1) at (\startx+0.1+0.01,\starty - 3.25 + 0.02);
+	  \coordinate (B1) at (\startx+\settleWd,\starty - 3.25 + 0.02);
+	  \node[myrect={(A1) (B1)}, fill = red!20, minimum height=0.5cm, draw=red!80] (a1) {\scriptsize{P3}};   
+	
+	  \coordinate (C1) at (\startx+\upWd-0.5,\starty - 3.25 + 0.02);
+	  \coordinate (D1) at (\startx+\upWd,\starty - 3.25 + 0.02);
+	  \node[myrect={(C1) (D1)}, fill = red!20, minimum height=0.5cm, draw=red!80] (a2) {\scriptsize{P1}};
+        \draw [decorate,decoration={brace,amplitude=5pt,mirror,raise=4ex}]
+             (\startx+\upWd-0.5,\starty-3.25+0.02) -- (\startx+\upWd,\starty-3.25+0.02)
+             node[midway,yshift=-3em] (br0) {};
+	
+        \coordinate (E1) at (\startx+\upWd,\starty - 3.25 + 0.02);
+        \coordinate (F1) at (\startx+\upWd+\holdWd+\quiWd - 0.02,\starty - 3.25 + 0.02);
+        \node[myrect={(E1) (F1)}, fill = red!20, minimum height=0.5cm, draw=red!80] (a3) {\scriptsize{P2}};  
+
+        \draw [decorate,decoration={brace,amplitude=5pt,mirror,raise=4ex}]
+             (\startx+\upWd,\starty-3.25+0.02) -- (\startx+\upWd+\holdWd+\quiWd,\starty-3.25+0.02) 
+             node[midway,yshift=-3em] (br1) {};
+
+        \node (c1) [below left=1cm and -1cm of a1] {\small{\textsf{\begin{tcolorbox}[hbox,
+	                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+	                                    {black!50!white}]
+	                                       \begin{varwidth}{\textwidth}
+	                                                        \texttt{0x42[15:0], 0x44[15:0],\\
+	                                                                0x46[15:0], 0x48[15:0]}\\
+	                                                        \texttt{0x41[15:0] = 0xD01F}\\
+	                                                        \texttt{0x113[2:2] = 0x0}
+	                                       \end{varwidth}
+	                                    \end{tcolorbox}}}};
+      \draw [thin, gray] (a1.south) -- (c1.north) node (t7) {};
+
+	  \node (c2) [right=of c1] {\small{\textsf{\begin{tcolorbox}[hbox,
+	                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+	                                    {black!50!white}]
+	                                       \begin{varwidth}{\textwidth} \texttt{0x32[10:0] = 0x07FF}\\
+	                                                                    \texttt{0x34[3:0] = 0x0001}\\
+	                                                                    \texttt{0x36[15:0] = 0x0000}
+	                                       \end{varwidth}
+	                                    \end{tcolorbox}}}};
+	  \draw [thin, gray] (a2.south)+(0,-0.6) -- (c2.north) node (t8) {};
+
+	  \node (c3) [above right=-3.2cm and 0.1cm of c2] {\small{\textsf{\begin{tcolorbox}[hbox,
+	                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+	                                    {black!50!white}]
+	                                       \begin{varwidth}{\textwidth}
+	                                                  \texttt{0x36[15:0] = 0xAC0C}\\
+	                                                  \texttt{0x24[3:3] = 0x1}\\
+                                                       \texttt{0x24[3:3] = 0x0}\\
+                                                       \texttt{0x32[10:0] = 0x0403}\\
+	                                                  \texttt{0x34[3:0] = 0x0007}\\
+	                                                  \texttt{0x36[15:0] = 0x0000}
+	                                       \end{varwidth}
+	                                    \end{tcolorbox}}}};
+	  \draw [thin, gray] (a3.south)+(0,-0.6) -- (c3.north) node (t9) {};
+
+       \node (z1) at ({\startx+\upWd},{\starty+\rampHt}) {}; 
+       \node (z2) [above right=3cm and 3cm of c2] {\small{\textsf{\begin{tcolorbox}[hbox,
+	                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+	                                    {black!50!white}]
+	                                       \begin{varwidth}{\textwidth}
+                                                 \texttt{0x24[3:3] = 0x1}\\
+                                                 \texttt{0x24[3:3] = 0x0}
+	                                       \end{varwidth}
+	                                    \end{tcolorbox}}}};
+       \draw [->,thin,gray,out=-70,in=90] ({\startx+\upWd},{\starty+\rampHt}) to (z2);
+
+       \node (z3) at ({\startx+0.1},{\starty+\slope*0.1}) {}; 
+       \node (z4) [above left=2cm and -3cm of c1] {\small{\textsf{\begin{tcolorbox}[hbox,
+	                                    lifted shadow={1mm}{-2mm}{3mm}{0.1mm}%
+	                                    {black!50!white}]
+	                                       \begin{varwidth}{\textwidth}
+                                                 \texttt{0x24[3:3] = 0x1}\\
+                                                 \texttt{0x24[3:3] = 0x0}
+	                                       \end{varwidth}
+	                                    \end{tcolorbox}}}};
+       \draw [->,thin,gray,out=-70,in=90] ({\startx+0.1},{\starty+\slope*0.1}) to (z4);
+	
+	  \dimline[line style = {line width=0.5,
+                               arrows={dimline reverse-dimline reverse}},
+                               label style={below=0.8ex,font=\tiny},
+                               extension start length=1,
+                               extension end length=1]
+                               {({\startx}, {\starty-3.5-0.2})}
+	                        {({\startx+0.1},{\starty-3.5-0.2})}
+	                        {\footnotesize{6 clocks}};
+	\end{tikzpicture}
+\end{minipage}
+%}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.8, transform shape, xshift=-8cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{materia2}=[draw, fill=yellow!30,
+                             minimum height=1.5em, drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thick, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{MIPI PKT 0 (RX0)\\VC0};
+        \path (p1.east)+(1.7,0.0) \practica{2}{MIPI PKT 1 (RX1)\\VC0};
+        \path (p2.east)+(1.7,0.0) \practica{3}{MIPI PKT 2 (RX2)\\VC0};
+        \path (p3.east)+(1.7,0.0) \practica{4}{MIPI PKT 3 (RX3)\\VC0};
+        \path (p4.east)+(3.0,0.0) \practica{5}{MIPI PKT $M-1$ (RX3)\\VC0};
+        \path [] (p1.south)+(0,-0.5) node (n1) {Ramps 0 to $k - 1$};
+        \path [] (p2.south)+(0,-0.5) node (n2) {Ramps 0 to $k - 1$};
+        \path [] (p3.south)+(0,-0.5) node (n3) {Ramps 0 to $k - 1$};
+        \path [] (p4.south)+(0,-0.5) node (n4) {Ramps 0 to $k - 1$};
+        
+        \path [] (p4.east) +(0.2,0.0) -- +(0.7,0.0) node (t1) {$\cdots$};
+        
+        \path (p1.east)+(-1.5,-4.0) \practicaBig{6}{
+                     $ I_{0,0},Q_{0,0},I_{0,1},Q_{0,1},\cdots,I_{0,N-1},Q_{0,N-1}$\hfill\hfill \textbf{[Ramp0]}\\
+                     $ I_{1,0},Q_{1,0},I_{1,1},Q_{1,1},\cdots,I_{1,N-1},Q_{1,N-1}$\hfill\hfill \textbf{[Ramp1]}\\
+                     $ \mathrel{\phantom{I_{1,0},Q_{1,0},I_{1,1},.....=}}\vdots$\\ 
+                     $ I_{k-1,0},Q_{k-1,0},I_{k-1,1},Q_{k-1,1},\cdots,I_{k-1,N-1},Q_{k-1,N-1}$\hfill\hfill \textbf{[Ramp $k-1$]}
+        };
+        
+%        \path (p1.east)+(-2.0,-4.0) \practicaBig{6}{
+%             \begin{equation*}
+%                 \begin{split}
+%                     %\tikzmarkin{b}(0.2,-0.5)(-0.2,0.65)
+%                     & I_{0,0},Q_{0,0},I_{0,1},Q_{0,1},\cdots,I_{0,N-1},Q_{0,N-1}\\
+%                     & I_{1,0},Q_{1,0},I_{1,1},Q_{1,1},\cdots,I_{1,N-1},Q_{1,N-1}\\
+%                     & \mathrel{\phantom{I_{1,0},Q_{1,0},I_{1,1},....=}}\vdots\\
+%                     & I_{k-1,0},Q_{k-1,0},I_{k-1,1},Q_{k-1,1},\cdots,I_{k-1,N-1},Q_{k-1,N-1}
+%                     %\tikzmarkend{b}
+%                \end{split}
+%            \end{equation*}
+%            };
+        \path [line] (p1.south west) -- (p6.north west);
+        \path [line] (p1.south east) -- (p6.north east);
+        
+        \node (n1) [right=1cm of p6] {\parbox[t]{5cm}{\textcolor{black}{$M$ MIPI packets per frame\\ 
+                                                                        $N$ samples per ramp\\ 
+                                                                        $k$ ramps per MIPI packet\\}}};
+        \node (n2) [below=1cm of p6] {\parbox[t]{10cm}{\textcolor{black}{\textbf{For example:} For a frame configuration of 256 ramps/frame, 
+                                                                         4 receivers, 1024 samples/ramp, FFT is disabled, 
+                                                                         MIPI packet size is 32 KB, Data/frame is 4 MB,\\
+                                                                         $M$ = 4MB/32KB = 128, $N$ = 1024, $k$ = 8 
+                                                                         i.e., each MIPI packet consists of data from
+                                                                         8 ramps (each receiver)}}};                    
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.8, transform shape, xshift=-8cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=4.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{materia2}=[draw, fill=yellow!30,
+                             minimum height=1.5em, drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=8em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!80]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thick, color=black!50']
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{Component 1};
+        \path (p1.east)+(2.5,0.0) \practica{2}{Component 2};
+        \path (p2.east)+(2.5,0.0) \practica{3}{Component 3};  
+        \path (p3.east)+(4.5,0.0) \practica{4}{Component $n$};
+        
+        \path [line] (p1.east) -- (p2.west);
+        \path [line] (p2.east) -- (p3.west);
+        \path [line] (p3.east) -- +(1,0) node (a1) {};
+        \node [right=0cm of a1] (a2) {$\cdots$};
+        \path [line] (a2) -- (p4.west);
+
+        \filldraw (p1.west) +(-1,0) circle (2pt);
+        \path [line] (p1.west) +(0,0.0) -- +(-1,0) node (n1) {};
+        \node (n2) [above=0.01cm of n1] {input};    
+        \path [line] (p4.east) +(0,0.0) -- +(1,0) node (n3) {};
+        \node (n4) [above=0.01cm of n3] {output};
+        \filldraw (p4.east) +(1,0.0) circle (2pt);
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=0.8, transform shape, xshift=-8cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=4.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{materia2}=[draw, fill=yellow!30,
+                             minimum height=1.5em, drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=8em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!80]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thick, color=black!50']
+        \tikzset{
+                  block/.style = {draw, fill=white, rectangle, minimum height=3em, minimum width=3em},
+                  tmp/.style  = {coordinate}, 
+                  sum/.style= {draw, fill=white, circle, node distance=1cm},
+                  input/.style = {coordinate},
+                  output/.style= {coordinate},
+                  pinstyle/.style = {pin edge={to-,thin,black}}
+        }
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+
+        \node (n1) at (0,0) {input};    
+        \filldraw (n1.east) +(0,0) circle (2pt);
+   
+        \filldraw (n1.east) +(7,0) circle (2pt);
+        \node (n2) [right=7cm of n1] {output};
+        
+
+        % Draw diagram elements
+        \path (4,4) \practica{1}{Component 1};
+        \path (p1.south)+(0,-1.5) \practica{2}{Component 2};
+        \path (p2.south)+(0,-1.5) \practica{3}{Component 3};  
+        \path (p3.south)+(0,-2.5) \practica{4}{Component $n$};
+
+        \draw [-] (n1.east) -- +(1,0) |- (p1.west);
+        \draw [-] (n1.east) -- +(1,0) |- (p2.west);
+        \draw [-] (n1.east) -- +(1,0) |- (p3.west);
+        \draw [-] (n1.east) -- +(1,0) |- (p4.west);
+
+        \draw [-] (n2.west) -- +(-1,0) |- (p1.east);
+        \draw [-] (n2.west) -- +(-1,0) |- (p2.east);
+        \draw [-] (n2.west) -- +(-1,0) |- (p3.east);
+        \draw [-] (n2.west) -- +(-1,0) |- (p4.east);
+        
+        %\path [-] (p1.west) -| +(-2,-2);
+        %\draw (p1.west) -- node {1} ++(-2,-3) |- (n2) node[pos=0.25] {2} node[pos=0.75] {3};
+        \node [below=0.75cm of p3,rotate=90] (a1) {$\cdots$};
+
+        %\filldraw (p1.west) +(-1,0) circle (2pt);
+        %\path [line] (p1.west) +(0,0.0) -- +(-1,0) node (n1) {};
+        %\node (n2) [above=0.01cm of n1] {input};    
+        %\path [line] (p4.east) +(0,0.0) -- +(1,0) node (n3) {};
+        %\node (n4) [above=0.01cm of n3] {output};
+        %\filldraw (p4.east) +(1,0.0) circle (2pt);
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\newcommand{\mx}[1]{\mathbf{\bm{#1}}} % Matrix command
+\newcommand{\vc}[1]{\mathbf{\bm{#1}}} % Vector command
+
+% We need layers to draw the block diagram
+\pgfdeclarelayer{background}
+\pgfdeclarelayer{foreground}
+\pgfsetlayers{background,main,foreground}
+
+% Define a few styles and constants
+\tikzstyle{sensor}=[draw, fill=blue!20, text width=5em, 
+    text centered, minimum height=3.5em]
+\tikzstyle{ann} = [above, text width=5em]
+\tikzstyle{naveqs} = [sensor, text width=10em, fill=red!20, 
+    minimum height=20em, rounded corners]
+\def\blockdist{2.3}
+\def\edgedist{2.5}
+
+\begin{tikzpicture}
+    \node (naveq) [naveqs] {External Host};
+
+    \node (n1) at ([xshift=-4.5mm,yshift=4.5mm]naveq.east) {\scriptsize{MISO}};
+    \node (n2) at ([xshift=-4.5mm,yshift=1.5mm]naveq.east) {\scriptsize{MOSI}};
+    \node (n3) at ([xshift=-4.5mm,yshift=-1.5mm]naveq.east) {\scriptsize{CLK}};
+    \node (n4) at ([xshift=-4.5mm,yshift=-4.5mm]naveq.east) {\scriptsize{CS}};
+    \node (n5) at ([xshift=-5mm,yshift=-7.5mm]naveq.east) {\scriptsize{RESET}};
+    \node (n5) at ([xshift=-4.5mm,yshift=-10.5mm]naveq.east) {\scriptsize{SYNC}}; 
+
+    % Note the use of \path instead of \node at ... below. 
+    \path (6.5,3.5) node (p1) [sensor] {RFIC1\\ \scriptsize{slave}};
+    \path (p1.south)+(0,-1.5) node (p2) [sensor] {RFIC2\\ \scriptsize{slave}};
+    \path (p2.south)+(0,-2.5) node (p3) [sensor] {RFIC3\\ \scriptsize{slave}};
+    \path (p3.south)+(0,-1.5) node (p4) [sensor] {RFIC4\\ \scriptsize{master}};
+    
+    % Unfortunately we cant use the convenient \path (fromnode) -- (tonode) 
+    % syntax here. This is because TikZ draws the path from the node centers
+    % and clip the path at the node boundaries. We want horizontal lines, but
+    % the sensor and naveq blocks aren't aligned horizontally. Instead we use
+    % the line intersection syntax |- to calculate the correct coordinate
+    \path [draw, -] (naveq.east)+(0,4.5mm)  -- +(1.0,4.5mm)  |- ([yshift=3mm]p1.west);
+    \path [draw, -] (naveq.east)+(0,1.5mm)  -- +(1.2,1.5mm)  |- ([yshift=1mm]p1.west);
+    \path [draw, -] (naveq.east)+(0,-1.5mm) -- +(1.4,-1.5mm)  |- ([yshift=-1mm]p1.west);
+    \path [draw, -] (naveq.east)+(0,-4.5mm) -- +(1.6,-4.5mm) |- ([yshift=-3mm]p1.west);
+    \path [draw, -] (naveq.east)+(0,-7.5mm) -- +(1.8,-7.5mm) |- ([yshift=-5mm]p1.west);
+    \path [draw, -] (naveq.east)+(0,-10.5mm)  -- +(2.0,-10.5mm)  |- ([yshift=-1.2mm]p1.south) -- (p1.south);
+
+
+    % We could simply have written (gyros) .. (naveq.140). However, it's
+    % best to avoid hard coding coordinates
+    \path [draw, -] (naveq.east)+(0,4.5mm)  -- +(1.0,4.5mm)  |- ([yshift=3mm]p2.west);
+    \path [draw, -] (naveq.east)+(0,1.5mm)  -- +(1.2,1.5mm)  |- ([yshift=1mm]p2.west);
+    \path [draw, -] (naveq.east)+(0,-1.5mm) -- +(1.4,-1.5mm)  |- ([yshift=-1mm]p2.west);
+    \path [draw, -] (naveq.east)+(0,-4.5mm) -- +(1.6,-4.5mm) |- ([yshift=-3mm]p2.west);
+    \path [draw, -] (naveq.east)+(0,-7.5mm) -- +(1.8,-7.5mm) |- ([yshift=-5mm]p2.west);
+    \path [draw, -] (naveq.east)+(0,-10.5mm)  -- +(2.0,-10.5mm)  |- ([yshift=-1.2mm]p2.south) -- (p2.south);
+
+    \path [draw, -] (naveq.east)+(0,4.5mm)  -- +(1.0,4.5mm)  |- ([yshift=3mm]p3.west);
+    \path [draw, -] (naveq.east)+(0,1.5mm)  -- +(1.2,1.5mm)  |- ([yshift=1mm]p3.west);
+    \path [draw, -] (naveq.east)+(0,-1.5mm) -- +(1.4,-1.5mm)  |- ([yshift=-1mm]p3.west);
+    \path [draw, -] (naveq.east)+(0,-4.5mm) -- +(1.6,-4.5mm) |- ([yshift=-3mm]p3.west);
+    \path [draw, -] (naveq.east)+(0,-7.5mm) -- +(1.8,-7.5mm) |- ([yshift=-5mm]p3.west);
+    \path [draw, -] (naveq.east)+(0,-10.5mm)  -- +(2.0,-10.5mm)  |- ([yshift=-1.2mm]p3.south) -- (p3.south);
+
+    \path [draw, -] (naveq.east)+(0,4.5mm)  -- +(1.0,4.5mm)  |- ([yshift=3mm]p4.west);
+    \path [draw, -] (naveq.east)+(0,1.5mm)  -- +(1.2,1.5mm)  |- ([yshift=1mm]p4.west);
+    \path [draw, -] (naveq.east)+(0,-1.5mm) -- +(1.4,-1.5mm)  |- ([yshift=-1mm]p4.west);
+    \path [draw, -] (naveq.east)+(0,-4.5mm) -- +(1.6,-4.5mm) |- ([yshift=-3mm]p4.west);
+    \path [draw, -] (naveq.east)+(0,-7.5mm) -- +(1.8,-7.5mm) |- ([yshift=-5mm]p4.west);
+    \path [draw, -] (naveq.east)+(0,-10.5mm)  -- +(2.0,-10.5mm)  |- ([yshift=-1.2mm]p4.south) -- (p4.south);
+
+    \path [draw, -] (p4.east)+(0,2mm)  -- +(0.5,2mm)  |- ([yshift=-2mm]p3.east);
+    \path [draw, -] (p4.east)+(0,-2mm)  -- +(0.8,-2mm)  |- ([yshift=2mm]p3.east);
+    \path [draw, -] (p4.east)+(0,2mm)  -- +(0.5,2mm)  |- ([yshift=-2mm]p2.east);
+    \path [draw, -] (p4.east)+(0,-2mm)  -- +(0.8,-2mm)  |- ([yshift=2mm]p2.east);
+    \path [draw, -] (p4.east)+(0,2mm)  -- +(0.5,2mm)  |- ([yshift=-2mm]p1.east);
+    \path [draw, -] (p4.east)+(0,-2mm)  -- +(0.8,-2mm)  |- ([yshift=2mm]p1.east);
+
+    \node (n6) at ([xshift=4mm,yshift=-3.5mm]p4.east) {\scriptsize{PLL1}};
+    %\node (n7) at ([xshift=4mm,yshift=2.5mm,rotate=90]p4.east) {\scriptsize{PLL2}};
+    \node [rotate=90] at ([xshift=3.5mm,yshift=6mm]p4.east) {\scriptsize{PLL2}};
+
+    % Now it's time to draw the colored IMU and INS rectangles.
+    % To draw them behind the blocks we use pgf layers. This way we  
+    % can use the above block coordinates to place the backgrounds   
+    \begin{pgfonlayer}{background}
+        % Compute a few helper coordinates
+        \path (naveq.west |- naveq.north)+(-0.5,0.3) node (a) {};
+        \path (naveq.south -| naveq.east)+(+0.5,-0.3) node (b) {};
+        \path[fill=yellow!20,rounded corners, draw=black!50, dashed]
+             (a) rectangle (b);
+        \path (p1.north west)+(-0.2,0.2) node (a) {};
+        \path (p4.south -| p1.east)+(+0.2,-0.2) node (b) {};
+        \path[fill=blue!10,rounded corners, draw=black!50, dashed]
+            (a) rectangle (b);
+    \end{pgfonlayer}
+\end{tikzpicture}
+
+\begin{tikzpicture}
+      \draw[ultra thick,orange] (-0.5,5) -- (0.5,6);
+      \draw[ultra thick,magenta] (0.5,6) -- (1,6);
+      \draw[ultra thick,red] (1,6) -- (1.5,2);
+      \draw[ultra thick,red] (1.5,2) -- (2,2) node [] {};
+      \draw[ultra thick,dashed,blue] (2,2) -- (2.5,2.5);
+      \draw[ultra thick,dashed,red] (2.5,2.5) -- (2.8,2.8);
+      \draw[ultra thick,orange] (2.8,2.8) -- (6,6);
+      \draw[ultra thick,magenta] (6,6) -- (6.5,6);
+      \draw[ultra thick,red] (6.5,6) -- (7,2);
+      \draw[ultra thick,red] (7,2) -- (7.5,2);
+      \draw[ultra thick,dashed,blue] (7.5,2) -- (8,2.5);
+      \draw[ultra thick,dashed,red] (8,2.5) -- (8.3,2.8);
+      \draw[ultra thick,orange] (8.3,2.8) -- (8.5,3);
+
+      \draw[thin,dashed,gray] (0.5,6.5) -- (0.5,1);
+      \draw[thin,dashed,gray] (2,6.5) -- (2,1);
+      \draw[thin,dashed,gray] (6,6.5) -- (6,1);
+      \draw[thin,dashed,gray] (6.5,6.5) -- (6.5,1);
+      \draw[thin,dashed,gray] (7,6.5) -- (7,1);
+      \draw[thin,dashed,gray] (7.5,6.5) -- (7.5,1);
+      \draw[thin,dashed,gray] (-1,2) -- (2.5,2);
+      \draw[thin,dashed,gray] (-1,6) -- (2.5,6);
+      \draw[thin,dashed,gray] (2.8,2) -- (2.8,4);
+
+      \draw[latex-latex] (2,6.5) -- (6,6.5)   node[midway, above] {$T_u$};
+      \draw[latex-latex] (6,6.5) -- (6.5,6.5) node[midway, above=0.4cm, left] {$T_h$};
+      \draw[latex-latex] (6.5,6.5) -- (7,6.5) node[midway, above=0.5cm] {$T_d$};
+      \draw[latex-latex] (7,6.5) -- (7.5,6.5) node[midway, above=0.4cm, right] {$T_q$};
+      \draw[latex-latex] (2,3.8) -- (2.8,3.8) node[midway, above] {$T_{\text{s}}$};
+      \draw[ultra thin] (6.25,6.5) -- (5.5,6.8);
+      \draw[ultra thin] (6.75,6.5) -- (6.75,7.1);
+      \draw[ultra thin] (7.25,6.5) -- (7.75,6.8);
+      \draw[latex-latex,magenta] (-0.8,2) -- (-0.8,6) node[midway, above, rotate=90] {BW};
+
+      \node (n1) at (12.5,6) [] {\scriptsize{$\begin{aligned}
+                                      N_{upstep} &= 160 \times T_u \\
+                                      F_{upstep} &= \text{round}(BW \times (2^{24} - 1)/(6 \times 160 \times N_{upstep})) \\
+                                      N_{dnstep} &= 160 \times T_d \\
+                                      F_{dnstep} &= N_{upstep} \times F_{upstep}/N_{dnstep} \\
+                                  \end{aligned}$}};
+      \node (n2) at ([xshift=-0.5cm,yshift=-1cm]n1.south) [] {\colorbox{yellow!30}{\parbox[t]{6cm}{\scriptsize{
+                                 {All of the above numbers should be integers. \\ (Easier way is to set $T_u/T_d$ as an integer ratio)}}}}};
+      \node (n3) at ([xshift=-0.7cm,yshift=-0.5cm]n2.south) [] {\scriptsize{\colorbox{blue!30}{$\text{Useable BW} = BW \times (T_u - T_s)/T_u$}}};
+\end{tikzpicture}
+
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+      \draw[ultra thick,orange] (-0.5,5) -- (0.5,6);
+      \draw[ultra thick,magenta] (0.5,6) -- (1,6);
+      \draw[ultra thick,red] (1,6) -- (1.5,2);
+      \draw[ultra thick,red] (1.5,2) -- (2,2) node [] {};
+      \draw[ultra thick,dashed,blue] (2,2) -- (2.5,2.5);
+      \draw[ultra thick,dashed,red] (2.5,2.5) -- (2.8,2.8);
+      \draw[ultra thick,orange] (2.8,2.8) -- (6,6);
+      \draw[ultra thick,magenta] (6,6) -- (6.5,6);
+      \draw[ultra thick,red] (6.5,6) -- (7,2);
+      \draw[ultra thick,red] (7,2) -- (7.5,2);
+      \draw[ultra thick,dashed,blue] (7.5,2) -- (8,2.5);
+      \draw[ultra thick,dashed,red] (8,2.5) -- (8.3,2.8);
+      \draw[ultra thick,orange] (8.3,2.8) -- (8.5,3);
+
+      \draw[ultra thick,green] (-0.5,1) -- (0.5,1) -- (0.5,0) -- (2,0) -- (2,1) --
+                               (6,1) -- (6,0) -- (7.5,0) -- (7.5,1) -- (8.5,1);
+
+      \draw[thin,dashed,gray] (0.5,6.5) -- (0.5,-0.8);
+      \draw[thin,dashed,gray] (2,6.5) -- (2,-0.8);
+      \draw[thin,dashed,gray] (6,6.5) -- (6,-0.8);
+      \draw[thin,dashed,gray] (7.5,6.5) -- (7.5,-0.8);
+
+      \draw[latex-latex] (0.5,-0.5) -- (2,-0.5)   node[midway, above] {$t_{idle}$};
+      \draw[latex-latex] (2,-0.5) -- (6,-0.5)   node[midway, above] {$t_{sync}$};
+
+\end{tikzpicture}
+
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+      \draw[ultra thick,orange] (-0.5,5) -- (0.5,6);
+      \draw[ultra thick,magenta] (0.5,6) -- (1,6);
+      \draw[ultra thick,red] (1,6) -- (1.5,2);
+      \draw[ultra thick,red] (1.5,2) -- (2,2) node [] {};
+      \draw[ultra thick,dashed,blue] (2,2) -- (2.5,2.5);
+      \draw[ultra thick,dashed,red] (2.5,2.5) -- (2.8,2.8);
+      \draw[ultra thick,orange] (2.8,2.8) -- (6,6);
+      \draw[ultra thick,magenta] (6,6) -- (6.5,6);
+      \draw[ultra thick,red] (6.5,6) -- (7,2);
+      \draw[ultra thick,red] (7,2) -- (7.5,2);
+      \draw[ultra thick,dashed,blue] (7.5,2) -- (8,2.5);
+      \draw[ultra thick,dashed,red] (8,2.5) -- (8.3,2.8);
+      \draw[ultra thick,orange] (8.3,2.8) -- (8.5,3);
+
+      \draw[ultra thick,green] (-0.5,1) -- (0.5,1) -- (0.5,0) -- (2,0) -- (2,1) --
+                               (6,1) -- (6,0) -- (7.5,0) -- (7.5,1) -- (8.5,1);
+
+      \draw[thin,dashed,gray] (0.5,6.5) -- (0.5,-0.8);
+      \draw[thin,dashed,gray] (1,6.5) -- (1,-0.8);
+      \draw[thin,dashed,gray] (1.5,6.5) -- (1.5,-0.8);
+      \draw[thin,dashed,gray] (2,6.5) -- (2,-0.8);
+      \draw[thin,dashed,gray] (-0.5,6) -- (1,6);
+      \draw[thin,dashed,gray] (-0.5,2) -- (2,2);
+      \draw[thin,dashed,gray] (2.8,3.7) -- (2.8,1.5);
+      \draw[thin,dashed,gray] (6,6.5) -- (6,-0.8);
+      \draw[thin,dashed,gray] (7.5,6.5) -- (7.5,-0.8);
+
+      \draw[ultra thin] (0.75,6.3) -- (0.6,6.5);
+      \draw[ultra thin] (1.25,6.3) -- (1.4,6.1);
+      \draw[ultra thin] (1.75,6.3) -- (1.9,6.5);
+      \draw[latex-latex] (0.5,6.3) -- (1.0,6.3) node[midway, above=0.35cm, left] {\scriptsize{$T_h$}};
+      \draw[latex-latex] (1.0,6.3) -- (1.5,6.3) node[midway, below=0.4cm, right] {\scriptsize{$T_d$}};
+      \draw[latex-latex] (1.5,6.3) -- (2.0,6.3) node[midway, above=0.35cm, right] {\scriptsize{$T_q$}};
+      \draw[latex-latex] (2.0,6.3) -- (6.0,6.3) node[midway, above] {\scriptsize{$T_u$}};
+      \draw[latex-latex] (0.5,-0.5) -- (2.0,-0.5) node[midway, above] {$t_{\mathrm{idle}}$};
+      \draw[latex-latex] (2,-0.5) -- (6,-0.5)   node[midway, above] {$t_{\mathrm{sync}}$};
+      \draw[latex-latex] (2,3.5) -- (2.8,3.5)   node[midway, above] {\scriptsize{Sync delay}};
+      \draw[latex-latex,magenta] (-0.3,2) -- (-0.3,6) node[midway, above, rotate=90] {BW};
+
+      \draw[-latex] (2.8,2) -- (2.8,2.5);
+      \draw[-latex] (3.0,2) -- (3.0,2.5);
+      \draw[-latex] (3.2,2) -- (3.2,2.5);
+      \draw[-latex] (3.4,2) -- (3.4,2.5);
+      \draw[-latex] (3.6,2) -- (3.6,2.5);
+      \node (n0) at (4.5,2.25) {$\cdots$};
+      \draw[-latex] (5.8,2) -- (5.8,2.5);
+      \draw[-latex] (6.0,2) -- (6.0,2.5);
+      \draw[decoration={brace,mirror,raise=5pt},decorate]
+      (2.8,2) -- node[below=6pt] {\scriptsize\parbox[t]{3cm}
+                                 {\fontsize{8}{9}\selectfont{Captured ADC samples}}} (6,2);
+      %\node (n4) [below=0.2cm of n0] {\scriptsize\parbox[t]{3cm}
+      %                               {\fontsize{8}{9}\selectfont{ADC samples captured}}};
+
+      \node (n1) at (-0.5,1.8) {$f_{\mathrm{start}}$};
+      \node (n2) at (1, -1.3) {\scriptsize\parbox[t]{2cm}{{Registers are written during the idle time}}};
+      
+
+      \node (n3) at (7.0, -2.8) [] {\scriptsize{\colorbox{blue!10}
+                         {\parbox[t]{6cm}{{\begin{tabular}{cl}
+                                             $T_u$ & Rampup time \\
+                                             $T_h$ & Ramphold time \\
+                                             $T_d$ & Rampdown time \\
+                                             $T_q$ & Quiescent time \\
+                                             Sync delay & PLL settling and IF latency
+                                           \end{tabular}}}}}};
+\end{tikzpicture}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+%\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=1.0, transform shape, xshift=-8cm, xscale=1,>={[inset=0,angle'=27]Stealth}]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=0.5cm, minimum width=6cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box2} = [materia2, text width=0.5cm, minimum width=6cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{};
+        \path (p1.south)+(0,-0.25) \practica {2}{};
+        \path (p2.south)+(0,-1.25) \practica {3}{};
+        \path [dashedline] (p2.south west) -- (p3.north west);
+        \path [dashedline] (p2.south east) -- (p3.north east);
+        \draw[<->] (-3,0.7) -- (3,0.7) node[midway, above] {\scriptsize{64 bits}};
+
+        \node (t1) [left=0.1cm of p1.west] {\scriptsize{0}};
+        \node (t2) [left=0.1cm of p2.west] {\scriptsize{1}};
+        \node (t3) [left=0.1cm of p3.west] {\scriptsize{47}};
+
+        \draw[thin, dashed] (p1.north west)+(-3,0) -- (p1.north west);
+        \draw[thin, dashed] (p3.south west)+(-3,0) -- (p3.south west);
+
+        \node (a1) [left=1cm of p2.south west] {\parbox[t]{3.5cm}{\centering\scriptsize{Interference 
+                                                       Affect Status \\
+                                                       1 bit/ramp for 3072 ramps}}};
+
+
+        \path (p3.south)+(0,-0.25) \practicb {4}{};
+        \path (p4.south)+(0,-0.25) \practicb {5}{};
+        \path (p5.south)+(0,-1.25) \practicb {6}{};
+        \path [dashedline] (p5.south west) -- (p6.north west);
+        \path [dashedline] (p5.south east) -- (p6.north east);
+
+        \node (t4) [left=0.1cm of p4.west] {\scriptsize{48}};
+        \node (t5) [left=0.1cm of p5.west] {\scriptsize{49}};
+        \node (t6) [left=0.1cm of p6.west] {\scriptsize{95}};
+
+        \draw[thin, dashed] (p6.south west)+(-3,0) -- (p6.south west);
+
+        \node (a2) [left=1cm of p5.south west] {\parbox[t]{3.5cm}{\centering\scriptsize{Interference 
+                                                       Repair Status \\
+                                                       1 bit/ramp for 3072 ramps}}};
+
+        \path (p6.south)+(0,-2.5) \practicc {7}{};
+        %\node (t7) [left=0.1cm of p7.north west] {\scriptsize{96}};
+        \path (p7.north west)+(-0.35,-0.25) node (t7) {\scriptsize{96}}; 
+        \path (p7.south west)+(-0.35,0.15) node (t8) {\scriptsize{511}};
+
+        \draw[thin, dashed] (p7.south west)+(-3,0) -- (p7.south west);
+
+        \node (a3) [left=1cm of p7.west] {\parbox[t]{3.7cm}{\scriptsize{Interference 
+                                                       Statistics Report \\
+                                                       8 bits/ramp for 3072 ramps [FUNCTIONAL mode]\\\\
+                                                       48 bits/ramp for 512 ramps [DEBUG mode]}}};
+        
+    \end{tikzpicture}
+\end{center}
+%\end{adjustwidth*}
+
+\vspace{1cm}
+\begin{landscape}
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=1.0, transform shape, xshift=-8cm, xscale=1,>={[inset=0,angle'=27]Stealth}]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=1.5cm, minimum width=1.5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box2} = [materia2, text width=5cm, minimum width=5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{\scriptsize{$N$ \\(ramps)}};
+        \node (t1) [left=0.1cm of p1.west] {\scriptsize{RX0}};
+        \path (p1.east)+(2.5,0) \practicb {2}{\scriptsize{Interference Affected Status\\8-bit aligned}};
+        \path (p2.east)+(2.5,0) \practicb {3}{\scriptsize{Interference Repair Status\\8-bit aligned}};
+        \path (p3.east)+(2.5,0) \practicb {4}{\scriptsize{Interference Statistics Report\\8-bit aligned}};
+
+        \draw[<->] (-0.9,0.7) -- (0.75,0.7) node[midway, above] {\parbox[t]{5cm}{\centering\scriptsize{16 bits}}};
+        
+        \draw[<->] (0.75,0.7) -- (5.88,0.7) node[midway, above] {\parbox[t]{5cm}{\centering\scriptsize{$N$ bits, zero padded\\ to align on 8-bit boundary}}};
+
+        \draw[<->] (5.88,0.7) -- (11.03,0.7) node[midway, above] {\parbox[t]{5cm}{\centering\scriptsize{$N$ bits, zero padded\\ to align on 8-bit boundary}}};
+
+        \draw[<->] (11.03,0.7) -- (16.3,0.7) node[midway, above] {\parbox[t]{5cm}{\centering\scriptsize{$8N$ bits, aligned on 8-bit boundary}}};
+
+        \path (p1.south)+(0,-1.5) \practica {4}{\scriptsize{$N$ \\(ramps)}};
+        \node (t2) [left=0.1cm of p4.west] {\scriptsize{RX1}};
+        \path (p4.east)+(2.5,0) \practicb {5}{\scriptsize{Interference Affected Status\\8-bit aligned}};
+        \path (p5.east)+(2.5,0) \practicb {6}{\scriptsize{Interference Repair Status\\8-bit aligned}};
+        \path (p6.east)+(2.5,0) \practicb {7}{\scriptsize{Interference Statistics Report\\8-bit aligned}};       
+
+        \path (p4.south)+(0,-1.5) \practica {8}{\scriptsize{$N$ \\(ramps)}};
+        \node (t3) [left=0.1cm of p8.west] {\scriptsize{RX2}};
+        \path (p8.east)+(2.5,0) \practicb {9}{\scriptsize{Interference Affected Status\\8-bit aligned}};
+        \path (p9.east)+(2.5,0) \practicb {10}{\scriptsize{Interference Repair Status\\8-bit aligned}};
+        \path (p10.east)+(2.5,0) \practicb {11}{\scriptsize{Interference Statistics Report\\8-bit aligned}};       
+
+        \path (p8.south)+(0,-1.5) \practica {12}{\scriptsize{$N$ \\(ramps)}};
+        \node (t4) [left=0.1cm of p12.west] {\scriptsize{RX3}};
+        \path (p12.east)+(2.5,0) \practicb {13}{\scriptsize{Interference Affected Status\\8-bit aligned}};
+        \path (p13.east)+(2.5,0) \practicb {14}{\scriptsize{Interference Repair Status\\8-bit aligned}};
+        \path (p14.east)+(2.5,0) \practicb {15}{\scriptsize{Interference Statistics Report\\8-bit aligned}};       
+    \end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+\end{landscape}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+%\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=1.0, transform shape, xshift=-8cm, xscale=1,>={[inset=0,angle'=27]Stealth}]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=1.5cm, minimum width=4.8cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box2} = [materia2, text width=5cm, minimum width=5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        %\draw[ultra thick,magenta] (0.5,7.6) -- (1,7.6);
+        \draw[ultra thick,red] (0.5,7.6) -- (1.5,2);
+        \draw[ultra thick,red] (1.5,2) -- (2,2) node [] {};
+        \draw[ultra thick,dashed,blue] (2,2) -- (2.5,2.5);
+        \draw[ultra thick,dashed,red] (2.5,2.5) -- (2.8,2.8);
+        \draw[ultra thick,orange] (2.8,2.8) -- (7.6,7.6);
+        %\draw[ultra thick,magenta] (7.6,7.6) -- (8.1,7.6);
+        \draw[ultra thick,red] (7.6,7.6) -- (8.6,2);
+        \draw[ultra thick,red] (8.6,2) -- (9.1,2);
+        \draw[ultra thick,dashed,blue] (9.1,2) -- (9.6,2.5);
+        \draw[ultra thick,dashed,red] (9.6,2.5) -- (9.9,2.8);
+
+        \draw (5.2,1.0) \practica{1}{\scriptsize{$N$ samples}};
+        \draw[thin,dashed,gray] (2.8,8.1) -- (2.8,-0.8);
+        \draw[thin,dashed,gray] (7.6,8.1) -- (7.6,-0.8);
+
+        \draw[thin,dashed,gray] (3.4,0.73) -- (3.4,0.25);
+        \draw[thin,dashed,gray] (4.0,0.73) -- (4.0,0.25);
+        \draw[thin,dashed,gray] (4.6,0.73) -- (4.6,0.25);
+        \draw[thin,dashed,gray] (5.2,0.73) -- (5.2,0.25);
+        \draw[thin,dashed,gray] (5.8,0.73) -- (5.8,0.25);
+        \draw[thin,dashed,gray] (6.4,0.73) -- (6.4,0.25);
+        \draw[thin,dashed,gray] (7.0,0.73) -- (7.0,0.25);
+
+        \node (n0) at (3.1, 0.5) {\scriptsize{$N_0$}};
+        \node (n1) at (3.7, 0.5) {\scriptsize{$N_1$}};
+        \node (n2) at (4.3, 0.5) {\scriptsize{$N_2$}};
+        \node (n3) at (4.9, 0.5) {\scriptsize{$N_3$}};
+        \node (n4) at (5.5, 0.5) {\scriptsize{$N_4$}};
+        \node (n5) at (6.1, 0.5) {\scriptsize{$N_5$}};
+        \node (n6) at (6.7, 0.5) {\scriptsize{$N_6$}};
+        \node (n7) at (7.3, 0.5) {\scriptsize{$N_7$}};
+
+        \node (a1) at (5.2, -0.7) {\parbox[t]{5cm}{\centering\scriptsize{8 non-overlapping regions, each of same size}}};
+
+    \end{tikzpicture}
+\end{center}
+%\end{adjustwidth*}
+
+\vspace{1cm}
+
+\hfsetfillcolor{blue!10}
+\hfsetbordercolor{red}
+\begin{adjustwidth*}{}{-8em}
+\begin{center}
+    \begin{tikzpicture}[scale=1.3, transform shape, xshift=-8cm, xscale=1,>={[inset=0,angle'=27]Stealth}]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=1.5cm, minimum width=4.8cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box2} = [materia2, text width=5cm, minimum width=5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+  
+        % Draw diagram elements
+        \draw[ultra thick,magenta] (-0.3,7.8) -- (0.5,7.8);
+        \draw[ultra thick,red] (0.5,7.8) -- (1.3,2);
+        \draw[ultra thick,red] (1.3,2) -- (2.5,2) node [] {};
+        \draw[thin,dashed,blue] (2.5,2) -- (3.5, 3);
+        %\draw[thin,dashed,red] (2.75,2.5) -- (3.05,2.8);
+        \draw[line width=1mm,orange] (3.5,3) -- (7.8,7.8);
+        \draw[ultra thick,magenta] (7.8,7.8) -- (8.6,7.8);
+        \draw[ultra thick,red] (8.6,7.8) -- (9.1,2);
+
+%        \draw[ultra thick,red] (9.25,2) -- (10.3,2);
+%        \draw[thin,dashed,blue] (10.3, 2) -- (10.9,2.5);
+%        \draw[thin,dashed,red] (10.8, 2.5) -- (11.1,2.8);
+%        \draw[ultra thick, red] (10.3, 2) cos (11.0,2.7);
+%        \draw[line width=1mm, orange] (11.0, 2.7) -- (11.1, 2.8);
+
+        \draw[ultra thin,dashed,gray] (-0.3,8.8) -- (-0.3,-0.4);
+        \draw[ultra thin,dashed,gray] (0.5,8.3) -- (0.5,-0.4);
+        \draw[ultra thin,dashed,gray] (1.3,8.3) -- (1.3,-0.4);
+        \draw[ultra thin,dashed,gray] (2.5,8.8) -- (2.5,-0.4);
+        \draw[ultra thin,dashed,gray] (3.5,3.0) -- (3.5,-0.4);
+        \draw[ultra thin,dashed,gray] (7.8,8.8) -- (7.8,-0.4);
+        
+        %\draw[ultra thick, red] (0.5,7.8) sin (0.6,5.6) cos (0.625, 6.1) sin (0.65, 6.3) cos (0.675, 6.1)
+        %     sin (0.775, 4.1) cos (0.8, 4.6) sin (0.825, 4.8) cos (0.85, 4.6)
+        %     sin (0.95, 2.6) cos (0.975, 3.1) sin (1.0, 3.3) cos (1.025, 3.1)
+        %     sin (1.125, 1.6) cos (1.15, 2.1) sin (1.175, 2.3) cos (1.2, 2.1) sin (1.3, 2.0);
+
+        %\draw[ultra thick, red] (8.6, 7.8) sin (8.7, 5.6) cos (8.725, 6.1) sin (8.75, 6.3) cos (8.775, 6.1)
+        %     sin (8.875, 4.1) cos (8.9, 4.6) sin (8.925, 4.8) cos (8.95, 4.6)
+        %     sin (9.05, 2.6) cos (9.075, 3.1) sin (9.1, 3.3) cos (9.125, 3.1)
+        %     sin (9.225, 1.6) cos (9.25, 2.1) sin (9.275, 2.3) cos (9.3, 2.1) sin (9.4, 2.0);
+
+        \draw[ultra thick, red] (2.5,2) cos (3.5,3);
+        %\draw[line width=1mm, orange] (2.95, 2.7) -- (3.0, 2.8);
+
+        \draw[<->] (-0.3, 8.6) -- (2.5, 8.6) node [midway, above] {\scriptsize{$t_{\mathrm{idle}}$ = \SI{5.6}{\micro\s}}};
+        \draw[<->] (-0.3, 8.1) -- (0.5, 8.1) node [midway, above] {\scriptsize{\SI{1.6}{\micro\s}}};
+        \draw[<->] (0.5, 8.1) -- (1.3, 8.1) node [midway, below] {\scriptsize{\SI{1.6}{\micro\s}}};
+        \draw[<->] (1.3, 8.1) -- (2.5, 8.1) node [midway, above] {\scriptsize{\SI{2.4}{\micro\s}}};
+        \draw[<->] (2.5, 8.6) -- (7.8, 8.6) node [midway, above] {\scriptsize{$t_{\mathrm{sync}}$ = \SI{38.4}{\micro\s}}};
+
+        \draw[<->] (2.5, 1.2) -- (3.5, 1.2) node [midway, above] {\scriptsize{\SI{2}{\micro\s}}};
+        \draw[<->] (3.5, 1.2) -- (7.8, 1.2) node [midway, above] {\scriptsize{\SI{36.4}{\micro\s}}};
+
+        \draw[thin] (-0.3,0) -- (-0.3,0.8) -- (-0.1, 0.8) -- (-0.1, 0) --
+                    (7.8, 0) -- (7.8, 0.8) -- (8.0, 0.8) -- (8.0, 0) -- (10.3, 0);
+
+        \draw[<-] (2.5, 2) -- (2.8, 3.0);
+        \node (n2) at (2.8, 3.2) {\scriptsize{Turn on PA}};
+
+        \node (n1) at (-1.4, 0.2) {\scriptsize{SYNC PULSE}};
+
+%        \node (a1) at (8.5, 8.2) {\scriptsize{TX off}};
+%        \draw[<-] (8.0, 7.8) -- (8.6, 8.0);
+%        \draw[<-] (9.5, 2.0) -- (9.9, 1.6);
+%        \node (a2) at (10.25, 1.4) {\scriptsize{TX on}};
+
+        \draw[<-] (0.15, 7.8) -- (-0.35, 7.2);
+        \node (a3) at (-0.4, 7.0) {\scriptsize{TX off}};
+
+        \draw[<-] (1.65, 2) -- (1.15, 1.5);
+        \node (a3) at (1.05, 1.3) {\scriptsize{TX on}};
+
+    \end{tikzpicture}
+\end{center}
+
+\vspace{1cm}
+
+\tikzset{%
+  materia/.style={draw, fill=blue!20, text width=6.0em, text centered, minimum height=1.5em,drop shadow},
+  etape/.style={materia, text width=8em, minimum width=10em, minimum height=3em, rounded corners, drop shadow},
+  linepart/.style={draw, thick, color=black!50, -LaTeX, dashed},
+  line/.style={draw, thick, color=black!50, -LaTeX},
+  ur/.style={draw, text centered, minimum height=0.01em},
+  back group/.style={fill=yellow!20,rounded corners, draw=black!50, dashed, inner xsep=15pt, inner ysep=10pt},
+}
+
+\begin{center}
+	\begin{tikzpicture}
+	  [
+	    start chain=p going below,
+	    every on chain/.append style={etape},
+	    every join/.append style={line},
+	    node distance=1 and -.25,
+	  ]
+	  {
+	    \node [on chain, join] {Raw signal};
+	    \node [on chain, join] {Pre-1};
+	    \node [on chain, join] {Pre-2};
+	    \node [on chain, join] {Feature extract};
+	    \node [on chain, join] {Model fitting};
+	    {[start branch=r going below right]
+	      \node [on chain] {testing};
+	    }
+	    {[start branch=l going below left]
+	      \node [on chain] {training};
+	    }
+	    {[continue branch=r going below]
+	      \node [on chain] {abnormal};
+	    }
+	    {[continue branch=l going below]
+	      \node [on chain] {normal};
+	    }
+	  }
+	
+	  \begin{scope}[on background layer]
+	    \node (bk1) [back group] [fit=(p-2) (p-3)] {};
+	    \node (bk2) [back group] [fit=(p-4) (p-5)] {};
+	    \node (bk3) [back group] [fit=(p/r-2) (p/l-2)] {};
+	    \node [draw, thick, green!50!black, fill=green!75!black!25, rounded corners, fit=(p-1), inner xsep=15pt, inner ysep=10pt] {};
+	  \end{scope}
+	
+	  \path [line] (p-5.south) --  (bk3.north);
+	  \path [line] (bk3.south) --  (p/l-3);
+	  \path [line] (bk3.south) --  (p/r-3);
+	  \path (bk1.east)+(+6.0,0) node (ur1)[ur] {};
+	  \node (ur2)[ur] at (bk2.east -| ur1) {};
+	  \node (ur3)[ur] at (bk3.east -| ur1) {};
+	  \transreceptor{bk1}{pre processing}{ur1};
+	  \transreceptor{bk2}{Feature selection}{ur2};
+	  \transreceptor{bk3}{classification}{ur3};
+	\end{tikzpicture}
+\end{center}
+\end{adjustwidth*}
+
+\tikzstyle{block1}    = [rectangle, minimum width=3.5cm, minimum height=1cm, text centered, 
+                         draw, fill=blue!20, text width=3.5cm, drop shadow]
+\tikzstyle{block2}    = [rectangle, minimum width=4.5cm, minimum height=1cm, text centered, 
+                         draw, fill=blue!20, text width=4.5cm, drop shadow]
+\tikzstyle{decision}  = [diamond, aspect=1.5, minimum width=2cm, minimum height=1cm, 
+                         text centered, draw, fill=blue!20, text width=2cm, drop shadow]
+\tikzstyle{line}      = [draw, thick, color=black!50, -latex']
+\tikzstyle{startstop} = [rounded rectangle, minimum width=3.5cm, minimum height=1cm, text centered, 
+                         draw, fill=blue!20, text width=3.5cm, drop shadow, rounded corners]
+
+\begin{tikzpicture}[node distance = 2cm, auto]
+    % Place nodes
+    \node [startstop] (start) {\scriptsize{Start}};
+    \node [block1, below of=start] (1) {\scriptsize{Program rampgen memory}};
+    \node [decision, below of=1, node distance=3cm]  (2)  {\scriptsize{Is SYNC = 1?}};
+    \path (2.south)+(-0.3, -0.1) node (n0) {\scriptsize{Y}};
+    \path (2.west)+(-0.1, -0.3) node (n1) {\scriptsize{N}};
+    \node [block2, below of=2, node distance=3cm]  (3)  {\scriptsize{Program analog blocks via 
+                                                         SPI register writes. Read total number of ramps as 
+                                                         $K$\\rampcount = 0}};
+    \path (3.east)+(2, 0) node (n2) {\scriptsize{Powerup section}};
+    \node [block2, below of=3, node distance=3cm]  (4)  {\scriptsize{Read next ramp from the rampgen 
+                                                         memory. Turn on TX with their phase shifter
+                                                         during $t_{idle}$}};
+    \node [block1, below of=4, node distance=2.5cm]  (5)  {\scriptsize{Wait for $t_{sync}$\\rampcount++}};
+    \node [decision, below of=5, node distance=3cm]  (6)  {\scriptsize{Is rampcount = $K$?}};
+    \node [block1, below of=6, node distance=3cm]  (7)  {\scriptsize{Program analog blocks via 
+                                                           SPI register writes}};
+    \path (6.south)+(-0.3, -0.1) node (n4) {\scriptsize{Y}};
+    \path (6.west)+(-0.1, -0.3) node (n5) {\scriptsize{N}};
+    \path (7.east)+(2, 0) node (n3) {\scriptsize{Powerdown section}};
+
+    % Draw edges
+    \path [line] (start) -- (1);
+    \path [line] (1) -- coordinate[midway](m1)(2);
+    \path [line] (2) -- (3);
+    \path [line] (3) -- (4);
+    \path [line] (4) -- (5);
+    \path [line] (2.west) -- ++ (-1.5,0) |- (m1);
+    \path [line] (5) -- (6);
+    \coordinate [left of=4, node distance=3cm] (update) {};
+    \path [line] (6.west) -| node [near start] {} (update) |- (4);
+    %\path [line,name path=2to2] (n3) -| ([xshift=0.5cm, yshift=0cm]2.east) -| (2.east);
+    %\path [line,name path=4to12] (4) -| ([xshift=1cm, yshift=0cm]6.east) |- (12);
+    \path [line] (6) -- (7);
+    \coordinate [right of=6, node distance=4cm] (update2) {};
+    \path [line] (7.east) -| node [near start] {} (update2) |- (2);
+
+    \scoped[on background layer]
+    {
+        \node[fit=(n2) (3), fill=green!20] {};
+        \node[fit=(n3) (7), fill=green!20] {};
+        %\node[fit=(step3) (process3), fill=red!60] {};
+    }
+
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}
+  % The order of blocks matters since some are partially hidden behind subsequent blocks.
+  \node[conv](conv1){\rotatebox{90}{Conv}};
+  \node[plate,right=0.2cm of conv1](plate1){};
+  % yshift to align the bottom of that blocks with the previous taller block.
+  \node[block,right=0.2cm of plate1,yshift=-2.5cm](resblock1){\rotatebox{90}{ResBlock}};
+  \node[block,above=0.1cm of resblock1](resblock2){\rotatebox{90}{ResBlock}};
+  \node[block,above=0.1cm of resblock2](resblock3){\rotatebox{90}{ResBlock}};
+  \node[block,right=0.2cm of resblock1](x1){\rotatebox{90}{(X4)}};
+  \node[block,above=0.1cm of x1](x2){\rotatebox{90}{(X3)}};
+  \node[block,above=0.1cm of x2](x3){\rotatebox{90}{(X2)}};
+  \node[plate,right=0.2cm of x2](plate2){};
+  \node[block,right=0.6cm of x2](resblock4){\rotatebox{90}{ResBlock4}};
+  \node[block,right=2cm of resblock4](resblock5){\rotatebox{90}{ResBlock5}};
+  \node[conv,right=0.2cm of resblock5](conv2){\rotatebox{90}{Conv}};
+  \draw [-,link] ([xshift=0.2cm,yshift=0.2cm]resblock4.east) -- ([yshift=0.2cm]resblock5.west);
+  \draw [-triangle 60,link] ([xshift=0.2cm,yshift=0.2cm]conv2.east) -- ([xshift=1.5cm,yshift=0.2cm]conv2.east);
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{tikzpicture}[scale=1.8, xshift=-5cm]
+\begin{axis}[xlabel=IF Freq (MHz), 
+             ylabel = NF (dB), 
+             grid, 
+             grid style=dashed, 
+             yticklabel style = {font=\small},
+             xticklabel style = {font=\small},
+             axis background/.style={fill=blue!5}]
+\addplot +[smooth] 
+table [x=a, y=b] {
+a b
+0	         27.25013744
+0.109863281	22.53321748
+0.219726563	20.71060816
+0.329589844	18.11732738
+0.439453125	16.23494037
+0.549316406	17.80569655
+0.659179688	16.62935484
+0.769042969	14.63030209
+0.87890625	15.65667924
+0.988769531	17.01743519
+1.098632813	17.52137926
+1.208496094	17.46537031
+1.318359375	15.67193955
+1.428222656	14.24654959
+1.538085938	15.83940736
+1.647949219	19.40152575
+1.7578125	     17.07951002
+1.867675781	16.91736958
+1.977539063	15.80929984
+2.087402344	16.22593447
+2.197265625	15.89256583
+2.307128906	16.99568573
+2.416992188	17.92414084
+2.526855469	14.76997391
+2.63671875	14.39526714
+2.746582031	15.76027968
+2.856445313	18.21381655
+2.966308594	15.37091979
+3.076171875	14.67720572
+3.186035156	15.85168032
+3.295898438	13.97978088
+3.405761719	14.63470707
+3.515625	     14.22317976
+3.625488281	15.32986374
+3.735351563	18.93626245
+3.845214844	15.32293898
+3.955078125	14.06783492
+4.064941406	16.5520037
+4.174804688	16.46978317
+4.284667969	15.53103798
+4.39453125	17.9480733
+4.504394531	19.18923759
+4.614257813	17.94960448
+4.724121094	16.25988791
+4.833984375	14.35059069
+4.943847656	14.69544728
+5.053710938	16.45856588
+5.163574219	16.52237902
+5.2734375	     17.93930596
+5.383300781	18.66634676
+5.493164063	14.90849036
+5.603027344	14.961201
+5.712890625	14.7923285
+5.822753906	15.3044733
+5.932617188	17.16922818
+6.042480469	22.05986746
+6.15234375	17.01053909
+6.262207031	16.36064737
+6.372070313	17.14709724
+6.481933594	14.58267388
+6.591796875	15.24137101
+6.701660156	15.41733961
+6.811523438	15.51324555
+6.921386719	15.66017927
+7.03125	     14.56273838
+7.141113281	15.2627338
+7.250976563	15.57806205
+7.360839844	16.27015156
+7.470703125	15.48934526
+7.580566406	16.79636155
+7.690429688	18.97340053
+7.800292969	18.69588568
+7.91015625	16.10167339
+8.020019531	16.68318124
+8.129882813	18.29974341
+8.239746094	18.92978416
+8.349609375	19.08610448
+8.459472656	15.47090023
+8.569335938	15.12101674
+8.679199219	13.61288528
+8.7890625  	16.26170244
+8.898925781	15.06853927
+9.008789063	15.88179301
+9.118652344	16.55094211
+9.228515625	18.56932211
+9.338378906	17.57960532
+9.448242188	15.4143054
+9.558105469	16.8017057
+9.66796875	12.69213061
+9.777832031	12.57932925
+9.887695313	15.33238411
+9.997558594	16.14146516
+10.10742188	14.88938356
+10.21728516	14.59651564
+10.32714844	16.8077081
+10.43701172	17.40528211
+10.546875	     16.38930131
+10.65673828	16.95323155
+10.76660156	18.38431946
+10.87646484	14.75156936
+10.98632813	13.9390338
+11.09619141	13.83763427
+11.20605469	15.12949468
+11.31591797	14.82781501
+11.42578125	14.45467279
+11.53564453	14.67376388
+11.64550781	15.94585201
+11.75537109	15.58999007
+11.86523438	16.05751155
+11.97509766	14.74743076
+12.08496094	13.99323229
+12.19482422	14.64934905
+12.3046875	13.63792117
+12.41455078	14.35432514
+12.52441406	12.48242817
+12.63427734	12.81365114
+12.74414063	13.6185707
+12.85400391	14.9704676
+12.96386719	13.06462227
+13.07373047	15.95058948
+13.18359375	15.63490074
+13.29345703	14.42991181
+13.40332031	15.11845117
+13.51318359	14.35197675
+13.62304688	14.63581907
+13.73291016	14.29120918
+13.84277344	14.06692184
+13.95263672	15.14147442
+14.0625	     14.97461199
+14.17236328	15.27723954
+14.28222656	16.54056652
+14.39208984	15.55046421
+14.50195313	17.53290626
+14.61181641	14.04245218
+14.72167969	14.47683659
+14.83154297	15.06027017
+14.94140625	13.89458489
+15.05126953	17.01599583
+15.16113281	14.34422871
+15.27099609	14.75035971
+15.38085938	13.87318443
+15.49072266	14.55066497
+15.60058594	13.33180611
+15.71044922	13.24395437
+15.8203125	14.12400207
+15.93017578	14.04336145
+16.04003906	14.36465318
+16.14990234	14.39910072
+16.25976563	14.43811914
+16.36962891	14.76731677
+16.47949219	15.35263383
+16.58935547	15.36372714
+16.69921875	14.16253563
+16.80908203	13.12836817
+16.91894531	13.579181
+17.02880859	14.73896744
+17.13867188	15.01473634
+17.24853516	17.33796771
+17.35839844	14.52924001
+17.46826172	13.47390768
+17.578125 	14.68574807
+17.68798828	15.53809279
+17.79785156	12.85065507
+17.90771484	13.41061606
+18.01757813	13.75793105
+18.12744141	14.0837793
+18.23730469	14.65786514
+18.34716797	14.74412633
+18.45703125	15.95994661
+18.56689453	14.57063194
+18.67675781	16.38299974
+18.78662109	15.20844164
+18.89648438	13.62111684
+19.00634766	13.27380095
+19.11621094	16.52792869
+19.22607422	14.45293159
+19.3359375	16.73853133
+19.44580078	15.79742042
+19.55566406	14.78987687
+19.66552734	14.84755181
+19.77539063	15.12288466
+19.88525391	14.31183506
+19.99511719	15.22733125
+20.10498047	13.04949176
+20.21484375	14.65895002
+20.32470703	15.26914769
+20.43457031	15.16345866
+20.54443359	14.35487361
+20.65429688	15.04747623
+20.76416016	14.88040152
+20.87402344	15.00334832
+20.98388672	14.92143052
+21.09375	     14.24578912
+21.20361328	13.29418291
+21.31347656	13.48134838
+21.42333984	14.28793257
+21.53320313	13.85294541
+21.64306641	13.11003807
+21.75292969	13.1847098
+21.86279297	13.00812554
+21.97265625	13.91057171
+22.08251953	13.61232256
+22.19238281	13.3088088
+22.30224609	12.27529174
+22.41210938	13.99978276
+22.52197266	15.19471805
+22.63183594	14.05094443
+22.74169922	14.62705365
+22.8515625	14.63427515
+22.96142578	14.13458761
+23.07128906	15.75050543
+23.18115234	14.93569702
+23.29101563	14.5344377
+23.40087891	17.51530274
+23.51074219	15.32712461
+23.62060547	14.29829502
+23.73046875	15.86954653
+23.84033203	14.33623214
+23.95019531	13.00083435
+24.06005859	14.4868921
+24.16992188	15.85007736
+24.27978516	15.27871806
+24.38964844	13.84214101
+24.49951172	15.23130169
+24.609375	     14.20870391
+24.71923828	13.3741182
+24.82910156	13.54446126
+24.93896484	13.92096587
+25.04882813	16.75697918
+25.15869141	14.71164947
+25.26855469	13.23567678
+25.37841797	12.37743442
+25.48828125	14.49870004
+25.59814453	15.05618962
+25.70800781	13.79523979
+25.81787109	13.2929608
+25.92773438	13.03163589
+26.03759766	13.56634185
+26.14746094	14.31908154
+26.25732422	15.53480626
+26.3671875	13.90567992
+26.47705078	17.19090115
+26.58691406	15.06856727
+26.69677734	12.84763966
+26.80664063	15.55266472
+26.91650391	13.35251431
+27.02636719	13.93795145
+27.13623047	14.51509985
+27.24609375	13.80679314
+27.35595703	13.22676102
+27.46582031	13.77076256
+27.57568359	15.34042724
+27.68554688	14.3659233
+27.79541016	13.4654881
+27.90527344	14.67891912
+28.01513672	13.91543423
+28.125	     12.55901455
+28.23486328	13.81889384
+28.34472656	14.20023953
+28.45458984	13.55297763
+28.56445313	13.35243443
+28.67431641	12.81890639
+28.78417969	13.33835057
+28.89404297	14.42450965
+29.00390625	14.93230546
+29.11376953	15.44946753
+29.22363281	15.57046177
+29.33349609	14.72311928
+29.44335938	14.41187968
+29.55322266	13.27260241
+29.66308594	14.94078039
+29.77294922	14.54078913
+29.8828125	13.05513153
+29.99267578	13.06781779
+30.10253906	14.56867474
+30.21240234	14.25980639
+30.32226563	14.12934844
+30.43212891	15.10165914
+30.54199219	12.71352745
+30.65185547	13.50800609
+30.76171875	13.81528273
+30.87158203	16.11069244
+30.98144531	14.25981858
+31.09130859	13.48020823
+31.20117188	13.2925969
+31.31103516	14.85191815
+31.42089844	13.14871158
+31.53076172	13.56245967
+31.640625   	14.46263449
+31.75048828	14.49383185
+31.86035156	14.92313425
+31.97021484	15.72211285
+32.08007813	15.00831739
+32.18994141	14.4211316
+32.29980469	14.61070177
+32.40966797	14.98473949
+32.51953125	14.81990585
+32.62939453	13.81920265
+32.73925781	14.83109639
+32.84912109	13.54837041
+32.95898438	13.35301042
+33.06884766	14.24025118
+33.17871094	12.75115339
+33.28857422	12.80145442
+33.3984375	13.73941157
+33.50830078	13.96165599
+33.61816406	13.84844046
+33.72802734	13.30292609
+33.83789063	12.52869121
+33.94775391	12.94552106
+34.05761719	12.83873324
+34.16748047	12.46184918
+34.27734375	14.81678342
+34.38720703	14.70018692
+34.49707031	14.2109202
+34.60693359	13.19904361
+34.71679688	13.1463497
+34.82666016	13.30413067
+34.93652344	13.80939845
+35.04638672	12.81776914
+35.15625	     13.50767313
+35.26611328	14.88628506
+35.37597656	15.65628168
+35.48583984	16.76346182
+35.59570313	14.32536204
+35.70556641	13.62788111
+35.81542969	15.785958
+35.92529297	14.52554451
+36.03515625	15.35338925
+36.14501953	16.47699195
+36.25488281	14.23989829
+36.36474609	14.5221239
+36.47460938	15.60830411
+36.58447266	14.47904806
+36.69433594	13.94855141
+36.80419922	14.80975353
+36.9140625	14.2142567
+37.02392578	14.09482264
+37.13378906	15.31967914
+37.24365234	13.25545429
+37.35351563	12.92117177
+37.46337891	13.54178844
+37.57324219	13.66527422
+37.68310547	14.28825119
+37.79296875	14.7109239
+37.90283203	13.63717465
+38.01269531	14.20872494
+38.12255859	15.48742937
+38.23242188	13.00857782
+38.34228516	13.7426594
+38.45214844	15.17161934
+38.56201172	14.31881749
+38.671875	     13.98193786
+38.78173828	14.64129051
+38.89160156	16.41502461
+39.00146484	15.65702069
+39.11132813	13.82933282
+39.22119141	13.61281655
+39.33105469	12.97737446
+39.44091797	12.6424463
+39.55078125	13.83578616
+39.66064453	14.60203231
+39.77050781	14.16092089
+39.88037109	13.41070992
+39.99023438	12.66173702
+40.10009766	14.52567068
+40.20996094	13.66354676
+40.31982422	13.30839447
+40.4296875	13.36450696
+40.53955078	13.99427856
+40.64941406	15.85014811
+40.75927734	14.08300874
+40.86914063	13.49369423
+40.97900391	12.92681262
+41.08886719	13.98570878
+41.19873047	14.49311503
+41.30859375	14.81489578
+41.41845703	15.41276932
+41.52832031	15.56749333
+41.63818359	15.50258806
+41.74804688	13.79252015
+41.85791016	14.20963544
+41.96777344	13.67437206
+42.07763672	16.08143936
+42.1875	     15.22963273
+42.29736328	14.44089389
+42.40722656	14.45053319
+42.51708984	13.13216014
+42.62695313	12.38686753
+42.73681641	13.13105192
+42.84667969	13.34288112
+42.95654297	13.69260399
+43.06640625	13.86713176
+43.17626953	13.43722446
+43.28613281	15.15228278
+43.39599609	19.34443049
+43.50585938	13.5740426
+43.61572266	12.87081827
+43.72558594	13.50024248
+43.83544922	14.00661127
+43.9453125	14.86141603
+44.05517578	14.56655194
+44.16503906	12.31991921
+44.27490234	12.47182935
+44.38476563	13.95107835
+44.49462891	13.22339087
+44.60449219	13.20686781
+44.71435547	13.90989219
+44.82421875	13.92438267
+44.93408203	14.82733255
+45.04394531	15.27932022
+45.15380859	14.90599209
+45.26367188	15.85794225
+45.37353516	13.90823637
+45.48339844	13.85945742
+45.59326172	13.59824562
+45.703125  	13.30321443
+45.81298828	13.66291931
+45.92285156	14.32491053
+46.03271484	13.38878463
+46.14257813	13.92768565
+46.25244141	14.28045143
+46.36230469	13.88241982
+46.47216797	13.42197496
+46.58203125	14.70578661
+46.69189453	13.47750463
+46.80175781	13.21989894
+46.91162109	14.97976501
+47.02148438	13.70038927
+47.13134766	14.22921582
+47.24121094	14.58383144
+47.35107422	15.00500625
+47.4609375	14.40710054
+47.57080078	13.56438333
+47.68066406	13.62673583
+47.79052734	12.77096597
+47.90039063	13.12916503
+48.01025391	14.26519805
+48.12011719	12.7526205
+48.22998047	13.4880696
+48.33984375	14.42639444
+48.44970703	13.41736001
+48.55957031	13.53858329
+48.66943359	13.32104633
+48.77929688	13.27499441
+48.88916016	15.72922816
+48.99902344	15.34007321
+49.10888672	15.40105987
+49.21875	     15.63065288
+49.32861328	13.62950737
+49.43847656	13.64523003
+49.54833984	13.87413145
+49.65820313	13.20475131
+49.76806641	13.79198465
+49.87792969	13.54109776
+49.98779297	13.88640096
+50.09765625	15.26555514
+50.20751953	14.90460754
+50.31738281	14.66100963
+50.42724609	12.89940478
+50.53710938	12.53883088
+50.64697266	14.5470406
+50.75683594	14.21262404
+50.86669922	12.53057972
+50.9765625	12.06690936
+51.08642578	13.59538319
+51.19628906	13.3377007
+51.30615234	12.91680854
+51.41601563	12.67614878
+51.52587891	13.18150639
+51.63574219	15.42875787
+51.74560547	14.89864073
+51.85546875	14.31762941
+51.96533203	13.61336738
+52.07519531	14.48044351
+52.18505859	15.86947585
+52.29492188	15.10589923
+52.40478516	14.34037674
+52.51464844	14.44232015
+52.62451172	13.75774545
+52.734375 	16.28983281
+52.84423828	15.73493721
+52.95410156	13.25056777
+53.06396484	14.93604992
+53.17382813	15.54332117
+53.28369141	14.02478335
+53.39355469	14.76049729
+53.50341797	15.07605227
+53.61328125	14.25451371
+53.72314453	13.11246
+53.83300781	13.62798241
+53.94287109	12.78679525
+54.05273438	14.31682775
+54.16259766	15.13873968
+54.27246094	13.26293022
+54.38232422	13.91988278
+54.4921875	14.77390185
+54.60205078	14.21889156
+54.71191406	16.83668713
+54.82177734	16.9502339
+54.93164063	16.37500426
+55.04150391	15.84646766
+55.15136719	15.1990056
+55.26123047	16.52544085
+55.37109375	16.01337714
+55.48095703	15.63085626
+55.59082031	18.25834911
+55.70068359	16.33932051
+55.81054688	17.61786036
+55.92041016	21.46437609
+56.03027344	21.11548044
+56.14013672	29.4
+
+};
+\end{axis}
+\end{tikzpicture}
+
+\vspace{1cm}
+\begin{center}
+    \begin{tikzpicture}[scale=1.3, transform shape, xshift=-8cm, xscale=1,>={[inset=0,angle'=27]Stealth}]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=1.5cm, minimum width=4.8cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box2} = [materia2, text width=5cm, minimum width=5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+
+        \definecolor{deepmagenta}{rgb}{0.8, 0.0, 0.8}
+        \definecolor{deepchestnut}{rgb}{0.73, 0.31, 0.28};
+        \definecolor{falured}{rgb}{0.6, 0.0, 0.0};
+        \definecolor{deepsaffron}{rgb}{1.0, 0.6, 0.2}
+        \definecolor{fuzzywuzzy}{rgb}{0.8, 0.4, 0}
+
+        \tikzmath{
+            real \fstart;
+            \rampup = 21.6;
+            \ramphold = 0.8;
+            \rampdown = 1.6;
+            \quiescent = 1.6;
+            \nsamp = 1024;
+            \samplrate = 56.25;
+            \fc = 76.5;
+            \BWeff = 200;
+            \acqtime = \nsamp/\samplrate;
+            \tsync = \rampup - \acqtime;
+            \BWsweep = \BWeff*\rampup/\acqtime;
+            \BWby2   = \BWsweep/2000;
+            \fstart = \fc-\BWsweep/2000;
+            \fstop  = \fc+\BWsweep/2000;
+            \upslope = \BWsweep/\rampup;
+            \downslope = \BWsweep/\rampdown;
+            %print {$BWs/2 = \BWby2, f_{start} = \fstart$};
+        }
+
+        % Draw diagram elements
+        \draw[ultra thick,blue] (1.5,2) -- (2.2,2) -- (6,7) -- (6.5,7) -- (7.5,2) -- (8.2,2) -- (9.2, 3.315);
+        \draw[ultra thick,red]  (2.2,2) -- (2.7,2.65);
+
+        \draw[ultra thin,dashed,gray] (1.5,1) -- (1.5,8);
+        \draw[ultra thin,dashed,gray] (2.2,1) -- (2.2,8);
+        \draw[ultra thin,dashed,gray] (6,1) -- (6,8);
+        \draw[ultra thin,dashed,gray] (6.5,1) -- (6.5,8);
+        \draw[ultra thin,dashed,gray] (7.5,1) -- (7.5,8);
+        \draw[ultra thin,dashed,gray] (8.2,1) -- (8.2,8);
+        \draw[ultra thin,dashed,gray] (2.7,1.8) -- (2.7,3.5);
+        
+        %\draw[ultra thick, red] (2.5,2) cos (3.5,3);
+        \draw[gray,<->] (1.5,1.2) -- (8.2,1.2) node [midway, above, fill=white] {\textcolor{deepmagenta}{\scriptsize{Interchirp time = $25.6\mu s$}}};
+        \draw[gray,<->] (2.2,3.0) -- (2.7, 3.0) node [midway, above, text width = 1cm, text height=0.3cm, font=\scriptsize\linespread{0.6}\selectfont] {\fcolorbox{yellow!20}{yellow!20}{\parbox[][20pt][t]{30pt}{\textcolor{deepmagenta}{\scriptsize{$T_{sync} =\\ \pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\tsync}\mu s$}}}}};
+        \draw[gray,<->] (2.2, 7.5) -- (6,7.5) node [midway, above, fill=white]{\textcolor{deepmagenta}{\scriptsize{Rampup = $21.6\mu s$}}};
+        \draw[gray,<->] (6,7.5) -- (6.5,7.5) node at (5.5,8.7) {\textcolor{deepmagenta}{\scriptsize{Ramphold = $0.8\mu s$}}};
+        \draw[gray,<->] (6.5,7.5) -- (7.5,7.5) node at (7.8,8.3) {\textcolor{deepmagenta}{\scriptsize{Rampdown = $1.6\mu s$}}};
+        \draw[gray,<->] (7.5,7.5) -- (8.2,7.5) node at (8.8,8) {\textcolor{deepmagenta}{\scriptsize{Quiescent = $1.6\mu s$}}};
+        \draw[gray] (6.25,7.5) -- (5.6,8.5);
+        \draw[gray] (7,7.5) -- (7.3,8.1);
+        \draw[gray] (7.85,7.5) -- (8.3,7.8);
+
+        \draw[ultra thin, dashed, gray] (0,2) -- (1.5,2) node at (0,1.7) {\textcolor{falured}{\scriptsize{$f_{start}=\pgfmathprintnumber[fixed,fixed zerofill,precision=5]{\fstart}$ GHz}}};
+        \draw[ultra thin, dashed, gray] (0,7) -- (6,7) node at (0,7.2) {\textcolor{falured}{\scriptsize{$f_{stop}=\pgfmathprintnumber[fixed,fixed zerofill,precision=5]{\fstop}$ GHz}}};
+        \draw[ultra thin, dashed, gray] (-0.5,4.5) -- (4.2,4.5) node at (-1.5,4.3) {\textcolor{falured}{\scriptsize{$f_{c}=\pgfmathprintnumber[fixed,fixed zerofill,precision=1]{\fc}$ GHz}}};
+        \draw[gray, <->] (0.3,2) -- (0.3,7) node [midway, above, rotate=90] {\textcolor{falured}{\scriptsize{$BW = \pgfmathprintnumber[fixed,fixed zerofill,precision=4]{\BWsweep}$ MHz}}};
+        \draw[ultra thin, dashed, gray] (0.7,2.65) -- (2.7,2.65);
+        \draw[gray, <->] (1,2.65) -- (1,7) node [midway, above=0.0cm, rotate=90] {\textcolor{falured}{\scriptsize{$BW_{\mathrm{eff}} = \pgfmathprintnumber[fixed,fixed zerofill,precision=0]{\BWeff}$ MHz}}};
+        
+         \node[font=\scriptsize\linespread{0.6}] at (5.2,4.3) {\fcolorbox{yellow!10}{yellow!10}{\parbox[t]{2cm}{\textcolor{fuzzywuzzy}{\fontsize{6}{7}\selectfont{Upslope = \\ \pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\upslope} MHz/$\mu s$}}}}};
+         \node[font=\scriptsize\linespread{0.6}] at (8.2,4.3) {\fcolorbox{yellow!10}{yellow!10}{\parbox[t]{2cm}{\textcolor{fuzzywuzzy}{\fontsize{6}{7}\selectfont{Downslope = \\ \pgfmathprintnumber[fixed,fixed zerofill,precision=3]{\downslope} MHz/$\mu s$}}}}};
+
+%        \draw[<->] (-0.3, 8.6) -- (2.5, 8.6) node [midway, above] {\scriptsize{$t_{\mathrm{idle}}$ = \SI{5.6}{\micro\s}}};
+%        \draw[<->] (-0.3, 8.1) -- (0.5, 8.1) node [midway, above] {\scriptsize{\SI{1.6}{\micro\s}}};
+%        \draw[<->] (0.5, 8.1) -- (1.3, 8.1) node [midway, below] {\scriptsize{\SI{1.6}{\micro\s}}};
+%        \draw[<->] (1.3, 8.1) -- (2.5, 8.1) node [midway, above] {\scriptsize{\SI{2.4}{\micro\s}}};
+%        \draw[<->] (2.5, 8.6) -- (7.8, 8.6) node [midway, above] {\scriptsize{$t_{\mathrm{sync}}$ = \SI{38.4}{\micro\s}}};
+%
+%        \draw[<->] (2.5, 1.2) -- (3.5, 1.2) node [midway, above] {\scriptsize{\SI{2}{\micro\s}}};
+%        \draw[<->] (3.5, 1.2) -- (7.8, 1.2) node [midway, above] {\scriptsize{\SI{36.4}{\micro\s}}};
+
+%        \node (n2) at (2.8, 3.2) {\scriptsize{Turn on PA}};
+%
+%        \node (n1) at (-1.4, 0.2) {\scriptsize{SYNC PULSE}};
+
+%        \node (a1) at (8.5, 8.2) {\scriptsize{TX off}};
+%        \draw[<-] (8.0, 7.8) -- (8.6, 8.0);
+%        \draw[<-] (9.5, 2.0) -- (9.9, 1.6);
+%        \node (a2) at (10.25, 1.4) {\scriptsize{TX on}};
+
+%        \node (a3) at (-0.4, 7.0) {\scriptsize{TX off}};
+
+%        \node (a3) at (1.05, 1.3) {\scriptsize{TX on}};
+\end{tikzpicture}
+\end{center}
+
+\vspace{1cm}
+\begin{landscape}
+\begin{center}
+\begin{tikzpicture}[scale=1.0, transform shape, xshift=-10cm, 
+xscale=1,>={[inset=0,angle'=27]Stealth}, font=\sf, >/.tip=Latex, thick, every fit/.style={inner 
+sep=0pt, outer sep=0pt, draw}]
+        %\fontfamily{phv}{\fontsize{15}{15}\selectfont
+
+        \tikzstyle{materia}=[draw, fill=blue!60, text width=0.5cm, text centered,
+                             minimum height=0.25em, text height=3.0cm]
+        \tikzstyle{materia2}=[draw, fill=orange!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{materia3}=[draw, fill=green!30, text width=5.0cm, text centered,
+                             minimum height=0.25em]
+        \tikzstyle{box} = [materia, text width=1.5cm, minimum width=2.5cm,
+                           minimum height=4.5cm]
+        \tikzstyle{box2} = [materia2, text width=5cm, minimum width=5cm,
+                           minimum height=0.5cm]
+        \tikzstyle{box3} = [materia3, text width=0.5cm, minimum width=6cm,
+                           minimum height=5.0cm]
+        \tikzstyle{bigBox} = [materia2, minimum width=10cm, text width=12cm,
+                           align=flush left, minimum height=5em, drop shadow]  
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50]
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        \tikzstyle{dashedline} = [draw, thin, dashed, color=black!50]
+        \tikzset{
+            block filldraw/.style={% only the fill and draw styles
+                draw=yellow!20, fill=yellow!20, font=\arialnarrow},
+            block rect/.style={% fill, draw + rectangle (without measurements)
+                block filldraw, rectangle},
+            block/.style={% fill, draw, rectangle + minimum measurements
+                block rect, minimum height=0.8cm, minimum width=6em},
+            from/.style args={#1 to #2}{% without transformations
+            above right={0cm of #1},% needs positioning library
+            /utils/exec=\pgfpointdiff
+                {\tikz@scan@one@point\pgfutil@firstofone(#1)\relax}
+                {\tikz@scan@one@point\pgfutil@firstofone(#2)\relax},
+            minimum width/.expanded=\the\pgf@x,
+            minimum height/.expanded=\the\pgf@y}}
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+        \newcommand{\practicb}[2]{node (p#1) [box2] {#2}}
+        \newcommand{\practicc}[2]{node (p#1) [box3] {#2}}
+        \newcommand{\practicaBig}[2]{node (p#1) [bigBox] {#2}}
+
+        \definecolor{renblue}{rgb}{0.0234, 0.2539, 0.5469}
+
+        \node(fsp) [fill=renblue, text centered, minimum width=4cm, text width=4cm, text 
+depth=6cm, anchor=north]{\textcolor{white}{\arialnarrow{FSP HAL 
+drivers}}};
+
+        \node(rtk) [fill=renblue, text centered, minimum width=3cm, text width=3cm, text 
+depth=6cm, right=3cm of fsp, anchor=center]{\textcolor{white}{\arialnarrow{Radar toolkit 
+and Library}}};
+
+        \node(secdrv) [fill=renblue,text centered, minimum width=3cm, text width=3cm, 
+text depth=6cm, right=3cm of rtk, anchor=center]{\textcolor{white}{\arialnarrow{Security 
+Driver}}};
+
+        \node(uwbmac) [fill=renblue,text centered, minimum width=3cm, text width=3cm, 
+text depth=6cm, right=3cm of secdrv, anchor=center]{\textcolor{white}{\arialnarrow{UWB 
+MAC Stack}}};
+
+        \node(rubyqm) [fill=Dandelion,text centered, minimum width=18.2cm, minimum height=1cm, 
+text width = 0.25\textwidth, below right=1.5cm and 0.2cm of rtk,anchor=center]
+{\textcolor{black}{\arialnarrow{RubyQM}}};
+
+        \node(app) [fill=Dandelion,text centered,minimum width=18.2cm, minimum height=1cm, text 
+width = 0.25\textwidth, above right=1.5cm and 0.2cm of rtk,anchor=center]
+{\textcolor{black}{\arialnarrow{Application}}};
+
+        \draw[<->] (fsp.north) -- ($(fsp.north)+(0,1)$);
+        \draw[<->] (rtk.north) -- ($(rtk.north)+(0,1)$);
+        \draw[<->] (secdrv.north) -- ($(secdrv.north)+(0,1)$);
+        \draw[<->] (uwbmac.north) -- ($(uwbmac.north)+(0,1)$);
+
+        \node[block, below left=6mm and 1.1cm of fsp.north, anchor=north, minimum width=1.3cm, 
+minimum height=5.5cm, text width=1.3cm, align=center] (a) {\color{black}\footnotesize{Free RTOS}};
+        \node[block, below right=6mm and 1cm of fsp.north, anchor=north, minimum width=1.5cm, 
+minimum height=5.5cm, text width=1.5cm, text depth=5cm, align=center] (b) {\color{black}
+\footnotesize{HAL drivers}};
+
+        \node[block, below=10mm of b.north, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, draw=black, text width=1.1cm, align=center] (c) {\color{black}\footnotesize{UART}};
+        \node[block, draw=black, below=1mm of c, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (d) {\color{black}\footnotesize{SPI}};
+        \node[block, draw=black, below=1mm of d, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (e) {\color{black}\footnotesize{I2C}};
+        \node[block, draw=black, below=1mm of e, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (f) {\color{black}\footnotesize{CANFD}};
+        \node[block, draw=black, below=1mm of f, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (g) {\color{black}\footnotesize{QSPI}};
+        \node[block, draw=black, below=1mm of g, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (h) {\color{black}\footnotesize{DMA}};
+        \node[below=-1mm of h, anchor=north, minimum width=1.1cm, 
+minimum height=0.5cm, text width=1.1cm, align=center] (i) {\color{black}\footnotesize{$\vdots$}};
+
+        \node[block, below=12mm of rtk.north, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (j) {\color{black}\footnotesize{DSP Lib}};    
+        \node[block, below=1mm of j, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (k) {\color{black}\footnotesize{Radar 
+Lib}};
+        \node[block, below=1mm of k, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (l) {\color{black}\footnotesize{Usecase 
+Demos}};
+
+        \node[block, below=20mm of uwbmac.north, anchor=north, minimum width=2.5cm, 
+minimum height=0.5cm, text width=2.5cm, align=center] (m) {\color{black}\footnotesize{UWB API 
+layer}};
+        \node[block, fill=gray, below=2mm of m, anchor=north, minimum width=2.5cm, 
+minimum height=0.5cm, text width=2.5cm, text depth=3.2cm, align=center, opacity=.8] (aa) {\color{black}\footnotesize{}};
+        \node[block, below=10mm of m, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (m) {\color{black}\footnotesize{MAC}};
+        \node[block, below=1mm of m, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (n) {\color{black}\footnotesize{PHY}};
+        \node[block, below=1mm of n, anchor=north, minimum width=2cm, 
+minimum height=0.5cm, text width=2cm, align=center] (o) {\color{black}\footnotesize{RF driver}};
+
+        \node[block, below=55mm of secdrv.north, anchor=north, minimum width=2.5cm, 
+minimum height=0.5cm, text width=2.5cm, align=center] (bb) {\color{black}\footnotesize{SHIP-S301}};
+
+        %\path \practica {1}{\textcolor{white}{\scriptsize{\sffamily{FSP HAL drivers}}}};
+        %\path (p1.east)+(3.5,0) \practica {2}{};
+        %\path (p2.east)+(3.5,0) \practica {3}{};
+        %\path (p3.east)+(3.5,0) \practica {4}{};
+
+\end{tikzpicture}
+\end{center}
+\end{landscape}
+
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+    % Axes
+    \draw[->] (-2,0) -- (4,0) node[right]{$t$};
+    \draw[->] (0,-1.5) -- (0,1.5) node[above]{$A$};
+
+    % UWB Pulse
+    \draw[thick, blue] (-1.5,0) -- (-0.5,0);
+    \draw[thick, blue] (-0.5,0) -- (0,1);
+    \draw[thick, blue] (0,1) -- (0.5,0);
+    \draw[thick, blue] (0.5,0) -- (1.5,0);
+
+    % Labels
+    \node at (0,1.2) {UWB Pulse};
+    \node at (0,-0.2) {0};
+    \node at (-0.5,-0.2) {$-T/2$};
+    \node at (0.5,-0.2) {$T/2$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+    % Axes
+    %\draw[->] (-3,0) -- (4,0) node[right]{$t$};
+    %\draw[->] (0,-1.5) -- (0,1.5) node[above]{$A$};
+
+    % UWB Sinusoidal Pulse
+    \draw[thick, blue, domain=-1:1, samples=200] plot (\x, {3*sin(3*\x r) * exp(-(2*\x)^2)});
+
+    % Labels
+    %\node at (0,1.2) {UWB Sinusoidal Pulse};
+    %\node at (0,-0.2) {0};
+    %\node at (-1.5,-0.2) {$-T/2$};
+    %\node at (1.5,-0.2) {$T/2$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[>={[inset=0,angle'=27]Stealth}]
+    % Axes
+    \draw[->] (-3,0) -- (4,0) node[right]{$t$};
+    \draw[->] (0,-1.5) -- (0,1.5) node[above]{$A$};
+
+    % UWB Doublet Pulse
+    \draw[thick, blue, domain=-2:2, samples=200] plot (\x, {-\x * exp(-(2*\x)^2)});
+
+    % Labels
+    \node at (0,1.2) {UWB Doublet Pulse};
+    \node at (0,-0.2) {0};
+    \node at (-1.5,-0.2) {$-T/2$};
+    \node at (1.5,-0.2) {$T/2$};
+\end{tikzpicture}
+
+\begin{tikzpicture}[
+    box/.style={draw, rectangle, minimum width=3cm, minimum height=1cm, align=center},
+    node distance=0.5cm and 1cm
+]
+
+% Nodes (employees)
+\node[box] (ken) {Ken Imai \\ (Director)};
+\node[box, below left=1cm of ken] (sumeer) {Sumeer Bhatara \\ Director of Engineering\\ MPU};
+\node[box, below right=1cm of ken] (sonu) {Sonu Verma \\ Manager \\ MCU};
+
+% MPU Team under Sumeer
+\node[box, below right=0.5cm of sumeer] (omkar) {Omkar Das \\ Engineer};
+\node[box, below=0.5cm of omkar] (rishabh) {Rishabh Khandelwal \\ Engineer};
+\node[box, below=0.5cm of rishabh] (pavan) {Pavan Kumar Naidu \\ Senior Eng};
+
+% MCU Team under Sonu
+\node[box, below right=0.5cm of sonu] (karan) {Karan Krishna Bhat \\ Engineer};
+\node[box, below=0.5cm of karan] (kavita) {Kavita Kaithwas \\ Sr Software Engineer};
+\node[box, below=0.5cm of kavita] (yogeswari) {Yogeswari Yenduva \\ Engineer};
+
+% Connections
+\draw (ken.south) -- ++(0,-0.5) -| (sumeer.north);
+\draw (ken.south) -- ++(0,-0.5) -| (sonu.north);
+\draw (sumeer) |- (omkar);
+\draw (sumeer) |- (rishabh);
+\draw (sumeer) |- (pavan);
+\draw (sonu) |- (karan);
+\draw (sonu) |- (kavita);
+\draw (sonu) |- (yogeswari);
+
+\end{tikzpicture}
+
+\ifx\du\undefined
+  \newlength{\du}
+\fi
+\setlength{\du}{15\unitlength}
+\begin{tikzpicture}
+\pgftransformxscale{1.000000}
+\pgftransformyscale{-1.000000}
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\definecolor{dialinecolor}{rgb}{1.000000, 1.000000, 1.000000}
+\pgfsetfillcolor{dialinecolor}
+\definecolor{dialinecolor}{rgb}{1.000000, 1.000000, 1.000000}
+\pgfsetfillcolor{dialinecolor}
+\fill (17.350000\du,6.050000\du)--(17.350000\du,10.100000\du)--(24.200000\du,10.100000\du)--(24.200000\du,6.050000\du)--cycle;
+\pgfsetlinewidth{0.100000\du}
+\pgfsetdash{}{0pt}
+\pgfsetdash{}{0pt}
+\pgfsetmiterjoin
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\draw (17.350000\du,6.050000\du)--(17.350000\du,10.100000\du)--(24.200000\du,10.100000\du)--(24.200000\du,6.050000\du)--cycle;
+% setfont left to latex
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\node at (20.775000\du,8.262500\du){};
+\pgfsetlinewidth{0.100000\du}
+\pgfsetdash{}{0pt}
+\pgfsetdash{}{0pt}
+\pgfsetbuttcap
+{
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetfillcolor{dialinecolor}
+% was here!!!
+\pgfsetarrowsend{latex}
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\draw (24.200000\du,8.075000\du)--(29.000000\du,8.050000\du);
+}
+\definecolor{dialinecolor}{rgb}{1.000000, 1.000000, 1.000000}
+\pgfsetfillcolor{dialinecolor}
+\pgfpathellipse{\pgfpoint{31.671636\du}{8.048318\du}}{\pgfpoint{2.528364\du}{0\du}}{\pgfpoint{0\du}{2.551682\du}}
+\pgfusepath{fill}
+\pgfsetlinewidth{0.100000\du}
+\pgfsetdash{}{0pt}
+\pgfsetdash{}{0pt}
+\pgfsetmiterjoin
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\pgfpathellipse{\pgfpoint{31.671636\du}{8.048318\du}}{\pgfpoint{2.528364\du}{0\du}}{\pgfpoint{0\du}{2.551682\du}}
+\pgfusepath{stroke}
+% setfont left to latex
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\node at (31.671636\du,8.288318\du){};
+% setfont left to latex
+\definecolor{dialinecolor}{rgb}{0.000000, 0.000000, 0.000000}
+\pgfsetstrokecolor{dialinecolor}
+\node[anchor=west] at (31.671636\du,8.048318\du){};
+\end{tikzpicture}
+
+\end{document}

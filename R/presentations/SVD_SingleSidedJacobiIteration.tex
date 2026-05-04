@@ -1,0 +1,189 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  ignorenonframetext,
+  bookmarksnumbered]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\usetheme[]{CambridgeUS}
+\usefonttheme{professionalfonts}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmonofont[]{JetBrains Mono NL}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\newif\ifbibliography
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\makeatletter
+\AtBeginDocument{%
+  \let\@biblabel\NAT@biblabelnum
+  \let\@bibsetup\NAT@bibsetnum}
+\makeatother
+\renewcommand{\tightlist}{\setlength{\itemsep}{5ex}\setlength{\parskip}{0pt}}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage[most]{tcolorbox}
+\usepackage{natbib}
+\setcitestyle{numbers}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage[]{natbib}
+\bibliographystyle{plainnat}
+\nocite{*}
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The SVD Algorithm using One Sided Jacobi Iteration},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={LimeGreen},
+  urlcolor={Magenta},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The SVD Algorithm using One Sided Jacobi Iteration}
+\subtitle{Revision 1.0}
+\author{}
+\date{\vspace{-2.5em}2023-04-14}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}
+\begin{block}{SVD of a \(m \times n\) matrix \(A\)}
+\protect\hypertarget{svd-of-a-m-times-n-matrix-a}{}
+Let A be an \(m \times n\) matrix \(\in \mathbb{C}^{m\times n}\). The
+Singular Value Decomposition (SVD) of A, \[A = U\Sigma V^*,\] where
+\(U\) is \(m \times m\) and unitary, \(V\) is \(n \times n\) and
+unitary, and \(\Sigma\) is an \(m \times n\) diagonal matrix with
+nonnegative diagonal entries
+\[\sigma_1 \ge \sigma_2 \ge \cdots \ge \sigma_p, \qquad p = \min\{m, n\},\]
+known as the singular values of \(A\)
+\end{block}
+
+\begin{block}{One Sided Jacobi Iteration}
+\protect\hypertarget{one-sided-jacobi-iteration}{}
+\fontsize{7}{8}\selectfont
+\end{block}
+
+\begin{block}{Comparison of various schemes as implemented in hardware}
+\protect\hypertarget{comparison-of-various-schemes-as-implemented-in-hardware}{}
+\end{block}
+\end{frame}
+
+\begin{frame}{See ref \citep{svdprocessor}}
+\protect\hypertarget{see-ref-svdprocessor}{}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section}{}
+\end{frame}
+
+\begin{frame}{\nocite{svdanatomy}}
+\protect\hypertarget{section-1}{}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section-2}{}
+\end{frame}
+
+\begin{frame}{\includegraphics{images/comparison_table.png}}
+\protect\hypertarget{section-3}{}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section-4}{}
+\end{frame}
+
+\renewcommand\refname{References}
+\begin{frame}[allowframebreaks]{References}
+  \bibliographytrue
+  \bibliography{bibliography.bib}
+\end{frame}
+
+\end{document}

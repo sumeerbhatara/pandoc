@@ -1,0 +1,658 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames*,x11names*}{xcolor}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{array}
+
+\newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+
+\usepackage{booktabs}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, 
+                calc, 
+                positioning,
+                quotes}
+
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+  \usepackage{amsmath}
+
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+  \setmainfont[]{Palatino Linotype}
+  %\setmainfont[]{Myriad Pro}
+  \setmonofont[]{Inconsolata}
+
+  \setmathfont[]{XITS Math}
+\fi
+\usetheme[]{cambridgeus}
+\usecolortheme{orchid}
+\usefonttheme{serif} % use mainfont rather than sansfont for slide text
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\setbeamertemplate{blocks}[rounded][shadow=true]
+%\usepackage{ragged2e}\title{TE TM Hybrid Modes}
+%\author[Dr. James]{Dr. James}
+\institute[Steradian Semiconductors]{Steradian Semiconductors}
+%\pgfdeclareimage[height=1cm, width=1cm]{stslogo}{images/Logo2.png}
+%\logo{\pgfuseimage{stslogo}}
+
+\setbeamercolor{title}{bg=red!65!black,fg=white}
+
+\makeatletter
+\setbeamertemplate{footline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+    \usebeamerfont{author in head/foot}
+        %\insertshortauthor
+        \expandafter\beamer@ifempty\expandafter{\beamer@shortinstitute}{}{~~\insertshortinstitute}
+        %\vspace{-0.1cm}
+        %\includegraphics[scale=0.20]{images/Logo.png}
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}%
+    \usebeamerfont{title in head/foot}Confidential Information
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=2.25ex,dp=1ex,right]{date in head/foot}%
+    \usebeamerfont{date in head/foot}\insertshortdate{}\hspace*{2em}
+    \insertframenumber{} / \inserttotalframenumber\hspace*{2ex} 
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+\makeatother
+%\pgfdeclareimage[height=1cm]{stslogo}{Logo.pdf}
+%\logo{\pgfuseimage{stslogo}}
+
+%\newlength\tmplengthA
+%\newlength\tmplengthB
+%\newcommand{\formule}[2]{%
+%    \setlength{\tmplengthA}{.3\linewidth}
+%    \setlength{\tmplengthB}{.66\linewidth}
+%    \par\noindent\begin{minipage}{\tmplengthA}
+%    \setlength\abovedisplayskip{0pt}
+%    \setlength\belowdisplayskip{0pt}
+%    \setlength\abovedisplayshortskip{0pt}
+%    \setlength\belowdisplayshortskip{0pt}
+%    \begin{align}
+%        \vphantom{\ddag}#1
+%    \end{align}\null\end{minipage}\hfill\begin{minipage}{\tmplengthB}
+%        \noindent\vphantom{\ddag}#2
+%    \end{minipage}\par}
+
+\usepackage[makeroom]{cancel}
+\usepackage{fontspec}
+\usepackage{array}
+\usepackage{colortbl}
+\newcommand{\formule}[2]{
+    \par\medskip\noindent%
+    \begin{tabular*}{\linewidth}{@{}
+    >{\centering}p{\dimexpr0.50\linewidth-2\tabcolsep}
+                               m{\dimexpr0.50\linewidth-2\tabcolsep}
+                            @{}}
+    #1   &   \cellcolor{blue!25}#2  
+    \end{tabular*}\par\medskip\noindent}
+
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Kalman Filter},
+  pdfauthor={Sumeer Bhatara},
+  colorlinks=true,
+  linkcolor=Maroon,
+  filecolor=Maroon,
+  citecolor=Blue,
+  urlcolor=blue,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{longtable,booktabs}
+\usepackage{caption}
+% Make caption package work with longtable
+\makeatletter
+\def\fnum@table{\tablename~\thetable}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Kalman Filter}
+\subtitle{A short tutorial}
+\author{Sumeer Bhatara}
+\date{March 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Discrete time system}
+\protect\hypertarget{discrete-time-system}{}
+\begin{align*}
+    x_k &= F_{k-1}x_{k-1}+G_{k-1}u_{k-1}+w_{k-1} \\
+    y_k &= H_kx_k + v_k
+\end{align*}
+
+The noise processes \({w_k}\) and \({v_k}\) are white, zero-mean,
+uncorrelated and have known covariances \(Q_k\) and \(R_k\)
+\begin{align*}
+    w_k \sim (0, Q_k) \\
+    v_k \sim (0, R_k) \\
+    E[v_kw_k^T] = 0
+\end{align*}
+
+Goal is to estimate \(x_k\) based on system dynamics and noisy
+measurements \({y_k}\)
+\end{frame}
+
+\begin{frame}{Notations}
+\protect\hypertarget{notations}{}
+\fontsize{6pt}{7.2}\selectfont
+\renewcommand*{\arraystretch}{1.3}
+
+\begin{longtable}[]{@{}lll@{}}
+\toprule
+\begin{minipage}[b]{0.27\columnwidth}\raggedright
+Variable\strut
+\end{minipage} & \begin{minipage}[b]{0.46\columnwidth}\raggedright
+Description\strut
+\end{minipage} & \begin{minipage}[b]{0.16\columnwidth}\raggedright
+Dimension\strut
+\end{minipage}\tabularnewline
+\midrule
+\endhead
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(x_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+state vector\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n\times 1\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(F_{k-1}\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+state transition matrix\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times n\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(G_{k-1}\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+input gain\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times p\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(u_{k-1}\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+input vector\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times p\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(w_{k-1}\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+process noise\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times 1\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(y_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+measurement vector\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(m \times 1\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(H_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+connection between measurement and state vector\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(m \times n\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(w_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+measurement noise\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(m \times 1\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(Q_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+process noise covariance\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times n\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(R_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+measurement noise covariance\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(m \times m\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(P_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+estimation error covariance\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times n\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(K_k\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+Kalman filter gain\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(n \times m\)\strut
+\end{minipage}\tabularnewline
+\begin{minipage}[t]{0.27\columnwidth}\raggedright
+\(y_k - H_k\hat{x}_k^-\)\strut
+\end{minipage} & \begin{minipage}[t]{0.46\columnwidth}\raggedright
+innovation\strut
+\end{minipage} & \begin{minipage}[t]{0.16\columnwidth}\raggedright
+\(m \times 1\)\strut
+\end{minipage}\tabularnewline
+\bottomrule
+\end{longtable}
+\end{frame}
+
+\begin{frame}{Notations .. contd}
+\protect\hypertarget{notations-..-contd}{}
+\begin{align*}
+    \begin{aligned}
+        x_k^+ &= E[x_k|y_1,y_2,\cdots,y_k] \\ 
+        x_k^- &= E[x_k|y_1,y_2,\cdots,y_{k-1}] 
+    \end{aligned}
+    &&
+    \begin{aligned}
+        & \text{a posteriori estimate} \\
+        & \text{a priori estimate}
+    \end{aligned}
+\end{align*}
+
+\begin{center}
+    \includegraphics[scale=0.5]{images/apriori_aposterioori_estimate_timeline.png}
+\end{center}
+
+\(P_k\) is the covariance of the estimation error
+
+\begin{eqnarray*}
+    P_k^- &=& E[(x_k - \hat{x}_k^-)(x_k - \hat{x}_k^-)^T] \\
+    P_k^+ &=& E[(x_k - \hat{x}_k^+)(x_k - \hat{x}_k^+)^T] \\
+\end{eqnarray*}
+\end{frame}
+
+\begin{frame}{Update equations}
+\protect\hypertarget{update-equations}{}
+\begin{enumerate}
+\item
+  Initialization \begin{eqnarray*}
+   \hat{x}_0^+ &=& E(x_0) \\
+   P_0^+       &=& E[(x_0 - \hat{x}_0^+)(x_0 - \hat{x}_0^+)^T]
+  \end{eqnarray*}
+\item
+  Iterations for \(k = 1, 2, \cdots\) Input:
+  \((\hat{x}_{k-1}^+, P_{k-1}^+, u_{k-1}, y_k)\) \begin{eqnarray*}
+   \text{Prediction}\\
+   \hat{x}_k^- &=& F_{k-1}\hat{x}_{k-1}^+ + G_{k-1}u_{k-1} \quad \text{a priori estimate} \\
+   P_k^-       &=& F_{k-1}P_{k-1}^+F_{k-1}^T + Q_{k-1} \\
+   \text{Correction}\\
+   K_k         &=& P_k^-H_k^T(H_kP_k^-H_k^T + R)^{-1} \\ 
+   \hat{x}_k^+ &=& \hat{x}_k^- + K_k(y_k - H_k\hat{x}_k^-) \quad \text{a posteriori estimate} \\
+   P_k^+       &=& (I - K_kH_k)P_k^- \\
+   \text{Output: } \hat{x}_k^+, P_k^+
+  \end{eqnarray*}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Block diagram}
+\protect\hypertarget{block-diagram}{}
+\fontsize{10pt}{14}\selectfont
+\begin{center}
+    \begin{tikzpicture}[
+        node distance = 4mm and 4mm,
+        arr/.style = {very thick, -Latex},
+        box/.style = {draw, semithick, fill=blue!20, 
+                      minimum height=3.0em, minimum width=4.5em},
+                      inner sep=0pt,
+                      text width=5.5cm,
+                      align=center,
+        ]
+        \coordinate (in);
+        \node (a) [box, right=of in]       {Time update (Prediction)};
+        \node (c) [box, below=-1pt of a]   {\begin{flushleft}
+                                                \begin{enumerate}
+                                                    \item Project the state ahead \\
+                                                          $x_k^- = F\hat{x}_{k-1}^+ + Gu_k$\\
+                                                    \item Project the covariance ahead\\
+                                                          $P_k^- = FP_{k-1}F^T+Q$\\
+                                                          \vspace{0.5mm}
+                                                \end{enumerate}
+                                            \end{flushleft}};
+        \node (b) [box, right=of a]        {Measurement update (Correction)};
+        \node (d) [box, below=-1pt of b]   {\begin{flushleft}
+                                                \begin{enumerate}
+                                                    \item Compute the Kalman gain \\
+                                                          $K_k = P_k^-H^T(HP_k^-H^T+R)^{-1}$\\
+                                                    \item Update the state estimate\\
+                                                          $\hat{x}_k^+ = \hat{x}_k^- + K_k(y_k - H\hat{x}_k^-)$\\
+                                                    \item Update the covariance\\
+                                                          $P_k^+ = (I - K_kH)P_k^-$\\
+                                                          \vspace{0.5mm}
+                                                \end{enumerate}
+                                            \end{flushleft}};
+        
+        \draw [arr] (a) to [out=60, in=120] (b);
+        \draw [arr] (d) to [out=-120, in=-60] (c);
+
+        \coordinate [below=1.5cm of c] (in2) {};
+        
+        \draw [arr] (in2) node [below=0.2cm] {Initial estimates $\hat{x}_0^-$ and $P_0^-$} to [out=90, in=-90] (c);
+    \end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Properties of Kalman filter}
+\protect\hypertarget{properties-of-kalman-filter}{}
+\begin{itemize}
+\item
+  If \({w_k}\) and \({v_k}\) are Gaussian, zero-mean and uncorrelated
+  then Kalman filter is the solution
+\item
+  If \({w_k}\) and \({v_k}\) are zero-mean and uncorrelated then Kalman
+  filter is the best linear solution
+\item
+  If \({w_k}\) and \({v_k}\) are correlated or colored then Kalman
+  filter can be modified to solve the problem
+\item
+  For nonlinear systems, nonlinear Kalman filters approximate the
+  solution to the problem
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Non Linear dynamic systems}
+\protect\hypertarget{non-linear-dynamic-systems}{}
+\begin{tabular}{llll}
+    \begin{tikzpicture}[
+            node distance = 4mm and 4mm,
+            arr/.style = {very thick, -Latex},
+            box/.style = {draw, semithick, fill=blue!20, 
+                          minimum height=3.0em, minimum width=4.5em},
+                          %align=center,
+            ]
+        \node[inner sep=0] (image) at (0,0) {
+               $\boxed{x_k = F_{k-1}x_{k-1}+G_{k-1}u_{k-1}+w_{k-1}}$
+            };
+        \draw[red,thick] (image.south east) -- (image.north west);
+        \draw[red,thick] (image.north east) -- (image.south west);
+        \draw[red,thick] (image.south west) rectangle (image.north east);
+        \node (mod) [box, below=1cm of image] {$x_k = f(x_{k-1}, u_{k-1}) + w_{k-1}$};
+        \draw[arr] (image) to [out=-90, in=90] (mod);
+    \end{tikzpicture}
+    &&&
+    \begin{tikzpicture}[
+            node distance = 4mm and 4mm,
+            arr/.style = {very thick, -Latex},
+            box/.style = {draw, semithick, fill=blue!20, 
+                          minimum height=3.0em, minimum width=4.5em},
+                          %align=center,
+            ]
+        \node[inner sep=0] (image) at (0,0) {
+               $\boxed{y_k = H_kx_k + v_k}$
+            };
+        \draw[red,thick] (image.south east) -- (image.north west);
+        \draw[red,thick] (image.north east) -- (image.south west);
+        \draw[red,thick] (image.south west) rectangle (image.north east);
+        \node (mod) [box, below=1cm of image] {$y_k = h(x_k) + v_k$};
+        \draw[arr] (image) to [out=-90, in=90] (mod);
+    \end{tikzpicture}
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Linearity assumption revisited}
+\protect\hypertarget{linearity-assumption-revisited}{}
+\begin{center}
+    \includegraphics[scale=0.4]{images/gaussian_linear_transform.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Non linear function}
+\protect\hypertarget{non-linear-function}{}
+\begin{center}
+    \includegraphics[scale=0.4]{images/gaussian_nonlinear_transform.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Non Gaussian distributions}
+\protect\hypertarget{non-gaussian-distributions}{}
+\begin{enumerate}
+\tightlist
+\item
+  The non-linear functions lead to non-Gaussian distributions
+\item
+  Kalman filter is not applicable anymore!
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{EKF Linearization: First order Taylor expansion}
+\protect\hypertarget{ekf-linearization-first-order-taylor-expansion}{}
+\begin{itemize}
+\tightlist
+\item
+  Prediction \begin{eqnarray*}
+        f(x_{k-1}, u_{k-1}) &\approx& f(\hat{x}_{k-1}, u_{k-1}) + \frac{\partial f(\hat{x}_{k-1}, u_{k-1})}{\partial x_{k-1}} (x_{k-1} - \hat{x}_{k-1}) \\  
+        f(x_{k-1}, u_{k-1}) &\approx& f(\hat{x}_{k-1}, u_{k-1}) + F_{k-1} (x_{k-1} - \hat{x}_{k-1})  
+    \end{eqnarray*}
+\item
+  Correction \begin{eqnarray*}
+        h(x_k) &\approx& h(\hat{x}_k) + \frac{\partial h(\hat{x}_k)}{\partial x_k} (x_k - \hat{x}_k) \\
+        h(x_k) &\approx& h(\hat{x}_k) + H_k (x_k - \hat{x}_k) \\
+    \end{eqnarray*}
+\end{itemize}
+
+\(F_{k-1} and H_k\) are Jacobian matrices
+\end{frame}
+
+\begin{frame}{Non linear transformation revisited}
+\protect\hypertarget{non-linear-transformation-revisited}{}
+\begin{center}
+    \includegraphics[scale=0.4]{images/gaussian_nonlinear_transform2.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Non linear transformation revisited}
+\protect\hypertarget{non-linear-transformation-revisited-1}{}
+\begin{center}
+    \vspace{-0.5cm}
+    \includegraphics[scale=0.4]{images/gaussian_nonlinear_transform3.png}
+\end{center}
+
+\vspace{-0.5cm}
+
+\textcolor{blue}{Non linear transformation approximates mean and covariance well only of the
+variance of the original variable is small!}
+\end{frame}
+
+\begin{frame}{Example}
+\protect\hypertarget{example}{}
+\begin{eqnarray*}
+    x &=& \begin{bmatrix}x & y & \dot{x} & \dot{y}\end{bmatrix}^T \\
+    y &=& \begin{bmatrix}\rho & \phi & \dot{\rho}\end{bmatrix}^T \\
+    H &=& \begin{bmatrix}
+              \sqrt{x^2 + y^2} \\
+              \text{atan}(y/x) \\
+              \frac{x\dot{x} + y\dot{y}}{\sqrt{x^2 + y^2}} \\
+           \end{bmatrix} \\
+    J_H &=& \begin{bmatrix}
+                \frac{x}{\sqrt{x^2+y^2}}                     & \frac{y}{\sqrt{x^2+y^2}}                     & 0                        & 0\\
+                \frac{-y}{x^2+y^2}                           & \frac{x}{x^2+y^2}                            & 0                        & 0\\
+                \frac{y(\dot{x}y-x\dot{y})}{(x^2+y^2)^{3/2}} & \frac{x(x\dot{y}-\dot{x}y)}{(x^2+y^2)^{3/2}} & \frac{x}{\sqrt{x^2+y^2}} & \frac{y}{\sqrt{x^2+y^2}}
+            \end{bmatrix}
+\end{eqnarray*}
+\end{frame}
+
+\begin{frame}{Example}
+\protect\hypertarget{example-1}{}
+\begin{center}
+    \vspace{-0.5cm}
+    \includegraphics[scale=0.4]{images/ex_x_y_positions.png}
+\end{center}
+
+Object moving with a fixed velocity in \(x\) and \(y\) directions. Radar
+placed at origin and measures
+\(\begin{bmatrix}\rho & \phi & \hat{rho}\end{bmatrix}^T\). EKF is used
+to estimate the position of the object
+\end{frame}
+
+\begin{frame}{Process noise covariance matrix Q (Continuous white noise
+model)}
+\protect\hypertarget{process-noise-covariance-matrix-q-continuous-white-noise-model}{}
+\formule{$Q = \int_0^{\Delta t} F(t)Q_c(t)F^T(t)dt$}{Acceleration changes continuously over time}
+
+With \begin{equation*}
+   F(t) =
+    \begin{bmatrix}
+        1 & 0 & \Delta t & 0 \\
+        0 & 1 & 0 & \Delta t \\
+        0 & 0 & 1 & 0 \\
+        0 & 0 & 0 & 1 \\
+    \end{bmatrix}
+    \text{and}~Q_c(t) = 
+    \begin{bmatrix}
+        0 & 0 & 0 & 0 \\
+        0 & 0 & 0 & 0 \\
+        0 & 0 & 1 & 0 \\
+        0 & 0 & 0 & 1 \\
+    \end{bmatrix}\phi_s
+\end{equation*} \(\phi_s\) is the spectral density of white noise
+\begin{equation*}
+   \text{state as}~x = 
+   \begin{bmatrix}
+       x & \dot{x} & y & \dot{y}
+   \end{bmatrix}^T
+    \text{then}~Q = 
+    \begin{bmatrix}
+        \Delta t^3/3 & 0             & \Delta t^2/2 & 0            \\
+        0            & \Delta t^3/3  & 0            & \Delta t^2/2 \\
+        \Delta t^2/2 & 0             & \Delta t     & 0            \\
+        0            & \Delta t^2/2  & 0            & \Delta t     \\
+    \end{bmatrix}\phi_s
+\end{equation*}
+\end{frame}
+
+\begin{frame}{Process noise covariance (Piecewise white noise model)}
+\protect\hypertarget{process-noise-covariance-piecewise-white-noise-model}{}
+\formule{$Q = G.G^T.\sigma_a^2$}{Acceleration is constant for the duration of
+                                     each time period but differs for each time period}
+
+\(G = \begin{bmatrix}\Delta t^2/2 & \Delta t^2/2 & \Delta t & \Delta t\end{bmatrix}^T\)
+
+\begin{equation*}
+    Q = 
+    \begin{bmatrix}
+       \sigma_{a_x}^2\Delta t^4/4  & 0                            & \sigma_{a_x}^2 \Delta t^3/2   & 0 \\
+       0                           & \sigma_{a_y}^2 \Delta t^4/4  & 0                             & \sigma_{a_y}^2\Delta t^3/2 \\
+       \sigma_{a_x}^2\Delta t^3/2  & 0                            & \sigma_{a_x}^2\Delta t^2      & 0 \\
+       0                           & \sigma_{a_y}^2\Delta t^3/2   & 0                             & \sigma_{a_y}^2\Delta t^2 \\
+    \end{bmatrix}
+\end{equation*}
+
+\(\sigma_{a_x}\) and \(\sigma_{a_y}\) are the the acceleration process
+noise in each of the \(x\) and \(y\) directions
+\end{frame}
+
+\begin{frame}{Computing measurement noise covariance matrix R}
+\protect\hypertarget{computing-measurement-noise-covariance-matrix-r}{}
+\begin{eqnarray*}
+    \text{var}(f_0)   &=& \frac{6}{(2\pi)^2 \mathrm{SNR_{Range}} \cdot N(N^2 - 1)} \\
+    \text{var(Range)} &=& \frac{6}{(2\pi)^2 \mathrm{SNR_{Range}} \cdot (N^2 - 1)} \cdot N^2 \times R_{res}^2 \\
+    \text{N is number of range bins}
+\end{eqnarray*} \begin{eqnarray*}
+    \text{var}(f_0)     &=& \frac{6}{(2\pi)^2 \mathrm{SNR_{Doppler}} \cdot N(N^2 - 1)} \\
+    \text{var(Doppler)} &=& \frac{6}{(2\pi)^2 \mathrm{SNR_{Doppler}} \cdot (N^2 - 1)} \cdot N^2 \times v_{res}^2 \\
+    \text{N is number of doppler bins}
+\end{eqnarray*}
+\end{frame}
+
+\begin{frame}{References}
+\protect\hypertarget{references}{}
+{[}1{]} Steven M Kay,
+\textit{Fundamentals of Statistical Signal Processing: Estimation Theory}
+
+{[}2{]} Dan Simon,
+\textit{Optimal State Estimation: Kalman, $H_\infty$ and Nonlinear Approaches}
+
+{[}3{]} Robert G. Brown, Patrick Y.C. Hwang,
+\textit{Introduction to Random Signals and Applied Kalman Filtering}
+
+{[}4{]} Sebastian Thrun, Wolfram Burgard, Dieter Fox,
+\textit{Probobalistic Robotics}
+\end{frame}
+
+\end{document}

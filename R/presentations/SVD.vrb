@@ -1,0 +1,104 @@
+\frametitle{Single sided Jacobi method (example)}
+\protect\hypertarget{single-sided-jacobi-method-example}{}
+\fontsize{5}{6}\selectfont
+\begin{columns}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+
+A0 = [[-3.4   2.    4.56]
+      [-2.    2.    1.89]
+      [ 0.    4.   10.3 ]]
+
+A1 = [[-1.6799  3.569   4.56  ]
+      [-0.5238  2.7795  1.89  ]
+      [ 2.2558  3.3033 10.3   ]]
+
+A2 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]]
+
+A3 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]]
+
+A4 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]]
+
+A5 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]]
+
+A6 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]]
+
+A7 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]]
+
+\end{verbatim}
+\end{column}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+
+A8 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]]
+
+A9 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]]
+
+A10 = [[-0.5471  2.617   5.4042]
+       [ 0.7122  1.8221  2.7829]
+       [-0.0842 -1.5921 10.9338]]
+
+A11 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]]
+
+A12 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]]
+
+A13 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]]
+
+A14 = [[-0.4813  2.5489  5.4429]
+       [ 0.746   1.7872  2.7967]
+       [ 0.0489 -1.7292 10.9132]]
+
+\end{verbatim}
+\end{column}
+
+\begin{column}{0.3\textwidth}
+\begin{tcolorbox}[width=1.5in, interior hidden, boxsep=0pt, left=4pt,
+                  right=4pt, top=4pt, arc=0pt,outer arc=0pt,
+                  title=Orthogonal columns]
+    \begin{minipage}[t]{4cm}
+    \begin{verbatim}
+
+(A14.T @ A14)/np.diag(A14.T @ A14)
+
+array([[ 1.    , -0.    ,  0.    ],
+       [-0.0001,  1.    , -0.    ],
+       [ 0.0006, -0.0001,  1.    ]])
+    \end{verbatim}
+    \end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[width=1.5in, interior hidden, boxsep=0pt, left=4pt,
+                  right=4pt, top=4pt, arc=0pt,outer arc=0pt,
+                  title=Singular values]
+    \begin{minipage}[t]{4cm}
+    \begin{verbatim}
+np.sqrt(np.diag(A14.T @ A14))
+array([ 0.8891,  3.5611, 12.5118])
+    \end{verbatim}
+    \end{minipage}
+\end{tcolorbox}
+
+\end{column}
+\end{columns}

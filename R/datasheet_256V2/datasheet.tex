@@ -1,0 +1,544 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  twoside,symmetric]{article}
+\title{SRIR256-V2 datasheet}
+\author{Sumeer Bhatara}
+\date{12/01/2022}
+
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{setspace}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={SRIR256-V2 datasheet},
+  pdfauthor={Sumeer Bhatara},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=1in]{geometry}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{5}
+\makeatletter \edef\mytitle{\@title} \makeatother \usepackage{hyperref}
+\hypersetup{ colorlinks=true, linkcolor=blue, filecolor=magenta, urlcolor=cyan, pdftitle={SRIR256-V2 Datasheet}, pdfauthor={Steradian Semi} }
+\geometry{ letterpaper, headheight=14pt, left=1in, right=1in, top=1in, bottom=1in, centering, }
+
+\usepackage{caption} \captionsetup{font={small,sf},labelfont=bf,textfont=sf,labelformat={default},figurename={Fig.},tablename={Table},justification=raggedright}
+\usepackage{setspace} \onehalfspacing
+\makeatletter \usepackage{fancyhdr} \fancyhf{} \pagestyle{fancy}
+\fancypagestyle{normal}{ \fancyhf{} \fancyfoot[RO, RE]{\small{\thepage}} \fancyhead[LE, RO]{\small{\mytitle}} \renewcommand{\headrulewidth}{0.4pt} \renewcommand{\footrulewidth}{0.6pt} \fancyfoot[CO,CE]{{~\\ \footnotesize Copyright \textcopyright\ 2021 Steradian Semiconductors Pvt. Ltd.}} }
+\fancypagestyle{plain}{ \fancyhf{} \fancyfoot[R]{\small{\thepage}} \renewcommand{\headrulewidth}{0pt} \renewcommand{\footrulewidth}{0.6pt} \fancyfoot[CO,CE]{{~\\ \footnotesize Copyright \textcopyright\ 2021, Steradian Semiconductors Pvt. Ltd.}} } \usepackage{titlesec}
+\providecommand{\@maketitle}{} \renewcommand{\@maketitle}{ \begin{titlepage} \vspace*{15em} \textcolor{blue!60}{{\sffamily\Huge\textbf{4D Imaging Radar Module\\[1em]SRIR256-V2}}}\\[2em]
+\sffamily{ DATASHEET\\[0.5em] STERADIAN SEMICONDUCTORS PVT LTD\\[0.5em] RELEASE 0.94}\\
+\end{titlepage}
+\clearpage \pagenumbering{roman} \tableofcontents \listoffigures \listoftables \clearpage \pagenumbering{arabic} \pagestyle{normal} }
+\makeatother
+\newcommand{\midsepremove}{\aboverulesep = 0mm \belowrulesep = 0mm} \midsepremove \newcommand{\midsepdefault}{\aboverulesep = 0.605mm \belowrulesep = 0.984mm} \midsepdefault
+\usepackage{float} \floatplacement{figure}{H}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{colortbl}
+\usepackage{pdflscape}
+\usepackage{tabu}
+\usepackage{threeparttable}
+\usepackage{threeparttablex}
+\usepackage[normalem]{ulem}
+\usepackage{makecell}
+\usepackage{xcolor}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage[]{biblatex}
+
+\begin{document}
+\maketitle
+
+\setstretch{1.5}
+\begingroup\fontsize{8}{10}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{7cm}}
+\caption{\label{tab:unnamed-chunk-1}Revision history}\\
+\toprule
+\cellcolor{lightgray}{Version} & \cellcolor{lightgray}{Date} & \cellcolor{lightgray}{Description}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:unnamed-chunk-1}Revision history \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{Version} & \cellcolor{lightgray}{Date} & \cellcolor{lightgray}{Description}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{0.80} & \cellcolor{gray!6}{19 Jan 2019} & \cellcolor{gray!6}{Draft for restricted external distribution}\\
+0.90 & 08 Jun 2019 & Mechanical \& Interface information added\\
+\cellcolor{gray!6}{0.91} & \cellcolor{gray!6}{10 Jun 2019} & \cellcolor{gray!6}{Updated the format of the point cloud and cluster list}\\
+0.92 & 12 Jun 2019 & Added the radial distance to the point list\\
+\cellcolor{gray!6}{0.93} & \cellcolor{gray!6}{21 Aug 2019} & \cellcolor{gray!6}{Updated the FOV numbers for USRR and added LRR mode}\\
+\addlinespace
+0.94 & 24 Nov 2019 & Radar Chipset changed from 4410 to 4414
+
+                                       Changed the images to unit V2
+
+                                       Changed Block Diagram
+
+                                       Changed the Ramp to Ramp and Max Doppler Values
+
+                                       Changed the Processor from FPGA to Jetson Xavier\\*
+\end{longtable}
+\endgroup{}
+\pagestyle{normal}
+
+\hypertarget{introduction}{%
+\section{Introduction}\label{introduction}}
+
+SRIR256-V2 is a Real time 4D Imaging Radar System. This Radar system is based on
+SVR4414 High Performance CMOS Radar Transceiver Integrated Circuit from
+Steradian Semiconductors. SRIR256-V2 achieves some of the best-in-class spatial
+resolutions by cascading 4 SVR4414 Transceivers each having 4 Independent
+Transmit and 4 Independent Receive channels in a Multi-Input Multi-Output
+Configuration (MIMO). This arrangement of 16 Transmit and 16 Receiver
+Combination produces 256 Virtual channels which is used to sample both
+Horizontal and Vertical space ahead.
+
+SRIR256-V2 for LRR mode can combine up to 3 Independent Transmit Channels in
+phase to maximize the power in the bore-sight direction. This helps detect the
+targets beyond 200m for long range applications. Future revisions of the RF card
+will be able to combine up-to 8 Transmit channels to get un-precedented long
+range detectability.
+
+SRIR256-V2 is equipped with state-of-the-art distributed Object Tracking
+Algorithms based on Non-linear Kalman Filters and Data Association. This allows
+the Radar System to track independent moving objects.
+
+Radar Data from multiple Transceivers is sent to an Integrated Graphics
+Processing Unit (GPU Processor) which does all the Radar Signal Processing steps
+namely: Data De-Compression, data Un-packing, RF Calibrations, Range-Doppler
+Processing, Constant False Alarm Rate Detection, Doppler MIMO De-modulation,
+Angle of Arrival Calculations in both Azimuth and Elevation, Clustering,
+Measurement-Track Association, Objects Tracking and Optional Object
+Classification.
+
+Some of the key aspects of the Radar System are highlighted below:
+
+\begin{itemize}
+\tightlist
+\item
+  Single Radar for Multiple Range Modes
+\item
+  USRR (4GHz), SRR (2GHz), MRR (1GHz) and LRR (250MHz)
+\item
+  Single Radar can be operated in 76-81 GHz
+\item
+  Real time Point-Cloud Output
+\item
+  Based on Renesas/Steradian SVR4414 High Performance CMOS Radar IC.
+\item
+  Mapping of both Stationary and Independent moving targets.
+\item
+  256 Aggregate MIMO channels, 16 Transmit and 16 Receive channels.
+\item
+  Custom Development possibility for Azimuth \& Elevation Resolution
+\item
+  Azimuth and Elevation Scanning
+\item
+  Compact Size of 15.0cm \(\times\) 10.6cm \(\times\) 4.2cm
+\end{itemize}
+
+\hypertarget{functional-diagram}{%
+\section{Functional Diagram}\label{functional-diagram}}
+
+Figure \ref{fig:functionalDiagram} shows the internal Architecture of SRIR256-V2.
+This is an Edge based Architecture wherein the Multiple Radar Transceivers and
+Processor are all integrated along with Antennas. Data from all 4 Transceivers
+are sent to the Processor using MIPI CSI2 interface. Processor also controls the
+RF Transceivers using SPI interface. Future revisions of the RF board may
+arrange the 32 antennas in optimal ways to achieve advanced features such as
+\(\sim0.5^\circ\) separability in both Azimuth and Elevation planes.
+
+\begin{figure}
+
+{\centering \includegraphics[width=\linewidth]{./images/FunctionalDiagram} 
+
+}
+
+\caption{SRIR256-V2 functional block diagram}\label{fig:functionalDiagram}
+\end{figure}
+
+\hypertarget{applications}{%
+\section{Applications}\label{applications}}
+
+SRIR256-V2 enables several applications due to the intrinsic modularity of the
+Radar System. Various combinations of features can be realized to meet specific
+applications. For example, for Security applications over short distances, it
+can be operated in USRR mode giving highest spatial resolutions over short
+distances. Some of the intended applications are
+
+\begin{itemize}
+\tightlist
+\item
+  Autonomous Vehicles: 4D mapping
+\item
+  Airport Apron Sensing and Apron Management
+\item
+  Advanced Driver Assistance Systems
+\item
+  Collision Avoidance for Drones
+\item
+  Security and Surveillance
+\end{itemize}
+
+\hypertarget{specifications}{%
+\section{Specifications}\label{specifications}}
+
+\hypertarget{field-of-view}{%
+\subsection{Field of View}\label{field-of-view}}
+
+SRIR256-V2 Antenna elements (32 antennas = 16 Transmit and 16 Receive) are
+designed to cover the below Field of View values. However, the SNR will drop as
+you go away from the bore-sight due to the antenna pattern. Therefore, it is
+expected that to detect towards the end of the FoV, the target has to be
+brought closer or the target must have higher RCS.
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{3.6cm}>{\centering\arraybackslash}p{0.84cm}>{\centering\arraybackslash}p{1.08cm}>{\raggedright\arraybackslash}p{3.6cm}}
+\caption{\label{tab:unnamed-chunk-2}Field of view}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:unnamed-chunk-2}Field of view \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Antenna Element - Azimuth} & \cellcolor{gray!6}{$\pm 65$} & \cellcolor{gray!6}{Degrees} & \cellcolor{gray!6}{}\\
+Antenna Element - Elevation & $\pm 15$ & Degrees & \\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{sensor-parameters}{%
+\subsection{Sensor Parameters}\label{sensor-parameters}}
+
+Sensor performance will vary with the software version. Check the software version for supported performance.
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.5in}>{\centering\arraybackslash}p{0.5in}>{\centering\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}>{\raggedright\arraybackslash}p{1in}}
+\caption{\label{tab:unnamed-chunk-3}Sensor Parameters(1)}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}} & \cellcolor{lightgray}{\textcolor{black}{Comments}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:unnamed-chunk-3}Sensor Parameters(1) \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}} & \cellcolor{lightgray}{\textcolor{black}{Comments}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Maximum Detection Range (bore sight)} & \cellcolor{gray!6}{250\newline 150\newline 74\newline 36} & \cellcolor{gray!6}{meter\newline meter\newline meter\newline meter} & \cellcolor{gray!6}{LRR (250MHz)\newline MRR (1GHz)\newline SRR (2GHz)\newline USRR (4 GHz)} & \cellcolor{gray!6}{LRR and MRR modes will be available in a future software revision}\\
+Range Resolution & 0.60\newline 0.15\newline 0.075\newline 0.0375 & meter\newline meter\newline meter\newline meter & LRR\newline MRR\newline SRR\newline USRR & \\
+\cellcolor{gray!6}{Maximum Doppler} & \cellcolor{gray!6}{$\pm65$} & \cellcolor{gray!6}{m/s} & \cellcolor{gray!6}{At 79GHz center frequency} & \cellcolor{gray!6}{}\\
+Doppler Resolution & 0.31 & m/s & At 79GHz center frequency & \\
+\cellcolor{gray!6}{Azimuth Angle resolution} & \cellcolor{gray!6}{1.2} & \cellcolor{gray!6}{Degrees} & \cellcolor{gray!6}{At bore-sight (3dB BW of Az-DBF)} & \cellcolor{gray!6}{}\\
+\addlinespace
+Elevation Angle resolution & 6.5 & Degrees & At bore-sight (3dB BW of El-DBF) & \\
+\cellcolor{gray!6}{Azimuth Accuracy} & \cellcolor{gray!6}{0.1} & \cellcolor{gray!6}{Degrees} & \cellcolor{gray!6}{1 sigma at 35dB detection SNR} & \cellcolor{gray!6}{}\\
+Elevation Accuracy & 0.25 & Degrees & 1 sigma at 35dB detection SNR & \\*
+\end{longtable}
+\endgroup{}
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.5in}>{\centering\arraybackslash}p{0.5in}>{\centering\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}}
+\caption{\label{tab:unnamed-chunk-4}Sensor Parameters(2)}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:unnamed-chunk-4}Sensor Parameters(2) \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Carrier Frequency} & \cellcolor{gray!6}{76-81} & \cellcolor{gray!6}{GHz} & \cellcolor{gray!6}{}\\
+Type of Modulation & FMCW &  & \\
+\cellcolor{gray!6}{Receive Beamforming} & \cellcolor{gray!6}{Yes} & \cellcolor{gray!6}{Always} & \cellcolor{gray!6}{}\\
+Transmit/Analog Beamforming & Yes & In LRR mode & \\
+\cellcolor{gray!6}{Number of Transmit Antennas} & \cellcolor{gray!6}{16} & \cellcolor{gray!6}{} & \cellcolor{gray!6}{}\\
+\addlinespace
+Number of Receive Antennas & 16 &  & \\
+\cellcolor{gray!6}{Maximum EIRP} & \cellcolor{gray!6}{32} & \cellcolor{gray!6}{dBm} & \cellcolor{gray!6}{TX port power (13) + 3 ABF gain (9.5) + Antenna Element Gain (9.5)}\\
+Maximum ADC Sampling Rate & 112.5 & MHz & \\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{measurement-parameters}{%
+\subsection{Measurement Parameters}\label{measurement-parameters}}
+
+Measurement point parameters that will be estimated by the Radar are given in
+Table \ref{tab:PointCloudAttributeList} and Table
+\ref{tab:ClusterAttributeList}. All features may not be supported in software.
+Check the software version for supported parameters
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{3.6cm}>{\centering\arraybackslash}p{1.5cm}}
+\caption{\label{tab:PointCloudAttributeList}Pointcloud attribute list}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Attributes for point list}} & \cellcolor{lightgray}{\textcolor{black}{Units}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:PointCloudAttributeList}Pointcloud attribute list \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Attributes for point list}} & \cellcolor{lightgray}{\textcolor{black}{Units}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Flag} & \cellcolor{gray!6}{Valid/Clutter}\\
+Object Index & \\
+\cellcolor{gray!6}{Radial distance} & \cellcolor{gray!6}{m}\\
+Distance $x$ & m\\
+\cellcolor{gray!6}{Distance $y$} & \cellcolor{gray!6}{m}\\
+\addlinespace
+Distance $z$ & m\\
+\cellcolor{gray!6}{Radial velocity} & \cellcolor{gray!6}{m/s}\\
+Signal to Noise ratio & dB\\
+\cellcolor{gray!6}{Radar cross section} & \cellcolor{gray!6}{$\mathrm{dBm}^2$}\\
+Cluster ID & {}[0..N]\\*
+\end{longtable}
+\endgroup{}
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{3.6cm}>{\centering\arraybackslash}p{1.5cm}}
+\caption{\label{tab:ClusterAttributeList}Cluster attribute list}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Attributes for cluster}} & \cellcolor{lightgray}{\textcolor{black}{Units}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:ClusterAttributeList}Cluster attribute list \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Attributes for cluster}} & \cellcolor{lightgray}{\textcolor{black}{Units}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Object Index} & \cellcolor{gray!6}{}\\
+Length & m\\
+\cellcolor{gray!6}{Width} & \cellcolor{gray!6}{m}\\
+Height & m\\
+\cellcolor{gray!6}{Position $x$} & \cellcolor{gray!6}{m}\\
+\addlinespace
+Position $y$ & m\\
+\cellcolor{gray!6}{Position $z$} & \cellcolor{gray!6}{m}\\
+Yaw Angle & rad\\
+\cellcolor{gray!6}{Yaw Rate} & \cellcolor{gray!6}{rad/s}\\
+Velocity $x$ & m/s\\
+\addlinespace
+\cellcolor{gray!6}{Velocity $y$} & \cellcolor{gray!6}{m/s}\\
+Velocity $z$ & m/s\\
+\cellcolor{gray!6}{Acceleration $x$} & \cellcolor{gray!6}{$\mathrm{m/s^2}$}\\
+Acceleration $y$ & $\mathrm{m/s^2}$\\
+\cellcolor{gray!6}{Acceleration $z$} & \cellcolor{gray!6}{$\mathrm{m/s^2}$}\\
+\addlinespace
+RCS & $\mathrm{dBm}^2$\\
+\cellcolor{gray!6}{Vehicle Class} & \cellcolor{gray!6}{}\\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{output-and-interface}{%
+\subsection{Output and interface}\label{output-and-interface}}
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.5in}>{\centering\arraybackslash}p{1.0in}>{\centering\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}}
+\caption{\label{tab:unnamed-chunk-5}Output and interface}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:unnamed-chunk-5}Output and interface \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Output format} & \cellcolor{gray!6}{Point cloud and tracks} & \cellcolor{gray!6}{} & \cellcolor{gray!6}{}\\
+Processor & Nvidia Jetson Xavier NX &  & \\
+\cellcolor{gray!6}{Data Interface} & \cellcolor{gray!6}{Ethernet/RS485} & \cellcolor{gray!6}{} & \cellcolor{gray!6}{}\\
+Measurement points & 512 &  & \\
+\cellcolor{gray!6}{Measurement cycle time} & \cellcolor{gray!6}{56} & \cellcolor{gray!6}{ms} & \cellcolor{gray!6}{}\\
+\addlinespace
+Cycle time error & 2 & ms & \\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{power-consumption}{%
+\subsection{Power Consumption}\label{power-consumption}}
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.5in}>{\centering\arraybackslash}p{0.5in}>{\centering\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}}
+\caption{\label{tab:PowerConsumption}Power consumption}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:PowerConsumption}Power consumption \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Input Supply Voltage} & \cellcolor{gray!6}{12} & \cellcolor{gray!6}{V} & \cellcolor{gray!6}{12V/4A supply recommended}\\
+Operating power & 24 & W & At 18 fps\\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{operating-temperature}{%
+\subsection{Operating Temperature}\label{operating-temperature}}
+
+\begingroup\fontsize{9}{11}\selectfont
+
+\begin{longtable}[t]{>{\raggedright\arraybackslash}p{1.5in}>{\centering\arraybackslash}p{0.5in}>{\centering\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}}
+\caption{\label{tab:OperatingRange}Operating temperature}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endfirsthead
+\caption[]{\label{tab:OperatingRange}Operating temperature \textit{(continued)}}\\
+\toprule
+\cellcolor{lightgray}{\textcolor{black}{Parameter}} & \cellcolor{lightgray}{\textcolor{black}{Value}} & \cellcolor{lightgray}{\textcolor{black}{Units}} & \cellcolor{lightgray}{\textcolor{black}{Notes}}\\
+\midrule
+\endhead
+
+\endfoot
+\bottomrule
+\endlastfoot
+\cellcolor{gray!6}{Operating Range} & \cellcolor{gray!6}{-40 to 65} & \cellcolor{gray!6}{$^\circ C$} & \cellcolor{gray!6}{}\\*
+\end{longtable}
+\endgroup{}
+
+\hypertarget{mechanical}{%
+\subsection{Mechanical}\label{mechanical}}
+
+\begin{figure}
+
+{\centering \includegraphics[width=\linewidth]{./images/MechanicalDiagram} 
+
+}
+
+\caption{Mechanical diagram}\label{fig:mechanicalDiagram}
+\end{figure}
+
+\hypertarget{disclaimer}{%
+\section{Disclaimer}\label{disclaimer}}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All the specifications mentioned are measured or estimated based on standard
+  design practice and should not be considered as guaranteed. Specification
+  are subject to change without notice.
+\item
+  FCC (or applicable governing-body) Notice: This radar unit is designed to
+  allow product developers to evaluate electronic components, circuitry, or
+  software associated with the radar unit to determine whether to incorporate
+  such items in a finished product and software developers to write software
+  applications for use with the end-product. This radar unit is not a finished
+  product and when assembled may not be resold or otherwise marketed unless all
+  required equipment authorizations from governing body are first obtained.
+  Operation is subject to the condition that this product does not cause
+  harmful interference to licensed radio stations and that this product accept
+  harmful interference. The operator of the Radar unit must operate under the
+  authority of an FCC (or applicable governing-body) license holder or must
+  secure an experimental authorization.
+\end{enumerate}
+
+\printbibliography
+
+\end{document}

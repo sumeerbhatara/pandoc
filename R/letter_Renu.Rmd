@@ -1,0 +1,38 @@
+---
+author: Sumeer Bhatara
+return-address: 
+  - 11, 1st Cross, 8th Main
+  - Srinidhi Layout, Vidyaranyapura, Bangalore 560097
+return-email: sumeerbhatara@gmail.com
+return-phone: +91-9448549223
+date: "July 13, 2022"
+place: Bangalore
+address:
+  - The Manager,
+  - SBI, Vidyaranyapura
+  - Bangalore 560097
+
+subject: "Sub: (Ref. UMRN SBIN0000000063101463) Unable to register for auto debit of funds"
+opening: Sir/Ma'am,
+closing: Yours sincerely,
+signature-before: "3\\baselineskip"
+signature: Sumeer Bhatara
+encl: "KYC acknowledgement dated 29 November 2021"
+output: komaletter::komaletter
+---
+
+I have a savings account (No. 10461119406). While registering for auto debit of
+funds from by savings account with Mirae Asset Mutual Funds (refer UMRN above), 
+I was told that they are unable to do so and the reason given is that KYC for my
+account is still pending. I have completed all my KYC formalities in November 
+of 2021. See attached the acknowledgement from the bank manager.
+
+Please let me know what is the issue and how can I enable the auto debit of 
+funds from my savings account.
+
+Thanking you,
+
+
+
+
+

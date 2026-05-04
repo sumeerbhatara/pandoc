@@ -1,0 +1,7 @@
+\frametitle{}
+\phantomsection\label{section}
+\begin{verbatim}
+## `geom_smooth()` using formula = 'y ~ x'
+\end{verbatim}
+
+\includegraphics{plot_files/figure-beamer/unnamed-chunk-2-1.pdf}

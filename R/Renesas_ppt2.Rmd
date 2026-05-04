@@ -1,0 +1,28 @@
+---
+title: "Your Presentation Title"
+author: "Sumeer Bhatara"
+date: "`r Sys.Date()`"
+output:
+  beamer_presentation:
+    theme: "Madrid"
+    colortheme: "beaver"
+    fonttheme: "structurebold"
+    slide_level: 2
+    includes:
+      in_header: header.tex
+    toc: false
+    keep_tex: true
+---
+
+## Slide Title
+
+- Bullet point one
+- Bullet point two
+
+---
+
+## Another Slide
+
+### Subtitle
+
+- More details

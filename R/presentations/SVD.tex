@@ -1,0 +1,700 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  ignorenonframetext,
+  bookmarksnumbered]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\usetheme[]{CambridgeUS}
+\usefonttheme{professionalfonts}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmonofont[]{JetBrains Mono NL}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\newif\ifbibliography
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\makeatletter
+\AtBeginDocument{%
+  \let\@biblabel\NAT@biblabelnum
+  \let\@bibsetup\NAT@bibsetnum}
+\makeatother
+\renewcommand{\tightlist}{\setlength{\itemsep}{5ex}\setlength{\parskip}{0pt}}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage[most]{tcolorbox}
+\usepackage{natbib}
+\usepackage{tabularx}
+\setcitestyle{numbers}
+\AtBeginEnvironment{table}{\setlength\belowcaptionskip{-8pt}}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage[]{natbib}
+\bibliographystyle{plainnat}
+\nocite{*}
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The SVD Algorithm},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={LimeGreen},
+  urlcolor={Magenta},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The SVD Algorithm}
+\subtitle{Revision 1.2}
+\author{}
+\date{\vspace{-2.5em}May 26, 2023}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{SVD of a \(m \times n\) matrix \(A\)}
+\protect\hypertarget{svd-of-a-m-times-n-matrix-a}{}
+Let A be an \(m \times n\) matrix \(\in \mathbb{C}^{m\times n}\). The
+Singular Value Decomposition (SVD) of A, \[A = U\Sigma V^*,\] where
+\(U\) is \(m \times m\) and unitary, \(V\) is \(n \times n\) and
+unitary, and \(\Sigma\) is an \(m \times n\) diagonal matrix with
+nonnegative diagonal entries
+\[\sigma_1 \ge \sigma_2 \ge \cdots \ge \sigma_p, \qquad p = \min\{m, n\},\]
+known as the singular values of \(A\)
+\end{frame}
+
+\begin{frame}{Why we need SVD?}
+\protect\hypertarget{why-we-need-svd}{}
+\begin{itemize}
+\tightlist
+\item
+  Matrix inversion/pseudo inverse becomes simple
+\item
+  Inverse of a unitary matrix \(X\) is \(X^*\)
+\item
+  If \(A = U\Sigma V^*,\) then \(A^{+} = V\Sigma^{-1}U^*\), where
+  \(\Sigma^{-1} = diag(1/\sigma_i)\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Commonly used algorithms for SVD}
+\protect\hypertarget{commonly-used-algorithms-for-svd}{}
+\begin{itemize}
+\item
+  Double sided Jacobi method
+\item
+  Single sided Jacobi method
+\item
+  Bidiagonalization followed by QR
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Double sided Jacobi method}
+\protect\hypertarget{double-sided-jacobi-method}{}
+Jacobi rotation matrix or Givens rotation matrix is defined as \[
+J_k(i, j, \theta) = \begin{array}{ll}
+                   \begin{bmatrix}
+                     1 & \cdots & 0 & \cdots & 0 & \cdots & 0\\
+                     \vdots & \ddots & \vdots & & \vdots & & \vdots\\
+                     0 & \cdots & c & \cdots & s & \cdots & 0\\
+                     \vdots & & \vdots & \ddots & \vdots & & \vdots\\
+                     0 & \cdots & -s & \cdots & c & \cdots & 0\\
+                     \vdots & & \vdots & & \vdots & \ddots & \vdots\\
+                     0 & \cdots & 0 & \cdots & 0 & \cdots & 1\\
+                  \end{bmatrix} &
+\begin{array}{l}
+   \\
+   \gets i \\
+   \smash{\vdots}\\
+   \gets j \\
+   \\
+\end{array}\\
+\begin{array}{lllllllll}
+    & & & & \uparrow & & & \uparrow\\
+    & & & & i & & & j\\
+\end{array}
+\end{array}
+\] where \(c = \cos(\theta)\) and \(s = \sin(\theta)\)
+
+Multiplication by a Givens rotation matrix is identical to rotation by
+\(\theta\) in the \((i, j)\) plane
+\end{frame}
+
+\begin{frame}{Double sided Jacobi method (contd)}
+\protect\hypertarget{double-sided-jacobi-method-contd}{}
+\begin{itemize}
+\item
+  \(A\) is multiplied by Jacobi Rotation matrices successively to
+  nullify the off-diagonal elements. Multiplication is done from both
+  left and right sides of matrix \(A\). Left side Jacobi matrices are
+  denoted as \(J_k\) and right-side Jacobi matrices are denoted as
+  \(K_k\).
+\item
+  \(A_0 = A, \qquad A_{k+1} = J_k^TA_kK_k, \qquad A_k \rightarrow \Sigma ~ \mathrm{as} ~ k \rightarrow \infty\).
+  Generally 6-10 iterations are sufficient
+\item
+  Accumulating the left rotations, \(U = J_0J_1\cdots\), gives the left
+  singular vectors, while accumulating the right rotations,
+  \(V = K_0K_1\cdots\), gives the right singular vectors
+\item
+  Multiplication by left Jacobi matrix means rotation of rows of \(A\)
+  and multiplication by right Jacobi matrix means rotation of columns of
+  matrix \(A\).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Determining \(J_k\) and \(K_k\)}
+\protect\hypertarget{determining-j_k-and-k_k}{}
+Determining \(J(i, j, \theta)\) and \(K(i, j, \phi)\) can be viewed as
+solving a \(2\times 2\) SVD problem,
+
+\[
+J^T_k A_k K_k =
+\begin{bmatrix}
+   c_J & s_J \\
+   s_J & c_J
+\end{bmatrix}^T
+\begin{bmatrix}
+   a_{ii} & a_{ij} \\
+   a_{ji} & a_{jj}
+\end{bmatrix}
+\begin{bmatrix}
+   c_K & s_K \\
+   s_K & c_K
+\end{bmatrix}
+=
+\begin{bmatrix}
+   d_{ii} &  \\
+          & d_{jj}
+\end{bmatrix} 
+= A_{k+1}
+\]
+\end{frame}
+
+\begin{frame}[fragile]{Double sided Jacobi method (example)}
+\protect\hypertarget{double-sided-jacobi-method-example}{}
+\fontsize{6}{7}\selectfont
+
+\begin{columns}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+A0 = [[-3.4 ,  2.  ,  4.56],
+      [-2.  ,  2.  ,  1.89],
+      [ 0.  ,  4.  , 10.3 ]]
+
+A1 = [[-3.9303  2.7884  4.8127]
+      [ 0.3362  0.4739 -1.0971]
+      [ 0.      4.     10.3   ]] 
+
+A2 = [[-4.819   0.      4.8127]
+      [ 0.      0.581  -1.0971]
+      [-2.3146  3.2623 10.3   ]] 
+
+A3 = [[-2.9455 -1.6759 -1.162 ]
+      [ 0.      0.581  -1.0971]
+      [-4.4613  2.799  11.3094]] 
+
+A4 = [[-3.1664 -1.6759 -0.    ]
+      [-0.4026  0.581  -1.0206]
+      [ 0.      2.799  12.1575]] 
+
+A5 = [[-3.1664 -1.6759 -0.    ]
+      [-0.4016  0.7739 -0.1746]
+      [ 0.0279  2.7519 12.199 ]] 
+
+A6 = [[-3.1664 -1.6348 -0.3688]
+      [-0.4016  0.7933 -0.    ]
+      [ 0.0279 -0.     12.5056]]
+
+A7 = [[-3.1656 -1.6364 -0.3688]
+      [-0.4083  0.7899 -0.0008]
+      [ 0.0279 -0.     12.5056]]
+\end{verbatim}
+\end{column}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+A8 = [[-3.5636  0.     -0.3688]
+      [ 0.      0.8891 -0.0008]
+      [ 0.0248 -0.0128 12.5056]] 
+
+A9 = [[-3.5608 -0.0004  0.0402]
+      [ 0.      0.8891 -0.0008]
+      [ 0.1413 -0.0128 12.5109]] 
+
+A10 = [[-3.5611 -0.0004  0.    ]
+       [ 0.      0.8891 -0.0008]
+       [ 0.     -0.0128 12.5117]] 
+
+A11 = [[-3.5611 -0.0004  0.    ]
+       [ 0.      0.8891  0.0009]
+       [-0.     -0.0129 12.5117]] 
+
+A12 = [[-3.5611 -0.0004  0.    ]
+       [ 0.      0.8891 -0.    ]
+       [-0.      0.     12.5118]] 
+
+A13 = [[-3.5611 -0.0004  0.    ]
+       [-0.0001  0.8891  0.    ]
+       [-0.      0.     12.5118]] 
+
+A14 = [[-3.5611  0.      0.    ]
+       [ 0.      0.8891  0.    ]
+       [-0.      0.     12.5118]]
+\end{verbatim}
+\end{column}
+
+\begin{column}{0.3\textwidth}
+\begin{tcolorbox}[width=1.5in, interior hidden, boxsep=0pt, left=4pt, 
+                  right=4pt, top=4pt, arc=0pt,outer arc=0pt,
+                  title=Singular values]
+    \begin{minipage}[t]{4cm}
+    \begin{verbatim}
+    
+U, S, Vh = np.linalg.svd(A0)
+
+S = array([12.5118,  3.5611,  
+            0.8891])
+    \end{verbatim}
+    \end{minipage}
+\end{tcolorbox}
+
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Flops count}
+\protect\hypertarget{flops-count}{}
+\begin{itemize}
+\tightlist
+\item
+  \(n(n-1)/2\) rotations are needed for a \(n \times n\) matrix in one
+  sweep
+\item
+  Generally 6-10 sweeps are needed to fully diagonalize the matrix
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Single sided Jacobi method}
+\protect\hypertarget{single-sided-jacobi-method}{}
+\begin{itemize}
+\item
+  Double sided Jacobi technique needs rotations from both sides. This
+  requirement makes this algorithm difficult for parallelism.
+\item
+  Double sided Jacobi algorithm is very fast in serial architectures.
+\item
+  Jacobi and Hestense together came up with another algorithm for
+  implementation of SVD which is known as single sided Jacobi method.
+  Here, multiplication from one side is enough. This method is based on
+  the idea that.
+
+  \(B = AV = U\Sigma\)
+\item
+  We calculate only \(B = AV\) matrix. Then other two matrices
+  \(\Sigma\) and \(U\) can be obtained using matrix \(B\).
+\item
+  \(A_0 = A, \qquad A_{k+1} = A_kJ_k, \qquad A_k \rightarrow U \Sigma ~\mathrm{as}~ k \rightarrow \infty\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Single sided Jacobi method (contd)}
+\protect\hypertarget{single-sided-jacobi-method-contd}{}
+\begin{itemize}
+\item
+  Stop condition of the iteration is when the columns of \(A_k\) becomes
+  orthogonal
+\item
+  If \(A\) is Hermitian, then \(V = U^H\)
+\item
+  Knowing \(V\), gives \(U\)
+\item
+  We only need to compute \(\sigma_i\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Single sided Jacobi method (example)}
+\protect\hypertarget{single-sided-jacobi-method-example}{}
+\fontsize{5}{6}\selectfont
+\begin{columns}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+
+A0 = [[-3.4   2.    4.56]
+      [-2.    2.    1.89]
+      [ 0.    4.   10.3 ]] 
+
+A1 = [[-1.6799  3.569   4.56  ]
+      [-0.5238  2.7795  1.89  ]
+      [ 2.2558  3.3033 10.3   ]] 
+
+A2 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]] 
+
+A3 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]] 
+
+A4 = [[-2.2011  3.569   4.3325]
+      [-0.741   2.7795  1.8159]
+      [ 1.0371  3.3033 10.493 ]] 
+
+A5 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]] 
+
+A6 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]] 
+
+A7 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]] 
+
+\end{verbatim}
+\end{column}
+\begin{column}{0.3\textwidth}
+\begin{verbatim}
+
+A8 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]] 
+
+A9 = [[-2.2011  1.5177  5.4042]
+      [-0.741   1.8106  2.7829]
+      [ 1.0371 -1.211  10.9338]] 
+
+A10 = [[-0.5471  2.617   5.4042]
+       [ 0.7122  1.8221  2.7829]
+       [-0.0842 -1.5921 10.9338]] 
+
+A11 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]] 
+
+A12 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]] 
+
+A13 = [[-0.4813  2.617   5.4105]
+       [ 0.746   1.8221  2.7741]
+       [ 0.0489 -1.5921 10.934 ]] 
+
+A14 = [[-0.4813  2.5489  5.4429]
+       [ 0.746   1.7872  2.7967]
+       [ 0.0489 -1.7292 10.9132]] 
+
+\end{verbatim}
+\end{column}
+
+\begin{column}{0.3\textwidth}
+\begin{tcolorbox}[width=1.5in, interior hidden, boxsep=0pt, left=4pt, 
+                  right=4pt, top=4pt, arc=0pt,outer arc=0pt,
+                  title=Orthogonal columns]
+    \begin{minipage}[t]{4cm}
+    \begin{verbatim}
+    
+(A14.T @ A14)/np.diag(A14.T @ A14)
+    
+array([[ 1.    , -0.    ,  0.    ],
+       [-0.0001,  1.    , -0.    ],
+       [ 0.0006, -0.0001,  1.    ]])
+    \end{verbatim}
+    \end{minipage}
+\end{tcolorbox}
+
+\begin{tcolorbox}[width=1.5in, interior hidden, boxsep=0pt, left=4pt, 
+                  right=4pt, top=4pt, arc=0pt,outer arc=0pt, 
+                  title=Singular values]
+    \begin{minipage}[t]{4cm}
+    \begin{verbatim}
+np.sqrt(np.diag(A14.T @ A14))
+array([ 0.8891,  3.5611, 12.5118])
+    \end{verbatim}
+    \end{minipage}
+\end{tcolorbox}
+
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Preconditioning}
+\protect\hypertarget{preconditioning}{}
+\begin{itemize}
+\item
+  If matrix \(A\) is decomposed as \(A = QR\), with column pivoting then
+  \(R\) can be diagonalized in fewer sweeps using Jacobi method
+\item
+  \(A\) can be decomposed into \(QR\) using Householder rotations which
+  makes all elements below the main diagonal 0 in each step
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Comparison}
+\protect\hypertarget{comparison}{}
+\renewcommand{\arraystretch}{1.3}
+\begin{table}
+
+\caption{\label{tab:unnamed-chunk-1}Floating-point operation counts for square $n \times  n$ matrix and 
+$S$ Jacobi sweeps. For Jacobi, fast Givens rotations are assumed.}
+\centering
+\begin{tabular}[t]{ccc}
+\toprule
+  & No vectors & With vectors\\
+\midrule
+One sided Jacobi & $5Sn^3$ & $7Sn^3$\\
+Two sided Jacobi & $4Sn^3$ & $8Sn^3$\\
+Preconditioned one sided Jacobi & $5Sn^3 + \frac{8}{3}n^3$ & $5Sn^3 + \frac{17}{3} n^3$\\
+Preconditioned two sided Jacobi & $4Sn^3 + \frac{8}{3}n^3$ & $6Sn^3 + \frac{17}{3} n^3$\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{frame}
+
+\begin{frame}{Backup}
+\protect\hypertarget{backup}{}
+\end{frame}
+
+\begin{frame}{Bidiagonalization and QR decomposition}
+\protect\hypertarget{bidiagonalization-and-qr-decomposition}{}
+\(A\) can be decomposed as\\
+\[
+A = PJQ^*
+\] where
+
+\(P\) and \(Q\) are unitary matrices and a bidiagonal matrix
+
+\[
+        J = \begin{bmatrix}
+                \alpha_1 & \beta_1 & 0 & . & . & . & 0 \\
+                & \alpha_2 & \beta_2 & 0 & . & . & . \\
+                & \huge0 & . & . & . \\
+                & & & . & . & . \\
+                & & & & . & . \\
+                & & & & & . & \beta_{n-1}\\
+                & & & & & & \alpha_{n} \\
+                & & & \huge0 \\
+            \end{bmatrix}
+\]
+\end{frame}
+
+\begin{frame}{Bidiagonalization using householder reflectors:
+Golub-Kahan Method}
+\protect\hypertarget{bidiagonalization-using-householder-reflectors-golub-kahan-method}{}
+\begin{itemize}
+\item
+  \[P = I - \frac{2}{v^Tv}vv^T, ~\mathrm{where}~ v = x - \textrm{sign}(x_k)\|x\|_2\mathbf{e_k}\]
+\item
+  Multiplication of a vector \(x\) with \(P\) will annihilate all
+  elements in the vector except one element
+\item
+  Householder reflectors are applied alternately on the left and right
+\item
+  Each left reflection introduces a column of zeros below the diagonal
+\item
+  The right reflection that follows introduces a row of zeros to the
+  right of the first superdiagonal, leaving intact the zeros just
+  introduced in the column
+\item
+  Total operation count is \(\sim4mn^2-\frac{4}{3}n^3\) flops
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Householder reflectors (example)}
+\protect\hypertarget{householder-reflectors-example}{}
+\includegraphics{images/Bidiag.png}
+\end{frame}
+
+\begin{frame}{One sided Jacobi method flow chart}
+\protect\hypertarget{one-sided-jacobi-method-flow-chart}{}
+\begin{columns}
+    \begin{column}{.7\linewidth}
+    \includegraphics[width=\linewidth]{"images/SVD_hwa-Page-2.drawio.png"}
+    \end{column}
+    \begin{column}{.3\linewidth}
+        \fontsize{8}{10}\selectfont
+        \begin{itemize}
+        \item
+        Compute 64 SVDs in parallel (more is always better)
+        \item
+        Memory for each SVD is 64x64x8 bytes (single precision)
+        \item
+        For 64 matrices, total size is 2 MB
+        \item
+        During AoA, raw data memory can be reused as that data is no longer needed 
+        \end{itemize}
+    \end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{One sided Jacobi algorithm parallelizing processing (for a
+matrix of order 8)}
+\protect\hypertarget{one-sided-jacobi-algorithm-parallelizing-processing-for-a-matrix-of-order-8}{}
+\includegraphics{SVD_files/figure-beamer/unnamed-chunk-2-1.pdf}
+
+\textbackslash end\{column\} \textbackslash end\{columns\} ```
+\end{frame}
+
+\begin{frame}{One sided Jacobi algorithm parallel processing}
+\protect\hypertarget{one-sided-jacobi-algorithm-parallel-processing}{}
+\begin{itemize}
+\item
+  The iterations can be parallelized using \(n/2\) processors, each
+  operating on 2 columns in parallel
+\item
+  There will be \(n-1\) steps, totally \(n\times (n-1)/2\) pairs to
+  eliminate
+\item
+  Note that in each step no column is processed twice
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Recommendation}
+\protect\hypertarget{recommendation}{}
+\begin{itemize}
+\item
+  Use one sided Jacobi method for computing SVD of complex matrices
+\item
+  Operate on multiple columns of \(A\) in parallel
+\item
+  Allow users to use (for complex data) matrix-matrix multiplication,
+  matrix-vector multiplication, vector norm, vector scaling, vector dot
+  product modules
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Mini spec sheet}
+\protect\hypertarget{mini-spec-sheet}{}
+\begin{itemize}
+\item
+  Support for up to \(64\times 64\) complex matrices (\(n = 64\))
+\item
+  Operation count (in each iteration)
+\end{itemize}
+
+\fontsize{7}{8}\selectfont
+\renewcommand{\arraystretch}{1.3}
+\begin{table}
+
+\caption{\label{tab:unnamed-chunk-3}Floating-point operation counts for a complex  
+              $64 \times  64$ matrix and $1$ Single sided Jacobi iteration. 
+              There are a total of $n(n-1)/2=2016$ iterations in one sweep}
+\centering
+\begin{tabular}[t]{>{\centering\arraybackslash}p{1in}>{\centering\arraybackslash}p{0.4in}>{\centering\arraybackslash}p{0.4in}>{\raggedright\arraybackslash}p{2in}}
+\toprule
+Operation & Count & Total & Notes\\
+\midrule
+$a_i^Ta_i, a_j^Ta_j ~\mathrm{and} ~a_i^Ta_j$ & $14n$ & 896 & $3n$ for $a_i^Ta_i$, $3n$ for $a_j^Ta_j$ and $8n$ for
+                          $a_i^Ta_j$\\
+$AJ$ & $4n\times 6$ & 1536 & $a_i = a_i\cdot c + a_j\cdot s$ and 
+                          $a_j = -a_i\cdot s + a_j\cdot c$. Note that $s$ is 
+                          complex while $c$ 
+                          is real. We have assumed complex multiplication, which
+                          is 6 operations per multiplication. So this is 
+                          $4n\times 6$ flops\\
+$VJ$ & $4n\times 6$ & 1536 & Same as above\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{frame}
+
+\begin{frame}{Comparison of various schemes as implemented in hardware}
+\protect\hypertarget{comparison-of-various-schemes-as-implemented-in-hardware}{}
+See ref \citep{svdprocessor}
+
+\nocite{svdanatomy}
+
+\includegraphics{images/comparison_table.png}
+\end{frame}
+
+\renewcommand\refname{References}
+\begin{frame}[allowframebreaks]{References}
+  \bibliographytrue
+  \bibliography{bibliography.bib}
+\end{frame}
+
+\end{document}

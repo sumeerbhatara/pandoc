@@ -1,0 +1,120 @@
+\documentclass[version=last,12pt,{"C:/Program Files/R/R-4.3.3/library/komaletter/rmarkdown/templates/pdf/resources/maintainersDelight"},]{scrlttr2}
+
+% For Debuging the Layout  ----------------------------------------------------
+% \LoadLetterOption{visualize}
+% \showfields{head,address,location,refline,foot}
+% \setkomafont{field}{\color{blue}}
+% -----------------------------------------------------------------------------
+
+\usepackage{mathpazo}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % if luatex or xelatex
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+% \usepackage[margin=1in]{geometry} interfers with the areaset in my lco_default
+%\usepackage[margin=1in]{geometry}
+\usepackage[unicode=true,pdfversion=1.6]{hyperref} % PrintScaling needs 1.6
+\hypersetup{
+            pdfauthor={Sumeer Bhatara},
+            pdfborder={0 0 0},
+            breaklinks=true,
+            pdfprintscaling=None} % signal the PDF viewer "no auto scale", PDF >= 1.6
+\urlstyle{same}  % don't use monospace font for urls
+
+% removed polyglossia according to jgm/pandoc@f4d2c9e
+
+% citations
+
+
+% make links footnotes instead of hotlinks (default)
+\renewcommand{\href}[2]{#2\footnote{\url{#1}}}
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+% Redefines (sub)paragraphs to behave more like sections
+\ifx\paragraph\undefined\else
+\let\oldparagraph\paragraph
+\renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+\let\oldsubparagraph\subparagraph
+\renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\makeatletter
+\usepackage{graphicx}
+% grffile has become a legacy package: https://ctan.org/pkg/grffile
+\IfFileExists{grffile.sty}{%
+\usepackage{grffile}
+}{}
+% set default figure placement to htbp
+\def\fps@figure{htbp}
+\@setplength{sigbeforevskip}{3\baselineskip}
+\setkomavar{signature}{Sumeer Bhatara}
+\makeatother
+
+
+
+\KOMAoptions{fromphone=true}
+\setkomavar{fromphone}{+91-9448549223}
+\KOMAoptions{fromemail=true}
+\setkomavar{fromemail}{sumeerbhatara@gmail.com}
+
+\setkomavar{date}{July 13, 2022}
+
+
+
+
+
+\setkomavar{place}{Bangalore}
+\setkomavar{subject}{Sub: (Ref. UMRN SBIN0000000063101463) Unable to
+register for auto debit of funds}
+\setkomavar{fromname}{Sumeer Bhatara}
+\setkomavar{fromaddress}{11, 1st Cross, 8th Main\\Srinidhi Layout,
+Vidyaranyapura, Bangalore 560097}
+
+
+\begin{document}
+
+
+\begin{letter}{The Manager,\\SBI, Vidyaranyapura\\Bangalore 560097}
+\opening{Sir/Ma'am,}
+
+I have a savings account (No.~10461119406). While registering for auto
+debit of funds from by savings account with Mirae Asset Mutual Funds
+(refer UMRN above), I was told that they are unable to do so and the
+reason given is that KYC for my account is still pending. I have
+completed all my KYC formalities in November of 2021. See attached the
+acknowledgement from the bank manager.
+
+Please let me know what is the issue and how can I enable the auto debit
+of funds from my savings account.
+
+Thanking you,
+
+\closing{Yours sincerely,}
+\encl{KYC acknowledgement dated 29 November 2021}
+
+
+
+\end{letter}
+
+\end{document}

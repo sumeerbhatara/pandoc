@@ -1,0 +1,148 @@
+---
+title: "Plot"
+author: "Sumeer Bhatara"
+date: "2024-04-08"
+output:
+  beamer_presentation: 
+    fonttheme: professionalfonts
+  ioslides_presentation: default
+  slidy_presentation: default
+---
+
+```{r setup, include=FALSE, warning=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!-- library(ggplot2) -->
+<!-- library(extrafont)  -->
+<!-- font_import() -->
+<!-- loadfonts(device = "win") -->
+
+## R Markdown
+
+This is an R Markdown presentation. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document.
+
+## Slide with Bullets
+
+- Bullet 1
+- Bullet 2
+- Bullet 3
+
+## Slide with R Output
+
+```{r cars, echo = TRUE, message=FALSE}
+summary(cars)
+```
+
+## Slide with Plot
+
+```{r pressure}
+plot(pressure)
+```
+
+## Plot example
+
+```{r message=TRUE, warning=TRUE, paged.print=TRUE}
+# Library
+library(ggplot2)
+library(hrbrthemes)
+extrafont::loadfonts(quiet=TRUE)
+
+library(showtext)
+font_paths()
+font_files()
+font_add("Helvetica", "helvetica.ttf")
+font_add("Palatino", "pala.ttf")
+font_add("Arial", "arial.ttf")
+font_families()
+showtext_auto() 
+
+mynamestheme <- theme(
+  plot.title = element_text(family = "Helvetica", face = "bold", size = (15)),
+  legend.title = element_text(colour = "steelblue", face = "bold.italic", family = "Helvetica"),
+  legend.text = element_text(face = "italic", colour = "steelblue4", family = "Helvetica"),
+  axis.title = element_text(family = "Helvetica", size = (10), colour = "steelblue4"),
+  axis.text = element_text(family = "Arial", colour = "cornflowerblue", size = (10))
+)
+
+# Create dummy data
+data <- data.frame(
+  cond = rep(c("condition_1", "condition_2"), each=10), 
+  my_x = 1:100 + rnorm(100,sd=9), 
+  my_y = 1:100 + rnorm(100,sd=16) 
+)
+
+# Basic scatter plot.
+scatterPlot <- ggplot(data, aes(x=my_x, y=my_y)) + 
+  geom_point(color="#69b3a2")
+
+scatterPlot + mynamestheme + labs(title = "Petal and sepal\nlength of iris", 
+                                        y = "Petal length (cm)", 
+                                        x = "Sepal length (cm)")
+```
+
+##
+
+```{r message=TRUE, warning=TRUE, paged.print=FALSE}
+
+# Create dummy data
+data <- data.frame(
+  cond = rep(c("condition_1", "condition_2"), each=10), 
+  my_x = 1:100 + rnorm(100,sd=9), 
+  my_y = 1:100 + rnorm(100,sd=16) 
+)
+
+# with linear trend
+ggplot(data, aes(x=my_x, y=my_y)) +
+  geom_point() +
+  geom_smooth(method=lm , color="red", se=FALSE) +
+  theme(text = element_text(size = 20))
+```
+
+##
+
+```{r, warning=FALSE, message=FALSE}
+
+# Create dummy data
+data <- data.frame(
+  cond = rep(c("condition_1", "condition_2"), each=10), 
+  my_x = 1:100 + rnorm(100,sd=9), 
+  my_y = 1:100 + rnorm(100,sd=16) 
+)
+
+# linear trend + confidence interval
+ggplot(data, aes(x=my_x, y=my_y), hjust=1.2, size=5, direction="y") +
+  geom_point() +
+  geom_smooth(method=lm , color="red", fill="#69b3a2", se=TRUE) +
+  theme(text = element_text(size = 20))
+
+```
+
+##
+
+```{r, warning=FALSE, message=FALSE}
+# Libraries
+library(hrbrthemes)
+library(GGally)
+library(viridis)
+
+# Data set is provided by R natively
+data <- iris
+
+# Plot
+ggparcoord(data,
+    columns = 1:4, groupColumn = 5, order = "anyClass",
+    showPoints = TRUE, 
+    title = "Parallel Coordinate Plot for the Iris Data",
+    alphaLines = 1
+    ) + 
+  scale_color_viridis(discrete=TRUE) +
+  theme_ipsum()+
+  theme(
+    plot.title = element_text(size=20)
+  )
+```
+
+

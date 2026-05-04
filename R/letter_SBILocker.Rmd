@@ -1,0 +1,31 @@
+---
+author: Narinder Kumar Bhatara
+return-address: 
+  - 11, 1st Cross, 8th Main
+  - Srinidhi Layout, Vidyaranyapura, Bangalore 560097
+return-email: nkbhatara@yahoo.com
+return-phone: +91-9449453967
+date: "January 11, 2023"
+place: Bangalore
+address:
+  - The Manager,
+  - SBI, Vidyaranyapura
+  - Bangalore 560097
+
+subject: "Sub: Locker access to only 2 persons"
+opening: Sir/Ma'am,
+closing: Yours sincerely,
+signature-before: "3\\baselineskip"
+signature: Narinder Kumar Bhatara
+
+output: komaletter::komaletter
+---
+
+I have a locker in your bank which was accessed by 3 people. We are renewing the
+locker agreement now and I request you to kindly enable the locker access only
+to the following 2 people
+
+1. Narinder Kumar Bhatara
+2. Sumeer Bhatara
+
+Thanking you,

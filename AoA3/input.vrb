@@ -1,0 +1,42 @@
+\frametitle{Processing steps}
+\protect\hypertarget{processing-steps}{}
+\begin{center}
+    \begin{tikzpicture}[scale=0.5, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+
+        % Draw diagram elements
+        \path \practica {1}{Range FFT};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Range Cal};
+        \path (p2.east)+(3.0,0.0) \practica{3}{MIMO demod};
+        \path (p3.east)+(3.0,0.0) \practica{4}{Phase magnitude cal};
+        \path (p4.east)+(3.0,0.0) \practica{5}{Doppler $\mathrm{FFT_{128}}$};
+        \path (p5.south)+(0.0,-4.0) \practica{6}{RX FFT16};
+        \path (p6.west)+(-3.0,0.0) \practica{7}{CFAR detection};
+        \path (p7.west)+(-3.0,0.0) \practica{8}{Doppler correction};
+        \path (p8.west)+(-3.0,0.0) \practica{9}{AoA estimation};
+        \path [line] (p9.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+
+        % Draw arrows between elements
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.east) -- (p5.west);
+        \path [arr] (p5.south) -- (p6.north);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p8.west) -- (p9.east);
+
+        \path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {};
+        \node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512$, RX = $4$, Ramp = $64$}};
+
+    \end{tikzpicture}
+\end{center}

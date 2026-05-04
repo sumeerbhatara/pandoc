@@ -1,0 +1,1732 @@
+This is LuaHBTeX, Version 1.21.0 (MiKTeX 25.3) (format=lualatex 2025.5.5)  27 OCT 2025 23:22
+ restricted system commands enabled.
+**chirp.tex
+(./chirp.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
+luaotfload | conf : Root cache directory is "C:/Users/a5139490/AppData/Local/MiK
+TeX/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "C:/Program Files/MiKTeX/tex/luatex/luaotfload/fontloader-2023-12-28.
+lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "C:/Users/a5139490/AppData/Local/MiK
+TeX/luatex-cache/generic/names".
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
+Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. ("C:/Program Files/MiKT
+eX/tex/latex/base/article.cls"
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+("C:/Program Files/MiKTeX/tex/latex/base/size11.clo"
+File: size11.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+luaotfload | db : Font names database loaded from C:/Users/a5139490/AppData/Loca
+l/MiKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\c@part=\count194
+\c@section=\count195
+\c@subsection=\count196
+\c@subsubsection=\count197
+\c@paragraph=\count198
+\c@subparagraph=\count199
+\c@figure=\count266
+\c@table=\count267
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen140
+)
+("C:/Program Files/MiKTeX/tex/latex/amsmath/amsmath.sty"
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+("C:/Program Files/MiKTeX/tex/latex/amsmath/amstext.sty"
+Package: amstext 2021/08/26 v2.01 AMS text
+
+("C:/Program Files/MiKTeX/tex/latex/amsmath/amsgen.sty"
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks17
+\ex@=\dimen141
+))
+("C:/Program Files/MiKTeX/tex/latex/amsmath/amsbsy.sty"
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen142
+)
+("C:/Program Files/MiKTeX/tex/latex/amsmath/amsopn.sty"
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count268
+LaTeX Info: Redefining \frac on input line 235.
+\uproot@=\count269
+\leftroot@=\count270
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count271
+\DOTSCASE@=\count272
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box52
+\strutbox@=\box53
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen143
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count273
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count274
+\dotsspace@=\muskip17
+\c@parentequation=\count275
+\dspbrk@lvl=\count276
+\tag@help=\toks18
+\row@=\count277
+\column@=\count278
+\maxfields@=\count279
+\andhelp@=\toks19
+\eqnshift@=\dimen144
+\alignsep@=\dimen145
+\tagshift@=\dimen146
+\tagwidth@=\dimen147
+\totwidth@=\dimen148
+\lineht@=\dimen149
+\@envbody=\toks20
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks21
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+("C:/Program Files/MiKTeX/tex/latex/esint/esint.sty"
+Package: esint 
+\symlargesymbolsA=\mathgroup4
+)
+("C:/Program Files/MiKTeX/tex/latex/changepage/changepage.sty"
+Package: changepage 2009/10/20 v1.0c check page and change page layout
+\c@cp@cntr=\count280
+\cp@tempcnt=\count281
+)
+("C:/Program Files/MiKTeX/tex/latex/pgf/frontendlayer/tikz.sty"
+("C:/Program Files/MiKTeX/tex/latex/pgf/basiclayer/pgf.sty"
+("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgfrcs.sty"
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-common.tex"
+\pgfutil@everybye=\toks22
+\pgfutil@tempdima=\dimen150
+\pgfutil@tempdimb=\dimen151
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-latex.def"
+\pgfutil@abb=\box54
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfrcs.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/pgf.revision.tex")
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/latex/pgf/basiclayer/pgfcore.sty"
+("C:/Program Files/MiKTeX/tex/latex/graphics/graphicx.sty"
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+("C:/Program Files/MiKTeX/tex/latex/graphics/keyval.sty"
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+("C:/Program Files/MiKTeX/tex/latex/graphics/graphics.sty"
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+("C:/Program Files/MiKTeX/tex/latex/graphics/trig.sty"
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+("C:/Program Files/MiKTeX/tex/latex/graphics-cfg/graphics.cfg"
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: luatex.def on input line 106.
+
+("C:/Program Files/MiKTeX/tex/latex/graphics-def/luatex.def"
+File: luatex.def 2024/04/13 v1.2e Graphics/color driver for luatex
+))
+\Gin@req@height=\dimen152
+\Gin@req@width=\dimen153
+)
+("C:/Program Files/MiKTeX/tex/latex/pgf/systemlayer/pgfsys.sty"
+("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys.code.tex"
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeys.code.tex"
+\pgfkeys@pathtoks=\toks24
+\pgfkeys@temptoks=\toks25
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code
+.tex"
+\pgfkeys@tmptoks=\toks26
+))
+\pgf@x=\dimen154
+\pgf@y=\dimen155
+\pgf@xa=\dimen156
+\pgf@ya=\dimen157
+\pgf@xb=\dimen158
+\pgf@yb=\dimen159
+\pgf@xc=\dimen160
+\pgf@yc=\dimen161
+\pgf@xd=\dimen162
+\pgf@yd=\dimen163
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count282
+\c@pgf@countb=\count283
+\c@pgf@countc=\count284
+\c@pgf@countd=\count285
+\t@pgf@toka=\toks27
+\t@pgf@tokb=\toks28
+\t@pgf@tokc=\toks29
+\pgf@sys@id@count=\count286
+ ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgf.cfg"
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-luatex.def
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-luatex.def"
+File: pgfsys-luatex.def 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def"
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+))) ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.t
+ex"
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count287
+\pgfsyssoftpath@bigbuffer@items=\count288
+) ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+"
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) ("C:/Program Files/MiKTeX/tex/latex/xcolor/xcolor.sty"
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+("C:/Program Files/MiKTeX/tex/latex/graphics-cfg/color.cfg"
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: luatex.def on input line 274.
+
+("C:/Program Files/MiKTeX/tex/latex/graphics/mathcolor.ltx")
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcore.code.tex"
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathutil.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathparser.code.tex"
+\pgfmath@dimen=\dimen164
+\pgfmath@count=\count289
+\pgfmath@box=\box55
+\pgfmath@toks=\toks30
+\pgfmath@stack@operand=\toks31
+\pgfmath@stack@operation=\toks32
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex"
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.trigonometric.c
+ode.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.random.code.tex
+")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.comparison.code
+.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.base.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.round.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.integerarithmet
+ics.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathcalc.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfloat.code.tex"
+\c@pgfmathroundto@lastzeros=\count290
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfint.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex"
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen165
+\pgf@picmaxx=\dimen166
+\pgf@picminy=\dimen167
+\pgf@picmaxy=\dimen168
+\pgf@pathminx=\dimen169
+\pgf@pathmaxx=\dimen170
+\pgf@pathminy=\dimen171
+\pgf@pathmaxy=\dimen172
+\pgf@xx=\dimen173
+\pgf@xy=\dimen174
+\pgf@yx=\dimen175
+\pgf@yy=\dimen176
+\pgf@zx=\dimen177
+\pgf@zy=\dimen178
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.
+tex"
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen179
+\pgf@path@lasty=\dimen180
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex"
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen181
+\pgf@shorten@start@additional=\dimen182
+) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex"
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box56
+\pgf@hbox=\box57
+\pgf@layerbox@main=\box58
+\pgf@picture@serial@count=\count291
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.t
+ex"
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen183
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretransformations.cod
+e.tex"
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen184
+\pgf@pt@y=\dimen185
+\pgf@pt@temp=\dimen186
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorequick.code.tex"
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex"
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code
+.tex"
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex"
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen187
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex"
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen188
+\pgf@sys@shading@range@num=\count292
+\pgf@shadingcount=\count293
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex"
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex"
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box59
+) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex"
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretransparency.code.t
+ex"
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex"
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex"
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmoduleshapes.code.tex"
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box60
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmoduleplot.code.tex"
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty"
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen189
+\pgf@nodesepend=\dimen190
+) ("C:/Program Files/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-version-1-18.st
+y"
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) ("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgffor.sty"
+("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgfkeys.sty"
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeys.code.tex"))
+("C:/Program Files/MiKTeX/tex/latex/pgf/math/pgfmath.sty"
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex"))
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgffor.code.tex"
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen191
+\pgffor@skip=\dimen192
+\pgffor@stack=\toks33
+\pgffor@toks=\toks34
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex"
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryplothandlers.code
+.tex"
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count294
+\pgfplotmarksize=\dimen193
+)
+\tikz@lastx=\dimen194
+\tikz@lasty=\dimen195
+\tikz@lastxsaved=\dimen196
+\tikz@lastysaved=\dimen197
+\tikz@lastmovetox=\dimen198
+\tikz@lastmovetoy=\dimen199
+\tikzleveldistance=\dimen256
+\tikzsiblingdistance=\dimen257
+\tikz@figbox=\box61
+\tikz@figbox@bg=\box62
+\tikz@tempbox=\box63
+\tikz@tempbox@bg=\box64
+\tikztreelevel=\count295
+\tikznumberofchildren=\count296
+\tikznumberofcurrentchild=\count297
+\tikz@fig@count=\count298
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmodulematrix.code.tex"
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count299
+\pgfmatrixcurrentcolumn=\count300
+\pgf@matrix@numberofcolumns=\count301
+)
+\tikz@expandcount=\count302
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arytopaths.code.tex"
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) ("C:/Program Files/MiKTeX/tex/latex/siunitx/siunitx.sty"
+Package: siunitx 2025-03-26 v3.4.8 A comprehensive (SI) units package
+\l__siunitx_number_uncert_offset_int=\count303
+\l__siunitx_number_exponent_fixed_int=\count304
+\l__siunitx_number_min_decimal_int=\count305
+\l__siunitx_number_min_integer_int=\count306
+\l__siunitx_number_round_precision_int=\count307
+\l__siunitx_number_lower_threshold_int=\count308
+\l__siunitx_number_upper_threshold_int=\count309
+\l__siunitx_number_group_first_int=\count310
+\l__siunitx_number_group_size_int=\count311
+\l__siunitx_number_group_minimum_int=\count312
+\l__siunitx_angle_tmp_dim=\dimen258
+\l__siunitx_angle_marker_box=\box65
+\l__siunitx_angle_unit_box=\box66
+\l__siunitx_compound_count_int=\count313
+ ("C:/Program Files/MiKTeX/tex/latex/translations/translations.sty"
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
+ (CN)
+
+("C:/Program Files/MiKTeX/tex/latex/etoolbox/etoolbox.sty"
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count314
+)
+("C:/Program Files/MiKTeX/tex/generic/pdftexcmds/pdftexcmds.sty"
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+("C:/Program Files/MiKTeX/tex/generic/infwarerr/infwarerr.sty"
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+("C:/Program Files/MiKTeX/tex/generic/iftex/iftex.sty"
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+("C:/Program Files/MiKTeX/tex/generic/ltxcmds/ltxcmds.sty"
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+\pdftexcmds@toks=\toks35
+))
+\l__siunitx_table_tmp_box=\box67
+\l__siunitx_table_tmp_dim=\dimen259
+\l__siunitx_table_column_width_dim=\dimen260
+\l__siunitx_table_integer_box=\box68
+\l__siunitx_table_decimal_box=\box69
+\l__siunitx_table_uncert_box=\box70
+\l__siunitx_table_before_box=\box71
+\l__siunitx_table_after_box=\box72
+\l__siunitx_table_before_dim=\dimen261
+\l__siunitx_table_carry_dim=\dimen262
+\l__siunitx_unit_tmp_int=\count315
+\l__siunitx_unit_position_int=\count316
+\l__siunitx_unit_total_int=\count317
+
+("C:/Program Files/MiKTeX/tex/latex/tools/array.sty"
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen263
+\ar@mcellbox=\box73
+\extrarowheight=\dimen264
+\NC@list=\toks36
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box74
+)) (./carshapes.sty
+Package: carshapes 
+)
+("C:/Program Files/MiKTeX/tex/latex/media9/media9.sty"
+Package: media9 2024/09/16 v1.29 acrobat-9/X compatible media
+\g_mix_pkgresizeflag_int=\count318
+
+("C:/Program Files/MiKTeX/tex/latex/media9/pdfbase.sty"
+Package: pdfbase 2024/09/16 v0.59 driver independent access to low-level PDF fe
+atures
+
+("C:/Program Files/MiKTeX/tex/latex/l3backend/l3backend-luatex.def"
+File: l3backend-luatex.def 2024-05-08 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count319
+Inserting `l3color' in `luaotfload.parse_color'.
+\l__pdf_internal_box=\box75
+)
+\g_pbs_page_int=\count320
+\g_pbs_oc_int=\count321
+)
+("C:/Program Files/MiKTeX/tex/latex/ocgx2/ocgbase.sty"
+Package: ocgbase 2024/09/15 v0.24 support package for ocgx2.sty
+)
+\l_mix_poster_box=\box76
+\g_mix_wd_dim=\dimen265
+\g_mix_ht_dim=\dimen266
+\g_mix_dp_dim=\dimen267
+\g_mix_rmcnt_int=\count322
+\l_mix_viewcnt_int=\count323
+\g@mix@page@int=\count324
+\g_mix_resizeflag_int=\count325
+\l_mix_lineno_int=\count326
+\l_mix_pbtn_box=\box77
+\g_mix_mbtncnt_int=\count327
+\mix@btn@dim=\dimen268
+)
+("C:/Program Files/MiKTeX/tex/latex/hf-tikz/hf-tikz.sty"
+Package: hf-tikz 2014/07/25 v0.3a A simple way to highlight formulas and formul
+a parts.
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryshadings.code.tex"
+File: tikzlibraryshadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryshadings.code.tex
+"
+File: pgflibraryshadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) ("C:/Program Files/MiKTeX/tex/latex/l3packages/xparse/xparse.sty"
+("C:/Program Files/MiKTeX/tex/latex/l3kernel/expl3.sty"
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+)
+Package: xparse 2024-08-16 L3 Experimental document command parser
+))
+("C:/Program Files/MiKTeX/tex/latex/pdflscape/pdflscape.sty"
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+("C:/Program Files/MiKTeX/tex/latex/pdflscape/pdflscape-nometadata.sty"
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+("C:/Program Files/MiKTeX/tex/latex/graphics/lscape.sty"
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arypatterns.code.tex"
+File: tikzlibrarypatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibrarypatterns.code.tex
+"
+File: pgflibrarypatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryarrows.code.tex"
+File: tikzlibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryarrows.code.tex"
+File: pgflibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\arrowsize=\dimen269
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arypositioning.code.tex"
+File: tikzlibrarypositioning.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arydecorations.text.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arydecorations.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmoduledecorations.code.tex
+"
+\pgfdecoratedcompleteddistance=\dimen270
+\pgfdecoratedremainingdistance=\dimen271
+\pgfdecoratedinputsegmentcompleteddistance=\dimen272
+\pgfdecoratedinputsegmentremainingdistance=\dimen273
+\pgf@decorate@distancetomove=\dimen274
+\pgf@decorate@repeatstate=\count328
+\pgfdecorationsegmentamplitude=\dimen275
+\pgfdecorationsegmentlength=\dimen276
+)
+\tikz@lib@dec@box=\box78
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/decorations/pgflibrarydecor
+ations.text.code.tex"
+\pgf@lib@dec@text@box=\box79
+)
+\tikz@lib@dec@te@box=\box80
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arydecorations.pathmorphing.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/decorations/pgflibrarydecor
+ations.pathmorphing.code.tex"))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arydecorations.pathreplacing.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/decorations/pgflibrarydecor
+ations.pathreplacing.code.tex"))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arymindmap.code.tex"
+File: tikzlibrarymindmap.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arytrees.code.tex"
+File: tikzlibrarytrees.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryshadows.code.tex"
+File: tikzlibraryshadows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryfadings.code.tex"
+File: tikzlibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryfadings.code.tex"
+File: pgflibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arybending.code.tex"
+File: tikzlibrarybending.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmodulebending.code.tex"
+File: pgfmodulebending.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmodulenonlineartransformat
+ions.code.tex"
+File: pgfmodulenonlineartransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgftransformnonlinearflatness=\dimen277
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibrarycurvilinear.code.
+tex"
+File: pgflibrarycurvilinear.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@curvilinear@time@a=\dimen278
+\pgf@curvilinear@length@a=\dimen279
+\pgf@curvilinear@length@b=\dimen280
+\pgf@curvilinear@length@c=\dimen281
+\pgf@curvilinear@length@d=\dimen282
+)
+\pgf@arrows@the@rigidity=\dimen283
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryarrows.meta.code.
+tex"
+File: pgflibraryarrows.meta.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowinset=\dimen284
+\pgfarrowlength=\dimen285
+\pgfarrowwidth=\dimen286
+\pgfarrowlinewidth=\dimen287
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arybackgrounds.code.tex"
+File: tikzlibrarybackgrounds.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@layerbox@background=\box81
+\pgf@layerboxsaved@background=\box82
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryfit.code.tex"
+File: tikzlibraryfit.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arychains.code.tex"
+File: tikzlibrarychains.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryscopes.code.tex"
+File: tikzlibraryscopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryshapes.geometric.code.tex"
+File: tikzlibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/shapes/pgflibraryshapes.geo
+metric.code.tex"
+File: pgflibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryshapes.misc.code.tex"
+File: tikzlibraryshapes.misc.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/shapes/pgflibraryshapes.mis
+c.code.tex"
+File: pgflibraryshapes.misc.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryintersections.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryintersections.cod
+e.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryfpu.code.tex")
+\pgf@intersect@solutions=\count329
+))
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcolorbox.sty"
+Package: tcolorbox 2024/10/22 version 6.4.1 text color boxes
+
+("C:/Program Files/MiKTeX/tex/latex/tools/verbatim.sty"
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks37
+\verbatim@line=\toks38
+\verbatim@in@stream=\read3
+)
+("C:/Program Files/MiKTeX/tex/latex/environ/environ.sty"
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+("C:/Program Files/MiKTeX/tex/latex/trimspaces/trimspaces.sty"
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box83
+\tcb@upperbox=\box84
+\tcb@lowerbox=\box85
+\tcb@phantombox=\box86
+\c@tcbbreakpart=\count330
+\c@tcblayer=\count331
+\c@tcolorbox@number=\count332
+\l__tcobox_tmpa_box=\box87
+\l__tcobox_tmpa_dim=\dimen288
+\tcb@temp=\box88
+\tcb@temp=\box89
+\tcb@temp=\box90
+\tcb@temp=\box91
+
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbraster.code.tex"
+Library (tcolorbox): 'tcbraster.code.tex' version '6.4.1'
+\c@tcbrastercolumn=\count333
+\c@tcbrasterrow=\count334
+\c@tcbrasternum=\count335
+\c@tcbraster=\count336
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbskins.code.tex"
+Library (tcolorbox): 'tcbskins.code.tex' version '6.4.1'
+("C:/Program Files/MiKTeX/tex/latex/tikzfill/tikzfill.image.sty"
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+("C:/Program Files/MiKTeX/tex/latex/tikzfill/tikzfill-common.sty"
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+("C:/Program Files/MiKTeX/tex/latex/tikzfill/tikzlibraryfill.image.code.tex"
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box92
+))
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex"
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.4.1'
+)) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbbreakable.code.tex"
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.4.1'
+("C:/Program Files/MiKTeX/tex/latex/pdfcol/pdfcol.sty"
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box93
+\tcb@totalupperbox=\box94
+\tcb@totallowerbox=\box95
+
+("C:/Program Files/MiKTeX/tex/generic/iftex/ifluatex.sty"
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+))
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbhooks.code.tex"
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.4.1'
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbtheorems.code.tex"
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.4.1'
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbfitting.code.tex"
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.4.1'
+\tcbfitdim=\dimen289
+\tcb@lowerfitdim=\dimen290
+\tcb@upperfitdim=\dimen291
+\tcb@cur@hbadness=\count337
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcblistingsutf8.code.tex"
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.4.1'
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcblistings.code.tex"
+Library (tcolorbox): 'tcblistings.code.tex' version '6.4.1'
+("C:/Program Files/MiKTeX/tex/latex/listings/listings.sty"
+\lst@mode=\count338
+\lst@gtempboxa=\box96
+\lst@token=\toks39
+\lst@length=\count339
+\lst@currlwidth=\dimen292
+\lst@column=\count340
+\lst@pos=\count341
+\lst@lostspace=\dimen293
+\lst@width=\dimen294
+\lst@newlines=\count342
+\lst@lineno=\count343
+\lst@maxwidth=\dimen295
+
+("C:/Program Files/MiKTeX/tex/latex/listings/lstpatch.sty"
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+("C:/Program Files/MiKTeX/tex/latex/listings/lstmisc.sty"
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count344
+\lst@skipnumbers=\count345
+\lst@framebox=\box97
+)
+("C:/Program Files/MiKTeX/tex/latex/listings/listings.cfg"
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcblistingscore.code.tex"
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.4.1'
+("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbprocessing.code.tex"
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.4.1'
+)
+\c@tcblisting=\count346
+))
+Package tcolorbox Info: Library `listingsutf8' is compatible with pdftex only. 
+Library `listings` is loaded instead. on input line 29.
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbexternal.code.tex"
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.4.1'
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbmagazine.code.tex"
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.4.1'
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbvignette.code.tex"
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.4.1'
+) ("C:/Program Files/MiKTeX/tex/latex/tcolorbox/tcbposter.code.tex"
+Library (tcolorbox): 'tcbposter.code.tex' version '6.4.1'
+)) ("C:/Program Files/MiKTeX/tex/latex/varwidth/varwidth.sty"
+Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
+\@vwid@box=\box98
+\sift@deathcycles=\count347
+\@vwid@loff=\dimen296
+\@vwid@roff=\dimen297
+)
+("C:/Program Files/MiKTeX/tex/latex/pgfplots/pgfplots.sty"
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.revision.tex")
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotscore.code.tex"
+Package pgfplots info on input line 124: Initializing with LUA version Lua 5.3
+\pgfplots@luabackend@table=\catcodetable14
+\t@pgfplots@toka=\toks40
+\t@pgfplots@tokb=\toks41
+\t@pgfplots@tokc=\toks42
+\pgfplots@tmpa=\dimen298
+\c@pgfplots@coordindex=\count348
+\c@pgfplots@scanlineindex=\count349
+
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex"
+)) ("C:/Program Files/MiKTeX/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex
+")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsup
+p_loader.code.tex"
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks43
+\t@pgf@tokb=\toks44
+\t@pgf@tokc=\toks45
+
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsup
+p_pgfutil-common-lists.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/luamath/pgflibraryluamath.c
+ode.tex")
+Package pgfplots info on input line 290: luamath library shipped with pgf 3.1.1
+0 is up-to-date
+)
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotsutil.code.tex"
+Package pgfplots info on input line 82: Found new luatex: initializing lua comm
+ands instead of write18 (shell-escape)
+
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/liststructure/pgfplotsliststruct
+ure.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/liststructure/pgfplotsliststruct
+ureext.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/liststructure/pgfplotsarray.code
+.tex"
+\c@pgfplotsarray@tmp=\count350
+)
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/liststructure/pgfplotsmatrix.cod
+e.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/numtable/pgfplotstableshared.cod
+e.tex"
+\c@pgfplotstable@counta=\count351
+\t@pgfplotstable@a=\toks46
+)
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/liststructure/pgfplotsdeque.code
+.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotsbinary.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotsbinary.data.code.te
+x"))
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex"
+)
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshad
+ing.code.tex"
+\c@pgfplotslibrarysurf@no=\count352
+
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshadi
+ng.pgfsys-luatex.def")))
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotscolormap.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/util/pgfplotscolor.code.tex"))
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotsstackedplots.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotsplothandlers.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotsmeshplothandler.code.tex
+" ("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotsmeshplotimage.code.tex
+"))) ("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.scaling.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotscoordprocessing.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.errorbars.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.markers.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplotsticks.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/pgfplots.paths.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contour
+lua.code.tex")
+\pgfplots@numplots=\count353
+\pgfplots@xmin@reg=\dimen299
+\pgfplots@xmax@reg=\dimen300
+\pgfplots@ymin@reg=\dimen301
+\pgfplots@ymax@reg=\dimen302
+\pgfplots@zmin@reg=\dimen303
+\pgfplots@zmax@reg=\dimen304
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryplotmarks.code.tex"
+File: tikzlibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryplotmarks.code.te
+x"
+File: pgflibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) ("C:/Program Files/MiKTeX/tex/latex/tikz-3dplot/tikz-3dplot.sty"
+("C:/Program Files/MiKTeX/tex/latex/base/ifthen.sty"
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arycalc.code.tex"
+File: tikzlibrarycalc.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+ary3d.code.tex"
+File: tikzlibrary3d.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arymath.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+aryfpu.code.tex")
+\tikz@math@for@depth=\count354
+\tikz@math@dimen=\dimen305
+\tikz@math@toks=\toks47
+)
+("C:/Program Files/MiKTeX/tex/latex/tikz-dimline/tikz-dimline.sty"
+Package: tikz-dimline 2013/03/13 v1.0 initial version
+
+("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
+arydecorations.markings.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/decorations/pgflibrarydecor
+ations.markings.code.tex"))
+\dimline@arrow@linewidth=\dimen306
+)
+("C:/Program Files/MiKTeX/tex/latex/graphics/dvipsnam.def"
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/latex/pstricks/pstricks.sty
+Package: pstricks 2024/02/02 v0.75 LaTeX wrapper for `PSTricks' (RN,HV)
+
+("C:/Program Files/MiKTeX/tex/generic/xkeyval/pst-xkey.tex"
+File: pst-xkey.tex 2005/11/25 v1.6 PSTricks specialization of xkeyval (HA)
+
+("C:/Program Files/MiKTeX/tex/latex/xkeyval/xkeyval.sty"
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+("C:/Program Files/MiKTeX/tex/generic/xkeyval/xkeyval.tex"
+("C:/Program Files/MiKTeX/tex/generic/xkeyval/xkvutils.tex"
+\XKV@toks=\toks48
+\XKV@tempa@toks=\toks49
+)
+\XKV@depth=\count355
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)))
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pstricks.tex
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-fp.tex
+`pst-fp' v0.06, 2020/11/20 (hv)
+\pstFP@xs=\count356
+\pstFP@xia=\count357
+\pstFP@xib=\count358
+\pstFP@xfa=\count359
+\pstFP@xfb=\count360
+\pstFP@rega=\count361
+\pstFP@regb=\count362
+\pstFP@regs=\count363
+\pstFP@times=\count364
+)
+\psLoopIndex=\count365
+
+`PSTricks' v3.22  <2025/06/11> (tvz,hv)
+\pst@dima=\dimen307
+\pst@dimb=\dimen308
+\pst@dimc=\dimen309
+\pst@dimd=\dimen310
+\pst@dimg=\dimen311
+\pst@dimh=\dimen312
+\pst@dimm=\dimen313
+\pst@dimn=\dimen314
+\pst@dimo=\dimen315
+\pst@dimp=\dimen316
+\pst@hbox=\box99
+\pst@ibox=\box100
+\pst@boxg=\box101
+\pst@cnta=\count366
+\pst@cntb=\count367
+\pst@cntc=\count368
+\pst@cntd=\count369
+\pst@cntg=\count370
+\pst@cnth=\count371
+\pst@cntm=\count372
+\pst@cntn=\count373
+\pst@cnto=\count374
+\pst@cntp=\count375
+\@zero=\count376
+\pst@toks=\toks50
+--- We are running lualatex with luapstricks ---
+Lua module: luapstricks 2023-05-23 v0.10 PSTricks backend for LuaLaTeX
+Lua function luaPST = 30
+Lua function luaPSTcolor = 31
+Lua function luaPSTbox = 32
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pstricks-color.t
+ex)
+\psunit=\dimen317
+\psxunit=\dimen318
+\psyunit=\dimen319
+\pst@C@@rType=\count377
+\pslinewidth=\dimen320
+\psk@startLW=\dimen321
+\psk@endLW=\dimen322
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pstricks-arrows.
+tex
+\pshooklength=\dimen323
+\pshookwidth=\dimen324
+)
+\pst@customdefs=\toks51
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pstricks-dots.te
+x)
+\pslinearc=\dimen325
+\pst@symbolStep=\dimen326
+\pst@symbolWidth=\dimen327
+\pst@symbolLinewidth=\dimen328
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-grid.te
+x)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-box.tex
+\everypsbox=\toks52
+\psframesep=\dimen329
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-arc.tex
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-circle_
+ellipse.tex)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-ref_rot
+.tex)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-put.tex
+\pslabelsep=\dimen330
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-code-pspictu
+re.tex
+\sh@wgridXunit=\dimen331
+\sh@wgridYunit=\dimen332
+\pst@shift=\dimen333
+\ps@imagectr=\count378
+))
+File: pstricks.tex 2025/06/11 v3.22 `PSTricks' (tvz,hv)
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks/pst-fp.tex
+`pst-fp' v0.06, 2020/11/20 (hv))
+File: pst-fp.tex 2020/11/20 v0.06 `PST-fp' (hv)
+)
+("C:/Program Files/MiKTeX/tex/latex/psnfss/helvet.sty"
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/latex/pst-grad/pst-grad.sty
+Package: pst-grad 2004/07/15 package wrapper for pst-grad.tex (hv)
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-grad/pst-grad.tex
+`pst-grad' v1.06, 2006/11/27 (tvz,dg,hv))
+File: pst-grad.tex 2006/11/27 1.06 `pst-grad' (tvz)
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/latex/pst-plot/pst-plot.sty
+Package: pst-plot 2011/06/05 v1.00 LaTeX wrapper for `pst-plot' (HV)
+
+("C:/Program Files/MiKTeX/tex/latex/xkeyval/pst-xkey.sty"
+Package: pst-xkey 2005/11/25 v1.6 package wrapper for pst-xkey.tex (HA)
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/latex/multido/multido.sty
+Package: multido 2004/05/17 package wrapper for PSTricks `multido.tex', (HV/RN)
+
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/multido/multido.tex
+ v1.42, 2010/05/14 <tvz>
+\multido@count=\count379
+\multidocount=\count380
+\multido@stuff=\toks53
+)
+File: multido.tex 2010/05/14 v1.42 `multido' (tvz,hv)
+)
+Package: pst-plot 2021/09/23 package wrapper for pst-plot.tex (hv)
+
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-plot/pst-plot.tex
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-tools/pst-tools.tex
+`PST-tools' v0.12, 2021/09/23 (hv)
+\randomi=\count381
+\ranval=\count382
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pstricks-add/pstricks-add
+.tex
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-node/pst-node.tex
+ v1.44, 2024/07/04
+\psrow=\count383
+\pscol=\count384
+\psmatrixcnt=\count385
+\psrowsep=\skip56
+\pscolsep=\skip57
+\pst@args=\count386
+\num@pts=\count387
+\pst@argcnt=\count388
+)
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-arrow/pst-arrow.tex
+`pst-arrow' v0.05, 2021/11/16 (dr,hv))
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-3d/pst-3d.tex
+`PST-3d' v1.11, 2010/02/14 (tvz))
+(C:/Users/a5139490/AppData/Roaming/MiKTeX/tex/generic/pst-math/pst-math.tex
+`pst-math' v0.67 , (CJ,hv)) `pstricks-add' v3.94, 2023/04/17 (dr,hv)
+\psparallelogramsep=\dimen334
+\pst@cntC=\count389
+\pst@stepcount=\count390
+\chart@ColorIndex=\dimen335
+\chart@ColorStep=\dimen336
+\pst@chartHeight=\dimen337
+\pst@chartStackDepth=\dimen338
+\pst@chartStackWidth=\dimen339
+\chart@Toggle=\count391
+\psVectorCtr=\count392
+)
+ v1.94, 2022/11/21 (tvz,hv)
+\pstRadUnit=\dimen340
+\pstRadUnitInv=\dimen341
+\pst@linecnt=\count393
+\RCD@file=\read4
+\psxlabelsep=\dimen342
+\psylabelsep=\dimen343
+\psk@subticksize=\dimen344
+\pst@xticksizeA=\dimen345
+\pst@xticksizeB=\dimen346
+\pst@xticksizeC=\dimen347
+\pst@yticksizeA=\dimen348
+\pst@yticksizeB=\dimen349
+\pst@yticksizeC=\dimen350
+\@digitcounter=\count394
+\psk@llx=\dimen351
+\psk@lly=\dimen352
+\psk@urx=\dimen353
+\psk@ury=\dimen354
+\pst@xunit=\dimen355
+\pst@yunit=\dimen356
+)
+File: pst-plot.tex 2022/11/21 1.94 `pst-plot' (tvz,hv)
+)
+("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec.sty"
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec-luatex.sty"
+Package: fontspec-luatex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaT
+eX
+\l__fontspec_script_int=\count395
+\l__fontspec_language_int=\count396
+\l__fontspec_strnum_int=\count397
+\l__fontspec_tmp_int=\count398
+\l__fontspec_tmpa_int=\count399
+\l__fontspec_tmpb_int=\count400
+\l__fontspec_tmpc_int=\count401
+\l__fontspec_em_int=\count402
+\l__fontspec_emdef_int=\count403
+\l__fontspec_strong_int=\count404
+\l__fontspec_strongdef_int=\count405
+\l__fontspec_tmpa_dim=\dimen357
+\l__fontspec_tmpb_dim=\dimen358
+\l__fontspec_tmpc_dim=\dimen359
+
+("C:/Program Files/MiKTeX/tex/latex/base/fontenc.sty"
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec.cfg")))
+luaotfload | cache : Lookup cache loaded from C:/Users/a5139490/AppData/Local/Mi
+KTeX/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
+
+Package fontspec Info: 
+(fontspec)             Font family 'Arial(0)' created for font 'Arial' with
+(fontspec)             options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial:mode=node;script=latn;language=dflt;+smcp
+;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"name:Arial/B:mode=node;script=latn;language=dflt;+sm
+cp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/I:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"name:Arial/BI:mode=node;script=latn;language=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Bold/BI" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Bold/B" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Bold/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'ArialBold(0)' created for font 'Arial
+(fontspec)             Bold' with options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"name:Arial
+(fontspec)             Bold:mode=node;script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"name:Arial
+(fontspec)             Bold:mode=node;script=latn;language=dflt;+smcp;"
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Narrow/BI" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Narrow/B" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "Arial Narrow/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'ArialNarrow(0)' created for font 'Arial
+(fontspec)             Narrow' with options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"name:Arial
+(fontspec)             Narrow:mode=node;language=dflt;"
+
+\parboxheight=\dimen360
+Package translations Info: No language package found. I am going to use `englis
+h' as default language. on input line 320.
+LaTeX Font Info:    Trying to load font information for TU+phv on input line 32
+0.
+LaTeX Font Info:    No file TUphv.fd. on input line 320.
+
+
+LaTeX Font Warning: Font shape `TU/phv/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 320.
+
+
+LaTeX Warning: Unused global option(s):
+    [pstricks].
+
+(./chirp.aux)
+\openout1 = chirp.aux
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 320.
+LaTeX Font Info:    ... okay on input line 320.
+ ("C:/Program Files/MiKTeX/tex/context/base/mkii/supp-pdf.mkii"
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count406
+\scratchdimen=\dimen361
+\scratchbox=\box102
+\nofMPsegments=\count407
+\nofMParguments=\count408
+\everyMPshowfont=\toks54
+\MPscratchCnt=\count409
+\MPscratchDim=\dimen362
+\MPnumerator=\count410
+\makeMPintoPDFobject=\count411
+\everyMPtoPDFconversion=\toks55
+) ("C:/Program Files/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-base.sty"
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+("C:/Program Files/MiKTeX/tex/latex/00miktex/epstopdf-sys.cfg"
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+("C:/Program Files/MiKTeX/tex/latex/translations/dicts/translations-basic-dicti
+onary-english.trsl"
+File: translations-basic-dictionary-english.trsl (english translation file `tra
+nslations-basic-dictionary')
+)
+Package translations Info: loading dictionary `translations-basic-dictionary' f
+or `english'. on input line 320.
+\c@lstlisting=\count412
+
+
+Package pgfplots Warning: running in backwards compatibility mode (unsuitable t
+ick labels; missing features). Consider writing \pgfplotsset{compat=1.18} into 
+your preamble.
+ on input line 320.
+
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup5
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 320.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 320.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 320.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 320.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 320.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 320.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 320.
+LaTeX Font Info:    Redeclaring math accent \check on input line 320.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 320.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 320.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 320.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 320.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 320.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 320.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/phv/m/n on input line 320.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 320.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/phv/m/n on input line 320.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/phv/m/n --> TU/phv/m/n on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/phv/m/it on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/phv/b/n on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/phv/m/n on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 320.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/phv/m/n --> TU/phv/b/n on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/phv/b/it on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/phv/b/n on input line 320.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 320.
+LaTeX Font Info:    Trying to load font information for U+esint on input line 3
+31.
+("C:/Program Files/MiKTeX/tex/latex/esint/uesint.fd"
+File: uesint.fd 
+)
+Overfull \hbox (78.4703pt too wide) in paragraph at lines 377--378
+[][] 
+ []
+
+
+Overfull \hbox (114.03519pt too wide) in paragraph at lines 452--453
+ [] 
+ []
+
+
+
+[1
+
+{C:/Users/a5139490/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+[2
+Missing character: There is no 4 (U+0034) in font nullfont!
+Missing character: There is no 5 (U+0035) in font nullfont!
+Missing character: There is no . (U+002E) in font nullfont!
+Missing character: There is no 0 (U+0030) in font nullfont!
+Missing character: There is no a (U+0061) in font nullfont!
+Missing character: There is no n (U+006E) in font nullfont!
+Missing character: There is no c (U+0063) in font nullfont!
+Missing character: There is no h (U+0068) in font nullfont!
+Missing character: There is no o (U+006F) in font nullfont!
+Missing character: There is no r (U+0072) in font nullfont!
+Missing character: There is no = (U+003D) in font nullfont!
+Missing character: There is no e (U+0065) in font nullfont!
+Missing character: There is no a (U+0061) in font nullfont!
+Missing character: There is no s (U+0073) in font nullfont!
+Missing character: There is no t (U+0074) in font nullfont!
+]
+Overfull \hbox (1.8115pt too wide) in paragraph at lines 541--541
+ [][]\TU/phv/m/n/10.95 Chirp 
+ []
+
+
+Overfull \hbox (1.8115pt too wide) in paragraph at lines 542--542
+ [][]\TU/phv/m/n/10.95 Chirp 
+ []
+
+
+Overfull \hbox (1.8115pt too wide) in paragraph at lines 543--543
+ [][]\TU/phv/m/n/10.95 Chirp 
+ []
+
+
+Overfull \hbox (1.8115pt too wide) in paragraph at lines 544--544
+ [][]\TU/phv/m/n/10.95 Chirp 
+ []
+
+
+Overfull \hbox (5.27724pt too wide) in paragraph at lines 553--554
+[][] 
+ []
+
+
+
+[3]
+Overfull \hbox (106.96713pt too wide) in paragraph at lines 599--600
+[][] 
+ []
+
+
+
+[4]
+
+[5
+
+]
+<pointcloud.png, id=80, 965.10562pt x 543.53062pt>
+File: pointcloud.png Graphic file (type png)
+<use pointcloud.png>
+Package luatex.def Info: pointcloud.png  used on input line 683.
+(luatex.def)             Requested size: 216.0022pt x 121.6422pt.
+
+Overfull \hbox (120.55698pt too wide) in paragraph at lines 732--733
+ [] 
+ []
+
+File: pointcloud.png Graphic file (type png)
+<use pointcloud.png>
+Package luatex.def Info: pointcloud.png  used on input line 766.
+(luatex.def)             Requested size: 216.0022pt x 121.6422pt.
+
+Overfull \hbox (120.55698pt too wide) in paragraph at lines 815--816
+ [] 
+ []
+
+
+
+[6
+
+<./pointcloud.png>]
+Overfull \hbox (57.54501pt too wide) in paragraph at lines 857--858
+ [] 
+ []
+
+
+LaTeX Font Warning: Font shape `TU/phv/b/n' undefined
+(Font)              using `TU/phv/m/n' instead on input line 880.
+
+
+Overfull \hbox (17.0pt too wide) in paragraph at lines 882--882
+[][] 
+ []
+
+
+
+[7]
+Overfull \hbox (86.89157pt too wide) in paragraph at lines 987--988
+ [] 
+ []
+
+
+
+[8
+Missing character: There is no ; (U+003B) in font nullfont!
+]
+Overfull \hbox (22.33188pt too wide) in paragraph at lines 1074--1075
+ [] 
+ []
+
+
+
+[9]
+
+[10]
+\yearOne=\count413
+
+Overfull \hbox (12.81215pt too wide) in paragraph at lines 1259--1260
+ [] 
+ []
+
+
+
+[11]
+Overfull \hbox (1.55104pt too wide) in paragraph at lines 1345--1345
+ [][]\TU/phv/b/n/10.95 P3 
+ []
+
+
+Overfull \hbox (160.67783pt too wide) in paragraph at lines 1393--1394
+ [] 
+ []
+
+
+
+[12
+Missing character: There is no ; (U+003B) in font nullfont!
+]
+Overfull \hbox (153.18738pt too wide) in paragraph at lines 1419--1659
+[]|  [] [] 
+ []
+
+
+
+[13]
+Overfull \hbox (86.89157pt too wide) in paragraph at lines 1729--1730
+ [] 
+ []
+
+
+
+[14
+Missing character: There is no ; (U+003B) in font nullfont!
+Missing character: There is no ; (U+003B) in font nullfont!
+Missing character: There is no ; (U+003B) in font nullfont!
+]
+Overfull \hbox (33.8017pt too wide) in paragraph at lines 1774--1775
+ [] 
+ []
+
+
+
+[15]
+\pgf@layerbox@foreground=\box103
+\pgf@layerboxsaved@foreground=\box104
+
+Overfull \hbox (157.68561pt too wide) in paragraph at lines 1986--1987
+[][] 
+ []
+
+
+
+[16]
+Underfull \hbox (badness 2478) in paragraph at lines 2066--2066
+[]\TU/phv/m/n/8 Cap-tured ADC sam-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2071--2071
+[]\TU/phv/m/n/8 Reg-is-ters are
+ []
+
+
+Underfull \hbox (badness 1028) in paragraph at lines 2071--2071
+\TU/phv/m/n/8 writ-ten dur-ing
+ []
+
+
+
+[17]
+Underfull \hbox (badness 10000) in paragraph at lines 2161--2161
+[]\TU/phv/m/n/8 In-ter-fer-ence Statis-tics
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2161--2161
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2161--2161
+\TU/phv/m/n/8 48 bit-s/ramp for 512
+ []
+
+
+
+[18]
+
+[19]
+
+[20
+
+]
+Overfull \hbox (25.46646pt too wide) in paragraph at lines 2401--2402
+ [] 
+ []
+
+
+
+[21
+
+]
+
+[22]
+
+[23
+Missing character: There is no ; (U+003B) in font nullfont!
+Missing character: There is no ; (U+003B) in font nullfont!
+Missing character: There is no ; (U+003B) in font nullfont!
+]
+Overfull \vbox (45.93077pt too high) has occurred while \output is active []
+
+
+
+[24]
+Overfull \hbox (117.88716pt too wide) in paragraph at lines 2538--2539
+[][] 
+ []
+
+
+Overfull \hbox (93.84453pt too wide) in paragraph at lines 3067--3068
+[][] 
+ []
+
+
+
+[25]
+Overfull \hbox (2.66728pt too wide) in paragraph at lines 3137--3137
+[][][][][][][]  
+ []
+
+
+Overfull \hbox (110.00659pt too wide) in paragraph at lines 3177--3178
+ [] 
+ []
+
+
+
+[26]
+
+[27
+Missing character: There is no ; (U+003B) in font nullfont!
+Missing character: There is no ; (U+003B) in font nullfont!
+]
+
+[28
+
+]
+Overfull \hbox (106.29779pt too wide) in paragraph at lines 3389--3390
+[][] 
+ []
+
+\du=\skip58
+
+
+[29
+
+]
+
+[30] [31] (./chirp.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+LaTeX Warning: Temporary extra page added at the end. Rerun to get it removed.
+
+)
+
+Here is how much of LuaTeX's memory you used:
+ 50215 strings out of 475506
+ 125007,2373549 words of node,token memory allocated
+ 1375 words of node memory still in use:
+   30 hlist, 2 vlist, 14 rule, 2 glue, 4 kern, 1 glyph, 100 attribute, 56 glue_s
+pec, 100 attribute_list, 2 write, 24 pdf_literal, 24 pdf_colorstack nodes
+   avail lists: 1:1,2:14568,3:10184,4:272,5:242,6:78,7:6470,8:58,9:1145,10:7,11:
+156
+ 71952 multiletter control sequences out of 65536+600000
+ 77 fonts using 10896167 bytes
+ 102i,21n,101p,724b,1989s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/WINDOWS/Fonts/arialn.ttf><c:/program files/miktex/fonts/opentype/public/lm/l
+mroman6-regular.otf><c:/program files/miktex/fonts/opentype/public/lm/lmmono10-r
+egular.otf><c:/program files/miktex/fonts/opentype/public/lm/lmroman12-regular.o
+tf><c:/program files/miktex/fonts/opentype/public/lm/lmroman9-regular.otf><c:/pr
+ogram files/miktex/fonts/opentype/public/lm/lmroman8-regular.otf><<C:\Users\a513
+9490\AppData\Local\MiKTeX\fonts/pk/ljfour/public/esint/dpi657\esint10.pk>><c:/pr
+ogram files/miktex/fonts/opentype/public/lm/lmroman10-regular.otf><C:/Program Fi
+les/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/c
+m/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C
+:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program File
+s/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Program Files/MiKTeX/fonts/
+type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy1
+0.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Prog
+ram Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on chirp.pdf (31 pages, 612528 bytes).
+
+PDF statistics: 308 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 131072)
+ 286 words of extra memory for PDF output out of 10000 (max. 100000000)
+

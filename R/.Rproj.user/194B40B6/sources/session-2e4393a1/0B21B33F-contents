@@ -1,0 +1,56 @@
+---
+output:
+  pdf_document:
+    citation_package: natbib
+    fig_caption: yes
+    keep_tex: no
+    latex_engine: pdflatex
+header-includes:
+   - \linespread{1.05}
+   - \newcommand{\blankline}{\quad\pagebreak[2]}
+   - \usepackage{eso-pic}
+   - \usepackage{graphicx}
+geometry: top=1.5in, left=1.75in, bottom=1in, right=1in
+fontfamily: mathpazo
+#fontfamilyoptions: sc, osf
+fontsize: 11pt
+urlcolor: blue
+---
+
+\begin{flushright}
+From: Sumeer Bhatara \\
+No. 11, 1st Cross, 8th Main, \\
+Srinidhi Layout, Vidyaranyapura, \\
+Bangalore 560097\\
+Ph: 080-23648278\\
+Mobile: 9448549223\\
+Acct No. 9034101894\\
+\end{flushright}
+
+To,\
+SDE BSNL,\
+BSNL Telephone Exchange,
+Jalahalli \
+Bangalore\
+
+Sub: Disconnection of my BSNL landline
+
+Sir,
+
+With reference to the subject mentioned above, I, Sumeer Bhatara would like to 
+disconnect my BSNL landline due to poor service.
+
+So, I request you to take a necessary action to complete the disconnection 
+process and refund my security deposit at the earliest.
+
+I am attaching the last 2 months bill and payment receipts.
+
+Thanking you,
+
+\
+\
+Sumeer Bhatara
+
+
+Bangalore\
+17 Jan 2022

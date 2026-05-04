@@ -1,0 +1,17 @@
+
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+
+% Set background or header logo
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.9\paperwidth,ht=2.25ex,dp=1ex,leftskip=1em]{author in head/foot}%
+    \usebeamerfont{author in head/foot}\insertshortauthor \hfill \insertframenumber{} / \inserttotalframenumber
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+% Add logo to title page (if needed)
+\titlegraphic{\includegraphics[height=1.5cm]{your_logo.png}}

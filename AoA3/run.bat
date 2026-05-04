@@ -1,0 +1,5 @@
+REM pandoc -t beamer --pdf-engine="C:\Program Files\MiKTeX 2.9\miktex\bin\x64\lualatex.exe" -V theme:metropolis -V mainfont="Palatino" -V monofont="Inconsolata" -V mathfont="Asana Math" -V urlcolor=blue --template=template.latex kalman_tutorial.md -o kalman_tutorial.pdf
+REM pandoc -t beamer --pdf-engine="C:\Program Files\MiKTeX 2.9\miktex\bin\x64\lualatex.exe" -V theme:metropolis -V mainfont="Palatino" -V monofont="Inconsolata" -V urlcolor=blue --template=template.latex kalman_tutorial.md -o kalman_tutorial.pdf
+pandoc -t beamer --pdf-engine="D:\Program Files\MiKTeX\miktex\bin\x64\lualatex.exe" -V theme:cambridgeus -V colortheme:spruce -V fonttheme="professionalfonts" -V urlcolor=blue --template=template.latex AoA3Timings.md -o AoA3Timings.pdf
+
+REM pandoc -t beamer --pdf-engine="C:\Program Files\MiKTeX 2.9\miktex\bin\x64\lualatex.exe" -V theme:cambridgeus -V colortheme:orchid -V mainfont="Palatino Linotype" -V monofont="Inconsolata" -V mathfont="XITS Math" -V urlcolor=blue --template=template.latex README.md -o README.pdf

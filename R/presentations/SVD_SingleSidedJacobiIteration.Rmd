@@ -1,0 +1,71 @@
+---
+title: "The SVD Algorithm using One Sided Jacobi Iteration"
+subtitle: Revision 1.0
+date: "2023-04-14"
+output:
+  beamer_presentation:
+    theme: CambridgeUS
+    latex_engine: lualatex
+    fonttheme: professionalfonts
+    highlight: pygments
+    citation_package: natbib
+    includes:
+      in_header: preamble.tex
+    keep_tex: true
+monofont: "JetBrains Mono NL"
+classoption:
+- bookmarksnumbered
+biblio-title: References
+bibliography: bibliography.bib
+citecolor: LimeGreen
+urlcolor: Magenta
+link-citations: true
+link-bibliography: true
+biblatexoptions:
+  - citestyle = authoryear
+  - bibstyle = numeric
+header-includes:
+  - \renewcommand{\tightlist}{\setlength{\itemsep}{5ex}\setlength{\parskip}{0pt}}
+  - \usepackage{booktabs}
+  - \usepackage{longtable}
+  - \usepackage[most]{tcolorbox}
+  - \usepackage{natbib}
+  - \setcitestyle{numbers}
+dateformat: "Y-m-d H:i:s"
+nocite: '@*'
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## SVD of a $m \times n$ matrix $A$
+
+Let A be an $m \times n$ matrix $\in \mathbb{C}^{m\times n}$. The Singular Value Decomposition (SVD) of A,
+$$A = U\Sigma V^*,$$
+where $U$ is $m \times m$ and unitary, $V$ is $n \times n$ and unitary, 
+and $\Sigma$ is an $m \times n$ diagonal matrix
+with nonnegative diagonal entries
+$$\sigma_1 \ge \sigma_2 \ge \cdots \ge \sigma_p, \qquad p = \min\{m, n\},$$
+known as the singular values of $A$
+
+## One Sided Jacobi Iteration
+ 
+\fontsize{7}{8}\selectfont
+
+
+
+## Comparison of various schemes as implemented in hardware
+# See ref [@svdprocessor]
+# 
+# \nocite{svdanatomy}
+# 
+# ![](images/comparison_table.png)
+# 
+```{r}
+knitr::write_bib(x = "rmarkdown", file = "bibliography")
+```
+
+<!--## Singular value decomposition of a bidiagonal matrix-->
+
+

@@ -1,0 +1,6450 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.8.28) (preloaded format=pdflatex 2022.10.11)  12 OCT 2022 19:03
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./Steradian_example.tex
+(Steradian_example.tex
+LaTeX2e <2022-06-01> patch level 5
+L3 programming layer <2022-09-28>
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamer.cls
+Document Class: beamer 2022/09/13 v3.68 A class for typesetting presentations
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasemodes.sty
+(C:\Program Files\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count185
+)
+\beamer@tempbox=\box51
+\beamer@tempcount=\count186
+\c@beamerpauses=\count187
+
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasedecode.sty
+\beamer@slideinframe=\count188
+\beamer@minimum=\count189
+\beamer@decode@box=\box52
+)
+\beamer@commentbox=\box53
+\beamer@modecount=\count190
+)
+(C:\Program Files\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+)
+\headdp=\dimen138
+\footheight=\dimen139
+\sidebarheight=\dimen140
+\beamer@tempdim=\dimen141
+\beamer@finalheight=\dimen142
+\beamer@animht=\dimen143
+\beamer@animdp=\dimen144
+\beamer@animwd=\dimen145
+\beamer@leftmargin=\dimen146
+\beamer@rightmargin=\dimen147
+\beamer@leftsidebar=\dimen148
+\beamer@rightsidebar=\dimen149
+\beamer@boxsize=\dimen150
+\beamer@vboxoffset=\dimen151
+\beamer@descdefault=\dimen152
+\beamer@descriptionwidth=\dimen153
+\beamer@lastskip=\skip47
+\beamer@areabox=\box54
+\beamer@animcurrent=\box55
+\beamer@animshowbox=\box56
+\beamer@sectionbox=\box57
+\beamer@logobox=\box58
+\beamer@linebox=\box59
+\beamer@sectioncount=\count191
+\beamer@subsubsectionmax=\count192
+\beamer@subsectionmax=\count193
+\beamer@sectionmax=\count194
+\beamer@totalheads=\count195
+\beamer@headcounter=\count196
+\beamer@partstartpage=\count197
+\beamer@sectionstartpage=\count198
+\beamer@subsectionstartpage=\count199
+\beamer@animationtempa=\count266
+\beamer@animationtempb=\count267
+\beamer@xpos=\count268
+\beamer@ypos=\count269
+\beamer@ypos@offset=\count270
+\beamer@showpartnumber=\count271
+\beamer@currentsubsection=\count272
+\beamer@coveringdepth=\count273
+\beamer@sectionadjust=\count274
+\beamer@toclastsection=\count275
+\beamer@tocsectionnumber=\count276
+
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseoptions.sty
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+))
+\beamer@paperwidth=\skip48
+\beamer@paperheight=\skip49
+
+(C:\Program Files\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count277
+\Gm@cntv=\count278
+\c@Gm@tempcnt=\count279
+\Gm@bindingoffset=\dimen154
+\Gm@wd@mp=\dimen155
+\Gm@odd@mp=\dimen156
+\Gm@even@mp=\dimen157
+\Gm@layoutwidth=\dimen158
+\Gm@layoutheight=\dimen159
+\Gm@layouthoffset=\dimen160
+\Gm@layoutvoffset=\dimen161
+\Gm@dimlist=\toks17
+
+(C:\Program Files\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Program Files\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Program Files\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks18
+\pgfutil@tempdima=\dimen162
+\pgfutil@tempdimb=\dimen163
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfutil-common-lists.tex))
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box60
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex
+(C:\Program Files\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\Program Files\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks19
+\pgfkeys@temptoks=\toks20
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfkeysfiltered.code.tex
+\pgfkeys@tmptoks=\toks21
+)))
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex
+\pgf@x=\dimen164
+\pgf@xa=\dimen165
+\pgf@xb=\dimen166
+\pgf@xc=\dimen167
+\pgf@y=\dimen168
+\pgf@ya=\dimen169
+\pgf@yb=\dimen170
+\pgf@yc=\dimen171
+\c@pgf@counta=\count280
+\c@pgf@countb=\count281
+\c@pgf@countc=\count282
+\c@pgf@countd=\count283
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen172
+\pgfmath@count=\count284
+\pgfmath@box=\box61
+\pgfmath@toks=\toks22
+\pgfmath@stack@operand=\toks23
+\pgfmath@stack@operation=\toks24
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.co
+de.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.
+tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmeti
+cs.code.tex)))
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count285
+)))
+(C:\Program Files\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+)
+(C:\Program Files\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\Program Files\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+\stockwidth=\dimen173
+\stockheight=\dimen174
+))
+\Gin@req@height=\dimen175
+\Gin@req@width=\dimen176
+)
+(C:\Program Files\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)
+\pgf@x=\dimen177
+\pgf@y=\dimen178
+\pgf@xa=\dimen179
+\pgf@ya=\dimen180
+\pgf@xb=\dimen181
+\pgf@yb=\dimen182
+\pgf@xc=\dimen183
+\pgf@yc=\dimen184
+\pgf@xd=\dimen185
+\pgf@yd=\dimen186
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count286
+\c@pgf@countb=\count287
+\c@pgf@countc=\count288
+\c@pgf@countd=\count289
+\t@pgf@toka=\toks25
+\t@pgf@tokb=\toks26
+\t@pgf@tokc=\toks27
+\pgf@sys@id@count=\count290
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfsyssoftpath@smallbuffer@items=\count291
+\pgfsyssoftpath@bigbuffer@items=\count292
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\Program Files\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 227.
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1353.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1357.
+Package xcolor Info: Model `RGB' extended on input line 1369.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1371.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfint.code.tex)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@picminx=\dimen187
+\pgf@picmaxx=\dimen188
+\pgf@picminy=\dimen189
+\pgf@picmaxy=\dimen190
+\pgf@pathminx=\dimen191
+\pgf@pathmaxx=\dimen192
+\pgf@pathminy=\dimen193
+\pgf@pathmaxy=\dimen194
+\pgf@xx=\dimen195
+\pgf@xy=\dimen196
+\pgf@yx=\dimen197
+\pgf@yy=\dimen198
+\pgf@zx=\dimen199
+\pgf@zy=\dimen256
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.t
+ex
+File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@path@lastx=\dimen257
+\pgf@path@lasty=\dimen258
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@shorten@end@additional=\dimen259
+\pgf@shorten@start@additional=\dimen260
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfpic=\box62
+\pgf@hbox=\box63
+\pgf@layerbox@main=\box64
+\pgf@picture@serial@count=\count293
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.te
+x
+File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgflinewidth=\dimen261
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code
+.tex
+File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@pt@x=\dimen262
+\pgf@pt@y=\dimen263
+\pgf@pt@temp=\dimen264
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.
+tex
+File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfarrowsep=\dimen265
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@max=\dimen266
+\pgf@sys@shading@range@num=\count294
+\pgf@shadingcount=\count295
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfexternal@startupbox=\box65
+))
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.te
+x
+File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Program Files\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(C:\Program Files\MiKTeX\tex/latex/pgf/utilities\xxcolor.sty
+Package: xxcolor 2003/10/24 ver 0.1
+\XC@nummixins=\count296
+\XC@countmixins=\count297
+)
+(C:\Program Files\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2022-09-22 v7.00t Hypertext links for LaTeX
+
+(C:\Program Files\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Program Files\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(C:\Program Files\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/letltxmacro\letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2022-05-17 v2.50 Cross-referencing by name of section
+
+(C:\Program Files\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Program Files\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count298
+)
+\@linkdim=\dimen267
+\Hy@linkcounter=\count299
+\Hy@pagecounter=\count300
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2022-09-22 v7.00t Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Program Files\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count301
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2022-09-22 v7.00t Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4045.
+Package hyperref Info: Option `bookmarks' set `true' on input line 4045.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 4045.
+Package hyperref Info: Option `implicit' set `false' on input line 4045.
+Package hyperref Info: Hyper figures OFF on input line 4162.
+Package hyperref Info: Link nesting OFF on input line 4167.
+Package hyperref Info: Hyper index ON on input line 4170.
+Package hyperref Info: Plain pages OFF on input line 4177.
+Package hyperref Info: Backreferencing OFF on input line 4182.
+Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
+Package hyperref Info: Bookmarks ON on input line 4410.
+\c@Hy@tempcnt=\count302
+
+(C:\Program Files\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4748.
+\XeTeXLinkMargin=\dimen268
+
+(C:\Program Files\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Program Files\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count303
+\Field@Width=\dimen269
+\Fld@charsize=\dimen270
+Package hyperref Info: Hyper figures OFF on input line 6027.
+Package hyperref Info: Link nesting OFF on input line 6032.
+Package hyperref Info: Hyper index ON on input line 6035.
+Package hyperref Info: backreferencing OFF on input line 6042.
+Package hyperref Info: Link coloring OFF on input line 6047.
+Package hyperref Info: Link coloring with OCG OFF on input line 6052.
+Package hyperref Info: PDF/A mode OFF on input line 6057.
+\Hy@abspage=\count304
+
+
+Package hyperref Message: Stopped early.
+
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Program Files\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2022-09-22 v7.00t Hyperref driver for pdfTeX
+
+(C:\Program Files\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count305
+\c@bookmark@seq@number=\count306
+
+(C:\Program Files\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\Program Files\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+))
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaserequires.sty
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasecompatibility.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasefont.sty
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks28
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Program Files\MiKTeX\tex/latex/sansmathaccent\sansmathaccent.sty
+Package: sansmathaccent 2020/01/31
+
+(C:\Program Files\MiKTeX\tex/latex/koma-script\scrlfile.sty
+Package: scrlfile 2022/07/04 v3.37 KOMA-Script package (file load hooks)
+
+(C:\Program Files\MiKTeX\tex/latex/koma-script\scrlfile-hook.sty
+Package: scrlfile-hook 2022/07/04 v3.37 KOMA-Script package (using LaTeX hooks)
+
+
+(C:\Program Files\MiKTeX\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2022/07/04 v3.37 KOMA-Script package (logo)
+)))))
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetranslator.sty
+(C:\Program Files\MiKTeX\tex/latex/translator\translator.sty
+Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
+))
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasemisc.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetwoscreens.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseoverlay.sty
+\beamer@argscount=\count307
+\beamer@lastskipcover=\skip50
+\beamer@trivlistdepth=\count308
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetitle.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasesection.sty
+\c@lecture=\count309
+\c@part=\count310
+\c@section=\count311
+\c@subsection=\count312
+\c@subsubsection=\count313
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseframe.sty
+\beamer@framebox=\box66
+\beamer@frametitlebox=\box67
+\beamer@zoombox=\box68
+\beamer@zoomcount=\count314
+\beamer@zoomframecount=\count315
+\beamer@frametextheight=\dimen271
+\c@subsectionslide=\count316
+\beamer@frametopskip=\skip51
+\beamer@framebottomskip=\skip52
+\beamer@frametopskipautobreak=\skip53
+\beamer@framebottomskipautobreak=\skip54
+\beamer@envbody=\toks29
+\framewidth=\dimen272
+\c@framenumber=\count317
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseverbatim.sty
+\beamer@verbatimfileout=\write4
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseframesize.sty
+\beamer@splitbox=\box69
+\beamer@autobreakcount=\count318
+\beamer@autobreaklastheight=\dimen273
+\beamer@frametitletoks=\toks30
+\beamer@framesubtitletoks=\toks31
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseframecomponents.sty
+\beamer@footins=\box70
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasecolor.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasenotes.sty
+\beamer@frameboxcopy=\box71
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetoc.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetemplates.sty
+\beamer@sbttoks=\toks32
+
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseauxtemplates.sty
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaseboxes.sty
+\bmb@box=\box72
+\bmb@colorbox=\box73
+\bmb@boxwidth=\dimen274
+\bmb@boxheight=\dimen275
+\bmb@prevheight=\dimen276
+\bmb@temp=\dimen277
+\bmb@dima=\dimen278
+\bmb@dimb=\dimen279
+\bmb@prevheight=\dimen280
+)
+\beamer@blockheadheight=\dimen281
+))
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbaselocalstructure.sty
+(C:\Program Files\MiKTeX\tex/latex/tools\enumerate.sty
+Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
+\@enLab=\toks33
+)
+\beamer@bibiconwidth=\skip55
+\c@figure=\count319
+\c@table=\count320
+\abovecaptionskip=\skip56
+\belowcaptionskip=\skip57
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasenavigation.sty
+\beamer@section@min@dim=\dimen282
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasetheorems.sty
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2022/04/08 v2.17n AMS math features
+\@mathmargin=\skip58
+
+For additional information on amsmath, use the `?' option.
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks34
+\ex@=\dimen283
+))
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen284
+)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count321
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count322
+\leftroot@=\count323
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count324
+\DOTSCASE@=\count325
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box74
+\strutbox@=\box75
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen285
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count326
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count327
+\dotsspace@=\muskip17
+\c@parentequation=\count328
+\dspbrk@lvl=\count329
+\tag@help=\toks35
+\row@=\count330
+\column@=\count331
+\maxfields@=\count332
+\andhelp@=\toks36
+\eqnshift@=\dimen286
+\alignsep@=\dimen287
+\tagshift@=\dimen288
+\tagwidth@=\dimen289
+\totwidth@=\dimen290
+\lineht@=\dimen291
+\@envbody=\toks37
+\multlinegap=\skip59
+\multlinetaggap=\skip60
+\mathdisplay@stack=\toks38
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Program Files\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks39
+\thm@bodyfont=\toks40
+\thm@headfont=\toks41
+\thm@notefont=\toks42
+\thm@headpunct=\toks43
+\thm@preskip=\skip61
+\thm@postskip=\skip62
+\thm@headsep=\skip63
+\dth@everypar=\toks44
+)
+\c@theorem=\count333
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerbasethemes.sty))
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerthemedefault.sty
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerfontthemedefault.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamercolorthemedefault.sty)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerinnerthemedefault.sty
+\beamer@dima=\dimen292
+\beamer@dimb=\dimen293
+)
+(C:\Program Files\MiKTeX\tex/latex/beamer\beamerouterthemedefault.sty)))
+(C:\Program Files\MiKTeX\tex/latex/pgf/utilities\pgfpages.sty
+Package: pgfpages 2011/01/05 ver 0.02
+
+(C:\Program Files\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count334
+\calc@Bcount=\count335
+\calc@Adimen=\dimen294
+\calc@Bdimen=\dimen295
+\calc@Askip=\skip64
+\calc@Bskip=\skip65
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count336
+\calc@Cskip=\skip66
+)
+\pgf@logicalpages=\count337
+\pgf@firstshipout=\count338
+\pgf@lastshipout=\count339
+\pgf@currentshipout=\count340
+\pgf@cpn=\count341
+\pgf@shipoutnextto=\count342
+\pgfphysicalheight=\dimen296
+\pgfphysicalwidth=\dimen297
+\pgfpages@shipoutbox=\box76
+)
+(C:\Program Files\MiKTeX\tex/latex/lm\lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(C:\Program Files\MiKTeX\tex/latex/tools\array.sty
+Package: array 2022/03/10 v2.5f Tabular extension package (FMi)
+\col@sep=\dimen298
+\ar@mcellbox=\box77
+\extrarowheight=\dimen299
+\NC@list=\toks45
+\extratabsurround=\skip67
+\backup@length=\skip68
+\ar@cellbox=\box78
+)
+(C:\Program Files\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen300
+\lightrulewidth=\dimen301
+\cmidrulewidth=\dimen302
+\belowrulesep=\dimen303
+\belowbottomsep=\dimen304
+\aboverulesep=\dimen305
+\abovetopsep=\dimen306
+\cmidrulesep=\dimen307
+\cmidrulekern=\dimen308
+\defaultaddspace=\dimen309
+\@cmidla=\count343
+\@cmidlb=\count344
+\@aboverulesep=\dimen310
+\@belowrulesep=\dimen311
+\@thisruleclass=\count345
+\@lastruleclass=\count346
+\@thisrulewidth=\dimen312
+)
+(C:\Program Files\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty
+(C:\Program Files\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfnodeparttextbox=\box79
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\Program Files\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@nodesepstart=\dimen313
+\pgf@nodesepend=\dimen314
+)
+(C:\Program Files\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
+)) (C:\Program Files\MiKTeX\tex/latex/pgf/utilities\pgffor.sty
+(C:\Program Files\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)
+\pgffor@iter=\dimen315
+\pgffor@skip=\dimen316
+\pgffor@stack=\toks46
+\pgffor@toks=\toks47
+))
+(C:\Program Files\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.
+tex
+File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@plot@mark@count=\count347
+\pgfplotmarksize=\dimen317
+)
+\tikz@lastx=\dimen318
+\tikz@lasty=\dimen319
+\tikz@lastxsaved=\dimen320
+\tikz@lastysaved=\dimen321
+\tikz@lastmovetox=\dimen322
+\tikz@lastmovetoy=\dimen323
+\tikzleveldistance=\dimen324
+\tikzsiblingdistance=\dimen325
+\tikz@figbox=\box80
+\tikz@figbox@bg=\box81
+\tikz@tempbox=\box82
+\tikz@tempbox@bg=\box83
+\tikztreelevel=\count348
+\tikznumberofchildren=\count349
+\tikznumberofcurrentchild=\count350
+\tikz@fig@count=\count351
+ (C:\Program Files\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfmatrixcurrentrow=\count352
+\pgfmatrixcurrentcolumn=\count353
+\pgf@matrix@numberofcolumns=\count354
+)
+\tikz@expandcount=\count355
+
+(C:\Program Files\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibra
+rytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(C:\Program Files\MiKTeX\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.t
+ex
+File: pgflibraryarrows.meta.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfarrowinset=\dimen326
+\pgfarrowlength=\dimen327
+\pgfarrowwidth=\dimen328
+\pgfarrowlinewidth=\dimen329
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibra
+rycalc.code.tex
+File: tikzlibrarycalc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibra
+rypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\Program Files\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibra
+ryquotes.code.tex
+File: tikzlibraryquotes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (C:\Program Files\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
+12.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\t1lmss.fd
+File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+))
+(C:\Program Files\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks48
+\inpenc@posthook=\toks49
+)
+(C:\Program Files\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
+)
+(C:\Program Files\MiKTeX\tex/latex/upquote\upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+)
+(C:\Program Files\MiKTeX\tex/latex/microtype\microtype.sty
+Package: microtype 2022/06/23 v3.0f Micro-typographical refinements (RS)
+\MT@toks=\toks50
+\MT@tempbox=\box84
+\MT@count=\count356
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1045.
+LaTeX Info: Redefining \leftprotrusion on input line 1046.
+LaTeX Info: Redefining \rightprotrusion on input line 1056.
+LaTeX Info: Redefining \textls on input line 1234.
+\MT@outer@kern=\dimen330
+LaTeX Info: Redefining \textmicrotypecontext on input line 1858.
+\MT@listname@count=\count357
+
+(C:\Program Files\MiKTeX\tex/latex/microtype\microtype-pdftex.def
+File: microtype-pdftex.def 2022/06/23 v3.0f Definitions specific to pdftex (RS)
+
+LaTeX Info: Redefining \lsstyle on input line 900.
+LaTeX Info: Redefining \lslig on input line 900.
+\MT@outer@space=\skip69
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(C:\Program Files\MiKTeX\tex/latex/microtype\microtype.cfg
+File: microtype.cfg 2022/06/23 v3.0f microtype main configuration file (RS)
+))
+(C:\Program Files\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
+\ESO@tempdima=\dimen331
+\ESO@tempdimb=\dimen332
+)
+(C:\Program Files\MiKTeX\tex/latex/cancel\cancel.sty
+Package: cancel 2013/04/12 v2.2 Cancel math terms
+)
+(C:\Program Files\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2022/06/20 v1.0f Color table columns (DPC)
+\everycr=\toks51
+\minrowclearance=\skip70
+\rownum=\count358
+)
+(C:\Program Files\MiKTeX\tex/latex/parskip\parskip.sty
+Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
+)
+(C:\Program Files\MiKTeX\tex/latex/xurl\xurl.sty
+Package: xurl 2022/01/09 v 0.10 modify URL breaks
+)
+(C:\Program Files\MiKTeX\tex/latex/bookmark\bookmark.sty
+Package: bookmark 2020-11-06 v1.29 PDF bookmarks (HO)
+
+(C:\Program Files\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
+File: bkm-pdftex.def 2020-11-06 v1.29 bookmark driver for pdfTeX (HO)
+\BKM@id=\count359
+))
+(C:\Program Files\MiKTeX\tex/latex/fancyvrb\fancyvrb.sty
+Package: fancyvrb 2022/06/06 4.5 verbatim text (tvz,hv)
+\FV@CodeLineNo=\count360
+\FV@InFile=\read3
+\FV@TabBox=\box85
+\c@FancyVerbLine=\count361
+\FV@StepNumber=\count362
+\FV@OutFile=\write5
+)
+(C:\Program Files\MiKTeX\tex/latex/framed\framed.sty
+Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
+\OuterFrameSep=\skip71
+\fb@frw=\dimen333
+\fb@frh=\dimen334
+\FrameRule=\dimen335
+\FrameSep=\dimen336
+)
+(C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2022-09-28 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count363
+\l__pdf_internal_box=\box86
+)
+(Steradian_example.aux)
+\openout1 = `Steradian_example.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 293.
+LaTeX Font Info:    ... okay on input line 293.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includehead includefoot 
+* h-part:(L,W,R)=(28.45274pt, 398.3386pt, 28.45274pt)
+* v-part:(T,H,B)=(0.0pt, 256.0748pt, 0.0pt)
+* \paperwidth=455.24408pt
+* \paperheight=256.0748pt
+* \textwidth=398.3386pt
+* \textheight=227.62207pt
+* \oddsidemargin=-43.81725pt
+* \evensidemargin=-43.81725pt
+* \topmargin=-72.26999pt
+* \headheight=14.22636pt
+* \headsep=0.0pt
+* \topskip=10.0pt
+* \footskip=14.22636pt
+* \marginparwidth=3.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count364
+\scratchdimen=\dimen337
+\scratchbox=\box87
+\nofMPsegments=\count365
+\nofMParguments=\count366
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count367
+\MPscratchDim=\dimen338
+\MPnumerator=\count368
+\makeMPintoPDFobject=\count369
+\everyMPtoPDFconversion=\toks53
+) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package hyperref Info: Link coloring OFF on input line 293.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/lmr/m/n --> OT1/cmss/m/n on input line 293.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/lmr/bx/n --> OT1/cmss/b/n on input line 293.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 293.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmss/b/n --> OT1/lmss/b/n on input line 293.
+\symnumbers=\mathgroup6
+\sympureletters=\mathgroup7
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
+(Font)                  OT1/lmss/m/n --> T1/lmr/m/n on input line 293.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 293.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/lmss/m/n --> T1/lmss/m/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/lmss/bx/n --> T1/lmss/m/n on input line 293.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/lmr/m/it --> T1/lmss/m/it on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/lmr/bx/it --> T1/lmss/m/it on input line 293.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 293.
+LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 293.
+LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
+(Font)                  OT1/lmss/b/n --> T1/lmr/b/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  T1/lmss/b/n --> T1/lmss/b/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 293.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 293.
+
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-basic-dictionary-Engli
+sh.dict
+Dictionary: translator-basic-dictionary, Language: English 
+)
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-bibliography-dictionar
+y-English.dict
+Dictionary: translator-bibliography-dictionary, Language: English 
+)
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-environment-dictionary
+-English.dict
+Dictionary: translator-environment-dictionary, Language: English 
+)
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-months-dictionary-Engl
+ish.dict
+Dictionary: translator-months-dictionary, Language: English 
+)
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-numbers-dictionary-Eng
+lish.dict
+Dictionary: translator-numbers-dictionary, Language: English 
+)
+(C:\Program Files\MiKTeX\tex/latex/translator\translator-theorem-dictionary-Eng
+lish.dict
+Dictionary: translator-theorem-dictionary, Language: English 
+)
+LaTeX Info: Redefining \microtypecontext on input line 293.
+Package microtype Info: Applying patch `item' on input line 293.
+Package microtype Info: Applying patch `toc' on input line 293.
+Package microtype Info: Applying patch `eqnum' on input line 293.
+Package microtype Info: Applying patch `footnote' on input line 293.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using protrusion set `basicmath'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+LaTeX Info: Redefining \showhyphens on input line 293.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ (Steradian_example.nav)
+<images/logo.png, id=12, 686.565pt x 153.57375pt>
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 294.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+ [1
+
+{C:/Users/sumeer b/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./images/
+logo.png>]
+LaTeX Font Info:    Trying to load font information for OT1+lmss on input line 
+305.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\ot1lmss.fd
+File: ot1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: OT1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 3
+05.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+305.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+305.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 305.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 305.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 305.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 305
+.
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(C:\Program Files\MiKTeX\tex/latex/microtype\mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 305
+.
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(C:\Program Files\MiKTeX\tex/latex/microtype\mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 305.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <7> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 305.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 305.
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 305.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+ [2
+
+]
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 318.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+ [3
+
+]
+\openout4 = `Steradian_example.vrb'.
+
+
+(Steradian_example.vrb
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 4
+.
+ (C:\Program Files\MiKTeX\tex/latex/lm\t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+))
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 337.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+
+[4
+
+]
+<Steradian_example_files/figure-beamer/pressure-1.pdf, id=45, 722.7pt x 505.89p
+t>
+File: Steradian_example_files/figure-beamer/pressure-1.pdf Graphic file (type p
+df)
+<use Steradian_example_files/figure-beamer/pressure-1.pdf>
+Package pdftex.def Info: Steradian_example_files/figure-beamer/pressure-1.pdf  
+used on input line 342.
+(pdftex.def)             Requested size: 312.97147pt x 219.08002pt.
+
+Overfull \vbox (23.24057pt too high) detected at line 342
+ []
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 342.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+[5
+
+ <./Steradian_example_files/figure-beamer/pressure-1.pdf>]
+<./cat.png, id=57, 479.7925pt x 647.41875pt>
+File: ./cat.png Graphic file (type png)
+<use ./cat.png>
+Package pdftex.def Info: ./cat.png  used on input line 354.
+(pdftex.def)             Requested size: 129.88246pt x 175.25981pt.
+
+Overfull \vbox (7.17036pt too high) detected at line 354
+ []
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 354.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+[6
+
+ <./cat.png>]
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 373.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+ [7
+
+]
+\openout4 = `Steradian_example.vrb'.
+
+ (Steradian_example.vrb
+LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 
+6.
+
+(C:\Program Files\MiKTeX\tex/latex/lm\ts1lmtt.fd
+File: ts1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Overfull \hbox (2.69229pt too wide) in paragraph at lines 16--16
+ []|\T1/lmss/m/n/10 (-20) Address| 
+ []
+
+
+Overfull \hbox (28.19897pt too wide) in paragraph at lines 16--16
+ []|\T1/lmss/m/n/10 (-20) FW.Ver..0.8.0| 
+ []
+
+
+Overfull \hbox (14.5393pt too wide) in paragraph at lines 16--17
+[]|\T1/lmss/m/n/10 (-20) Comments|  
+ []
+
+
+Overfull \hbox (17.50716pt too wide) in paragraph at lines 18--20
+\T1/lmss/m/n/10 (-20) BANDGAP 
+ []
+
+
+Overfull \hbox (5.66457pt too wide) in paragraph at lines 18--20
+\T1/lmss/m/n/10 (-20) bandgap|  
+ []
+
+
+Overfull \hbox (17.50716pt too wide) in paragraph at lines 20--22
+\T1/lmss/m/n/10 (-20) BANDGAP 
+ []
+
+
+Overfull \hbox (5.66457pt too wide) in paragraph at lines 20--22
+\T1/lmss/m/n/10 (-20) bandgap|  
+ []
+
+
+Overfull \hbox (2.15305pt too wide) in paragraph at lines 22--22
+ []|\T1/lmss/m/n/10 (-20) 0x7FFF| 
+ []
+
+
+Overfull \hbox (2.15305pt too wide) in paragraph at lines 23--23
+ []|\T1/lmss/m/n/10 (-20) 0x7FFF| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 24--24
+ []|\T1/lmss/m/n/10 (-20) 0x371C| 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 24--27
+\T1/lmss/m/n/10 (-20) <14:12> 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 34--34
+ []|\T1/lmss/m/n/10 (-20) 0x060E| 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 34--40
+\T1/lmss/m/n/10 (-20) B<7:6> 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 40--40
+ []|\T1/lmss/m/n/10 (-20) 0x070E| 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 43--43
+ []|\T1/lmss/m/n/10 (-20) 0xA411| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 45--49
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 45--49
+\T1/lmss/m/n/10 (-20) <13:12> 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 49--49
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 50--50
+ []|\T1/lmss/m/n/10 (-20) 0xE411| 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 52--52
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 53--53
+ []|\T1/lmss/m/n/10 (-20) 0x162E| 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 58--58
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 59--59
+ []|\T1/lmss/m/n/10 (-20) 0x2C11| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 59--63
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (4.60309pt too wide) in paragraph at lines 59--63
+\T1/lmss/m/n/10 (-20) changed 
+ []
+
+
+Overfull \hbox (1.70453pt too wide) in paragraph at lines 59--63
+\T1/lmss/m/n/10 (-20) charge? 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 63--63
+ []|\T1/lmss/m/n/10 (-20) 0x371C| 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 63--66
+\T1/lmss/m/n/10 (-20) <14:12> 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 73--73
+ []|\T1/lmss/m/n/10 (-20) 0x060E| 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 73--79
+\T1/lmss/m/n/10 (-20) B<7:6> 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 79--79
+ []|\T1/lmss/m/n/10 (-20) 0x070E| 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 81--81
+ []|\T1/lmss/m/n/10 (-20) 0xA411| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 83--87
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 83--87
+\T1/lmss/m/n/10 (-20) <13:12> 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 87--87
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 89--89
+ []|\T1/lmss/m/n/10 (-20) 0xE411| 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 91--91
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 92--92
+ []|\T1/lmss/m/n/10 (-20) 0x162E| 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 96--96
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 97--97
+ []|\T1/lmss/m/n/10 (-20) 0x2C11| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 97--101
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (4.60309pt too wide) in paragraph at lines 97--101
+\T1/lmss/m/n/10 (-20) changed 
+ []
+
+
+Overfull \hbox (1.70453pt too wide) in paragraph at lines 97--101
+\T1/lmss/m/n/10 (-20) charge? 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 102--102
+ []|\T1/lmss/m/n/10 (-20) 0x1F03| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 102--108
+\T1/lmss/m/n/10 (-20) <12:9> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 108--112
+\T1/lmss/m/n/10 (-20) <14:11> 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 112--112
+ []|\T1/lmss/m/n/10 (-20) 0x2E80| 
+ []
+
+
+Overfull \hbox (17.69609pt too wide) in paragraph at lines 120--121
+\T1/lmss/m/n/10 (-20) REF/XTAL 
+ []
+
+
+Overfull \hbox (27.20923pt too wide) in paragraph at lines 120--121
+\T1/lmss/m/n/10 (-20) SYNCPULSE, 
+ []
+
+
+Overfull \hbox (9.85635pt too wide) in paragraph at lines 120--121
+\T1/lmss/m/n/10 (-20) PEED,...]|  
+ []
+
+
+Overfull \hbox (2.53444pt too wide) in paragraph at lines 121--121
+ []|\T1/lmss/m/n/10 (-20) DCCAL| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (8.19254pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) VDDH/2 
+ []
+
+
+Overfull \hbox (8.19254pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) VDDH/2 
+ []
+
+
+Overfull \hbox (4.0584pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) buffered 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) <11:10> 
+ []
+
+
+Overfull \hbox (4.0584pt too wide) in paragraph at lines 121--126
+\T1/lmss/m/n/10 (-20) buffered 
+ []
+
+
+Overfull \hbox (2.53444pt too wide) in paragraph at lines 127--127
+ []|\T1/lmss/m/n/10 (-20) DCCAL| 
+ []
+
+
+Overfull \hbox (62.01454pt too wide) in paragraph at lines 127--127
+ []|\T1/lmss/m/n/10 (-20) 0.55000000000000004| 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 127--129
+\T1/lmss/m/n/10 (-20) <13:12> 
+ []
+
+
+Overfull \hbox (2.53444pt too wide) in paragraph at lines 129--129
+ []|\T1/lmss/m/n/10 (-20) DCCAL| 
+ []
+
+
+Overfull \hbox (6.82704pt too wide) in paragraph at lines 129--133
+\T1/lmss/m/n/10 (-20) <15:8>?|  
+ []
+
+
+Overfull \hbox (2.53444pt too wide) in paragraph at lines 133--133
+ []|\T1/lmss/m/n/10 (-20) DCCAL| 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 135--135
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 135--135
+ []|\T1/lmss/m/n/10 (-20) 0x02F0| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (1.22243pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) 0x00C1 
+ []
+
+
+Overfull \hbox (1.2512pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) VDD/2 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 135--141
+\T1/lmss/m/n/10 (-20) <12:8> 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 141--141
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 141--147
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 141--147
+\T1/lmss/m/n/10 (-20) <11:10> 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 148--148
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 148--148
+ []|\T1/lmss/m/n/10 (-20) 0x02F0| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (0.54181pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) 0x00F1 
+ []
+
+
+Overfull \hbox (1.22243pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) 0x00C1 
+ []
+
+
+Overfull \hbox (1.45058pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) WRITE 
+ []
+
+
+Overfull \hbox (1.2512pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) VDD/2 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 148--154
+\T1/lmss/m/n/10 (-20) <12:8> 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 154--154
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 154--159
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 154--159
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 154--159
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 159--159
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 159--161
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (5.66457pt too wide) in paragraph at lines 159--161
+\T1/lmss/m/n/10 (-20) bandgap|  
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 161--161
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 161--167
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 161--167
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 161--167
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (8.52304pt too wide) in paragraph at lines 167--167
+ []|\T1/lmss/m/n/10 (-20) GPTEST| 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 167--173
+\T1/lmss/m/n/10 (-20) GPTEST 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 167--173
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 167--173
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (15.19208pt too wide) in paragraph at lines 174--174
+ []|\T1/lmss/m/n/10 (-20) LDOSETV| 
+ []
+
+
+Overfull \hbox (14.86208pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) LDOSETV 
+ []
+
+
+Overfull \hbox (5.49928pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) HVLDO: 
+ []
+
+
+Overfull \hbox (13.63312pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<14:11> 
+ []
+
+
+Overfull \hbox (5.49928pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) HVLDO: 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<2:0> 
+ []
+
+
+Overfull \hbox (5.49928pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) HVLDO: 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<2:0> 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<3:0> 
+ []
+
+
+Overfull \hbox (2.75514pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) LVLDO: 
+ []
+
+
+Overfull \hbox (8.73312pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<12:9> 
+ []
+
+
+Overfull \hbox (2.75514pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) LVLDO: 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<3:0> 
+ []
+
+
+Overfull \hbox (2.75514pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) LVLDO: 
+ []
+
+
+Overfull \hbox (5.39313pt too wide) in paragraph at lines 174--182
+\T1/lmss/m/n/10 (-20) B<3:0>|  
+ []
+
+
+Overfull \hbox (24.99193pt too wide) in paragraph at lines 182--182
+ []|\T1/lmss/m/n/10 (-20) SYNCMODE| 
+ []
+
+
+Overfull \hbox (12.47026pt too wide) in paragraph at lines 182--185
+\T1/lmss/m/n/10 (-20) SYNC_IN 
+ []
+
+
+Overfull \hbox (13.7226pt too wide) in paragraph at lines 182--185
+\T1/lmss/m/n/10 (-20) sync_out2 
+ []
+
+
+Overfull \hbox (28.05492pt too wide) in paragraph at lines 182--185
+\T1/lmss/m/n/10 (-20) SYNC_OUT?|  
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 186--186
+ []|\T1/lmss/m/n/10 (-20) 0xE033| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 186--190
+\T1/lmss/m/n/10 (-20) <10:4> 
+ []
+
+
+Overfull \hbox (5.14241pt too wide) in paragraph at lines 186--190
+\T1/lmss/m/n/10 (-20) 0000011 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 186--190
+\T1/lmss/m/n/10 (-20) <12:11> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 186--190
+\T1/lmss/m/n/10 (-20) <15:13> 
+ []
+
+
+Overfull \hbox (0.7016pt too wide) in paragraph at lines 190--197
+\T1/lmss/m/n/10 (-20) (should 
+ []
+
+
+Overfull \hbox (2.84258pt too wide) in paragraph at lines 190--197
+\T1/lmss/m/n/10 (-20) MODE) 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 198--198
+ []|\T1/lmss/m/n/10 (-20) 0xE033| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 198--202
+\T1/lmss/m/n/10 (-20) <10:4> 
+ []
+
+
+Overfull \hbox (5.14241pt too wide) in paragraph at lines 198--202
+\T1/lmss/m/n/10 (-20) 0000011 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 198--202
+\T1/lmss/m/n/10 (-20) <12:11> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 198--202
+\T1/lmss/m/n/10 (-20) <15:13> 
+ []
+
+
+Overfull \hbox (4.05696pt too wide) in paragraph at lines 202--209
+\T1/lmss/m/n/10 (-20) connect, 
+ []
+
+
+Overfull \hbox (0.7016pt too wide) in paragraph at lines 202--209
+\T1/lmss/m/n/10 (-20) (should 
+ []
+
+
+Overfull \hbox (2.84258pt too wide) in paragraph at lines 202--209
+\T1/lmss/m/n/10 (-20) MODE) 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 209--209
+ \T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 209--209
+ []|\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (6.65102pt too wide) in paragraph at lines 209--216
+\T1/lmss/m/n/10 (-20) 160MHz, 
+ []
+
+
+Overfull \hbox (3.15506pt too wide) in paragraph at lines 209--216
+\T1/lmss/m/n/10 (-20) checked 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 216--216
+ \T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (2.96938pt too wide) in paragraph at lines 216--216
+ []|\T1/lmss/m/n/10 (-20) 0xF85D| 
+ []
+
+
+Overfull \hbox (2.96938pt too wide) in paragraph at lines 216--222
+\T1/lmss/m/n/10 (-20) 0xF87D 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 216--222
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 216--222
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (1.32957pt too wide) in paragraph at lines 216--222
+\T1/lmss/m/n/10 (-20) txmixer 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 222--222
+ \T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 222--222
+ []|\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 222--227
+\T1/lmss/m/n/10 (-20) B<1:0> 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 228--228
+ \T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (1.45058pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) WRITE 
+ []
+
+
+Overfull \hbox (2.59262pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) CLOCK 
+ []
+
+
+Overfull \hbox (2.59262pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) CLOCK 
+ []
+
+
+Overfull \hbox (4.7709pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) (5.4GHz 
+ []
+
+
+Overfull \hbox (3.4525pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) PLL2/4. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) <15:8> 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 228--234
+\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (16.33229pt too wide) in paragraph at lines 234--234
+ []|\T1/lmss/m/n/10 (-20) TESTAMR| 
+ []
+
+
+Overfull \hbox (24.75955pt too wide) in paragraph at lines 234--236
+\T1/lmss/m/n/10 (-20) SYNC_OUT, 
+ []
+
+
+Overfull \hbox (17.7782pt too wide) in paragraph at lines 234--236
+\T1/lmss/m/n/10 (-20) ROR_OUT 
+ []
+
+
+Overfull \hbox (7.40457pt too wide) in paragraph at lines 234--236
+\T1/lmss/m/n/10 (-20) CHIPEN, 
+ []
+
+
+Overfull \hbox (14.7669pt too wide) in paragraph at lines 234--236
+\T1/lmss/m/n/10 (-20) LATCHEN 
+ []
+
+
+Overfull \hbox (16.41693pt too wide) in paragraph at lines 236--236
+ []|\T1/lmss/m/n/10 (-20) TESTVDD| 
+ []
+
+
+Overfull \hbox (2.46573pt too wide) in paragraph at lines 236--238
+\T1/lmss/m/n/10 (-20) DTEST 
+ []
+
+
+Overfull \hbox (1.91324pt too wide) in paragraph at lines 236--238
+\T1/lmss/m/n/10 (-20) PDREF 
+ []
+
+
+Overfull \hbox (2.46573pt too wide) in paragraph at lines 236--238
+\T1/lmss/m/n/10 (-20) DTEST 
+ []
+
+
+Overfull \hbox (30.9812pt too wide) in paragraph at lines 238--238
+ []|\T1/lmss/m/n/10 (-20) PLLCLKTEST| 
+ []
+
+
+Overfull \hbox (1.11093pt too wide) in paragraph at lines 240--245
+\T1/lmss/m/n/10 (-20) B<13> 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 240--245
+\T1/lmss/m/n/10 (-20) B<7:6> 
+ []
+
+
+Overfull \hbox (4.30396pt too wide) in paragraph at lines 240--245
+\T1/lmss/m/n/10 (-20) PLL13G 
+ []
+
+
+Overfull \hbox (1.11093pt too wide) in paragraph at lines 246--251
+\T1/lmss/m/n/10 (-20) B<13> 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 246--251
+\T1/lmss/m/n/10 (-20) B<7:6> 
+ []
+
+
+Overfull \hbox (4.30396pt too wide) in paragraph at lines 246--251
+\T1/lmss/m/n/10 (-20) PLL11G 
+ []
+
+
+Overfull \hbox (15.93579pt too wide) in paragraph at lines 251--251
+ []|\T1/lmss/m/n/10 (-20) RXVCOFT| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 251--251
+ []|\T1/lmss/m/n/10 (-20) 0x8F40| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 251--255
+\T1/lmss/m/n/10 (-20) 0x0F40 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 251--255
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (19.73854pt too wide) in paragraph at lines 251--255
+\T1/lmss/m/n/10 (-20) feedthrough 
+ []
+
+
+Overfull \hbox (15.93579pt too wide) in paragraph at lines 256--256
+ []|\T1/lmss/m/n/10 (-20) RXVCOFT| 
+ []
+
+
+Overfull \hbox (0.51181pt too wide) in paragraph at lines 256--263
+\T1/lmss/m/n/10 (-20) 0x801F 
+ []
+
+
+Overfull \hbox (1.11093pt too wide) in paragraph at lines 256--263
+\T1/lmss/m/n/10 (-20) B<15> 
+ []
+
+
+Overfull \hbox (19.73854pt too wide) in paragraph at lines 256--263
+\T1/lmss/m/n/10 (-20) feedthrough 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 256--263
+\T1/lmss/m/n/10 (-20) <12:11> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 256--263
+\T1/lmss/m/n/10 (-20) <14:13> 
+ []
+
+
+Overfull \hbox (16.27635pt too wide) in paragraph at lines 263--263
+ []|\T1/lmss/m/n/10 (-20) TXVCOFT| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 263--263
+ []|\T1/lmss/m/n/10 (-20) 0x8F40| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 263--267
+\T1/lmss/m/n/10 (-20) 0x0F40 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 263--267
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (19.73854pt too wide) in paragraph at lines 263--267
+\T1/lmss/m/n/10 (-20) feedthrough 
+ []
+
+
+Overfull \hbox (16.27635pt too wide) in paragraph at lines 267--267
+ []|\T1/lmss/m/n/10 (-20) TXVCOFT| 
+ []
+
+
+Overfull \hbox (0.51181pt too wide) in paragraph at lines 267--274
+\T1/lmss/m/n/10 (-20) 0x801F 
+ []
+
+
+Overfull \hbox (1.11093pt too wide) in paragraph at lines 267--274
+\T1/lmss/m/n/10 (-20) B<15> 
+ []
+
+
+Overfull \hbox (19.73854pt too wide) in paragraph at lines 267--274
+\T1/lmss/m/n/10 (-20) feedthrough 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 267--274
+\T1/lmss/m/n/10 (-20) <12:11> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 267--274
+\T1/lmss/m/n/10 (-20) <14:13> 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 274--274
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (5.39313pt too wide) in paragraph at lines 274--274
+ []|\T1/lmss/m/n/10 (-20) B<1,0>| 
+ []
+
+
+Overfull \hbox (1.44339pt too wide) in paragraph at lines 274--276
+\T1/lmss/m/n/10 (-20) 0x0003, 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 276--276
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (0.66882pt too wide) in paragraph at lines 276--279
+[]|\T1/lmss/m/n/10 (-20) 40MHz 
+ []
+
+
+Overfull \hbox (1.44339pt too wide) in paragraph at lines 276--279
+\T1/lmss/m/n/10 (-20) 0x0080, 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 276--279
+\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 280--280
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (1.44339pt too wide) in paragraph at lines 280--282
+\T1/lmss/m/n/10 (-20) 0x0015, 
+ []
+
+
+Overfull \hbox (11.45532pt too wide) in paragraph at lines 280--282
+\T1/lmss/m/n/10 (-20) B<4,2,0> 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 280--282
+\T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (2.2615pt too wide) in paragraph at lines 280--282
+\T1/lmss/m/n/10 (-20) CLKEN 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 282--282
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (13.01532pt too wide) in paragraph at lines 282--282
+ []|\T1/lmss/m/n/10 (-20) B<6,1,0>| 
+ []
+
+
+Overfull \hbox (0.7016pt too wide) in paragraph at lines 282--289
+\T1/lmss/m/n/10 (-20) (should 
+ []
+
+
+Overfull \hbox (2.84258pt too wide) in paragraph at lines 282--289
+\T1/lmss/m/n/10 (-20) MODE) 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 289--289
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (5.56882pt too wide) in paragraph at lines 289--291
+[]|\T1/lmss/m/n/10 (-20) 160MHz 
+ []
+
+
+Overfull \hbox (1.44339pt too wide) in paragraph at lines 289--291
+\T1/lmss/m/n/10 (-20) 0x0015, 
+ []
+
+
+Overfull \hbox (11.45532pt too wide) in paragraph at lines 289--291
+\T1/lmss/m/n/10 (-20) B<4,2,0> 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 289--291
+\T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (2.2615pt too wide) in paragraph at lines 289--291
+\T1/lmss/m/n/10 (-20) CLKEN 
+ []
+
+
+Overfull \hbox (1.44339pt too wide) in paragraph at lines 292--295
+\T1/lmss/m/n/10 (-20) 0x0085, 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 292--295
+\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (21.67783pt too wide) in paragraph at lines 292--295
+\T1/lmss/m/n/10 (-20) FANOUT(1) 
+ []
+
+
+Overfull \hbox (2.2615pt too wide) in paragraph at lines 292--295
+\T1/lmss/m/n/10 (-20) CLKEN 
+ []
+
+
+Overfull \hbox (19.13937pt too wide) in paragraph at lines 295--295
+ []|\T1/lmss/m/n/10 (-20) PLLCLKEN 
+ []
+
+
+Overfull \hbox (13.01532pt too wide) in paragraph at lines 295--295
+ []|\T1/lmss/m/n/10 (-20) B<6,1,0>| 
+ []
+
+
+Overfull \hbox (0.7016pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) (should 
+ []
+
+
+Overfull \hbox (2.84258pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) MODE) 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (25.61162pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) B<7>|B<4> 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (2.2615pt too wide) in paragraph at lines 295--303
+\T1/lmss/m/n/10 (-20) CLKEN 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 303--303
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 303--305
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 303--305
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 303--305
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 303--305
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 306--306
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 306--308
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 306--308
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 306--308
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 306--308
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 308--308
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 308--310
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 308--310
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 308--310
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 308--310
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 310--310
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 310--312
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 310--312
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 310--312
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 310--312
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 312--312
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 312--314
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 312--314
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 312--314
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 312--314
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (20.36443pt too wide) in paragraph at lines 314--314
+ []|\T1/lmss/m/n/10 (-20) RESET_CT 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 314--316
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 314--316
+\T1/lmss/m/n/10 (-20) 0010000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 314--316
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 314--316
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 317--317
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 317--320
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 317--320
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 317--320
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 317--320
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 320--320
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 320--323
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 320--323
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 320--323
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 320--323
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 323--323
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 323--326
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 323--326
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 323--326
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 323--326
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 323--326
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 326--326
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 326--329
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 326--329
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 326--329
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 326--329
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 329--329
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 329--332
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 329--332
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 329--332
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 329--332
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (19.61028pt too wide) in paragraph at lines 333--333
+ []|\T1/lmss/m/n/10 (-20) RESET_FG 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 333--336
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 333--336
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 333--336
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 333--336
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 333--336
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 336--336
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 336--341
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 336--341
+\T1/lmss/m/n/10 (-20) <13:5> 
+ []
+
+
+Overfull \hbox (48.48062pt too wide) in paragraph at lines 336--341
+\T1/lmss/m/n/10 (-20) pass_val_countof4 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 336--341
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (48.73062pt too wide) in paragraph at lines 336--341
+\T1/lmss/m/n/10 (-20) pass_val_countof5  
+ []
+
+
+Overfull \hbox (3.04417pt too wide) in paragraph at lines 342--343
+\T1/lmss/m/n/10 (-20) fault=2. 
+ []
+
+
+Overfull \hbox (1.39082pt too wide) in paragraph at lines 342--343
+\T1/lmss/m/n/10 (-20) stricted 
+ []
+
+
+Overfull \hbox (3.29642pt too wide) in paragraph at lines 342--343
+\T1/lmss/m/n/10 (-20) changes 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 343--343
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 343--345
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 345--345
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 345--347
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 345--347
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 345--347
+\T1/lmss/m/n/10 (-20) <15:8> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 345--347
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 345--347
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 347--347
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 347--349
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 347--349
+\T1/lmss/m/n/10 (-20) <15:0> 
+ []
+
+
+Overfull \hbox (5.35815pt too wide) in paragraph at lines 347--349
+\T1/lmss/m/n/10 (-20) gerN_in. 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 350--350
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 351--351
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.18933pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) LD_REQ. 
+ []
+
+
+Overfull \hbox (1.54749pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) counter 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (19.84239pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) 0000000001 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (13.1506pt too wide) in paragraph at lines 351--354
+\T1/lmss/m/n/10 (-20) SET_CT?|  
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 354--354
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 355--355
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 356--356
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 356--356
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (31.24747pt too wide) in paragraph at lines 356--361
+\T1/lmss/m/n/10 (-20) d_en_cp_bias. 
+ []
+
+
+Overfull \hbox (3.36609pt too wide) in paragraph at lines 356--361
+\T1/lmss/m/n/10 (-20) 1.44mA. 
+ []
+
+
+Overfull \hbox (52.1891pt too wide) in paragraph at lines 356--361
+\T1/lmss/m/n/10 (-20) d_en_cp_mid_bias 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 356--361
+\T1/lmss/m/n/10 (-20) <15:11> 
+ []
+
+
+Overfull \hbox (1.25475pt too wide) in paragraph at lines 356--361
+\T1/lmss/m/n/10 (-20) regmap 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 362--362
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (1.74437pt too wide) in paragraph at lines 362--362
+ []|\T1/lmss/m/n/10 (-20) 0x07FE| 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) d_lpf_c1_trim. 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) d_lpf_c3_trim. 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 362--367
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 367--367
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (3.51428pt too wide) in paragraph at lines 367--367
+ []|\T1/lmss/m/n/10 (-20) 0x0CCF| 
+ []
+
+
+Overfull \hbox (1.55244pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) 0.577K, 
+ []
+
+
+Overfull \hbox (1.30244pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) 1.155K, 
+ []
+
+
+Overfull \hbox (3.53168pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <3>:72, 
+ []
+
+
+Overfull \hbox (8.43167pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <2>:144, 
+ []
+
+
+Overfull \hbox (7.09947pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <1>:288 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (12.16058pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) Vtune/C4. 
+ []
+
+
+Overfull \hbox (3.53168pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <3>:72, 
+ []
+
+
+Overfull \hbox (8.43167pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <2>:144, 
+ []
+
+
+Overfull \hbox (7.09947pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <1>:288 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 367--372
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 372--372
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 373--373
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 374--374
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 374--379
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 374--379
+\T1/lmss/m/n/10 (-20) <13:5> 
+ []
+
+
+Overfull \hbox (48.48062pt too wide) in paragraph at lines 374--379
+\T1/lmss/m/n/10 (-20) pass_val_countof4 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 374--379
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (48.73062pt too wide) in paragraph at lines 374--379
+\T1/lmss/m/n/10 (-20) pass_val_countof5  
+ []
+
+
+Overfull \hbox (3.04417pt too wide) in paragraph at lines 380--381
+\T1/lmss/m/n/10 (-20) fault=2. 
+ []
+
+
+Overfull \hbox (1.39082pt too wide) in paragraph at lines 380--381
+\T1/lmss/m/n/10 (-20) stricted 
+ []
+
+
+Overfull \hbox (3.29642pt too wide) in paragraph at lines 380--381
+\T1/lmss/m/n/10 (-20) changes 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 382--382
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 382--384
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 384--384
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 384--386
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 384--386
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 384--386
+\T1/lmss/m/n/10 (-20) <15:8> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 384--386
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 384--386
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 386--386
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (13.8316pt too wide) in paragraph at lines 386--388
+[]|\T1/lmss/m/n/10 (-20) Calculated 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 386--388
+\T1/lmss/m/n/10 (-20) <15:0> 
+ []
+
+
+Overfull \hbox (5.35815pt too wide) in paragraph at lines 386--388
+\T1/lmss/m/n/10 (-20) gerN_in. 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 388--388
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 389--389
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.18933pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) LD_REQ. 
+ []
+
+
+Overfull \hbox (1.54749pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) counter 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (19.84239pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) 0000000001 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (13.1506pt too wide) in paragraph at lines 389--392
+\T1/lmss/m/n/10 (-20) SET_CT?|  
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 393--393
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 394--394
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 395--395
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 395--395
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (31.24747pt too wide) in paragraph at lines 395--400
+\T1/lmss/m/n/10 (-20) d_en_cp_bias. 
+ []
+
+
+Overfull \hbox (3.36609pt too wide) in paragraph at lines 395--400
+\T1/lmss/m/n/10 (-20) 1.44mA. 
+ []
+
+
+Overfull \hbox (52.1891pt too wide) in paragraph at lines 395--400
+\T1/lmss/m/n/10 (-20) d_en_cp_mid_bias 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 395--400
+\T1/lmss/m/n/10 (-20) <15:11> 
+ []
+
+
+Overfull \hbox (1.25475pt too wide) in paragraph at lines 395--400
+\T1/lmss/m/n/10 (-20) regmap 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 400--400
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (1.74437pt too wide) in paragraph at lines 400--400
+ []|\T1/lmss/m/n/10 (-20) 0x07FE| 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) d_lpf_c1_trim. 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) d_lpf_c3_trim. 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 400--405
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 405--405
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (3.51428pt too wide) in paragraph at lines 405--405
+ []|\T1/lmss/m/n/10 (-20) 0x0CCF| 
+ []
+
+
+Overfull \hbox (1.55244pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) 0.577K, 
+ []
+
+
+Overfull \hbox (1.30244pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) 1.155K, 
+ []
+
+
+Overfull \hbox (3.53168pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <3>:72, 
+ []
+
+
+Overfull \hbox (8.43167pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <2>:144, 
+ []
+
+
+Overfull \hbox (7.09947pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <1>:288 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (12.16058pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) Vtune/C4. 
+ []
+
+
+Overfull \hbox (3.53168pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <3>:72, 
+ []
+
+
+Overfull \hbox (8.43167pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <2>:144, 
+ []
+
+
+Overfull \hbox (7.09947pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <1>:288 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 405--410
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 411--411
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (18.32462pt too wide) in paragraph at lines 412--412
+ []|\T1/lmss/m/n/10 (-20) SPIWNPLL 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 413--413
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 414--414
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (2.15305pt too wide) in paragraph at lines 414--414
+ []|\T1/lmss/m/n/10 (-20) 0x7FFF| 
+ []
+
+
+Overfull \hbox (2.19948pt too wide) in paragraph at lines 414--415
+\T1/lmss/m/n/10 (-20) <14:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 415--415
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 415--415
+ []|\T1/lmss/m/n/10 (-20) 0x7F00| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 415--418
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (4.89241pt too wide) in paragraph at lines 415--418
+\T1/lmss/m/n/10 (-20) 1111111 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 415--418
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (5.39241pt too wide) in paragraph at lines 415--418
+\T1/lmss/m/n/10 (-20) 0000000 
+ []
+
+
+Overfull \hbox (19.16135pt too wide) in paragraph at lines 415--418
+\T1/lmss/m/n/10 (-20) Start<6:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 419--419
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 419--419
+ []|\T1/lmss/m/n/10 (-20) 0x7F00| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 419--422
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (4.89241pt too wide) in paragraph at lines 419--422
+\T1/lmss/m/n/10 (-20) 1111111 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 419--422
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (5.39241pt too wide) in paragraph at lines 419--422
+\T1/lmss/m/n/10 (-20) 0000000 
+ []
+
+
+Overfull \hbox (19.16135pt too wide) in paragraph at lines 419--422
+\T1/lmss/m/n/10 (-20) Start<6:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 422--422
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 423--423
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 424--424
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 424--424
+ []|\T1/lmss/m/n/10 (-20) 0x01B9| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (1.95503pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) passed? 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 424--429
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 429--429
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 431--431
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) 0000000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 431--434
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 434--434
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (2.03694pt too wide) in paragraph at lines 434--436
+\T1/lmss/m/n/10 (-20) regmap. 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 436--436
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (1.88098pt too wide) in paragraph at lines 436--438
+[]|\T1/lmss/m/n/10 (-20) Provide 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 436--438
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 438--438
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 438--442
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 442--442
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 444--444
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (2.15305pt too wide) in paragraph at lines 444--444
+ []|\T1/lmss/m/n/10 (-20) 0x7FFF| 
+ []
+
+
+Overfull \hbox (2.19948pt too wide) in paragraph at lines 444--445
+\T1/lmss/m/n/10 (-20) <14:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 445--445
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 445--445
+ []|\T1/lmss/m/n/10 (-20) 0x7F00| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 445--448
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (4.89241pt too wide) in paragraph at lines 445--448
+\T1/lmss/m/n/10 (-20) 1111111 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 445--448
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (5.39241pt too wide) in paragraph at lines 445--448
+\T1/lmss/m/n/10 (-20) 0000000 
+ []
+
+
+Overfull \hbox (19.16135pt too wide) in paragraph at lines 445--448
+\T1/lmss/m/n/10 (-20) Start<6:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 448--448
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 448--448
+ []|\T1/lmss/m/n/10 (-20) 0x7F00| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 448--451
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (4.89241pt too wide) in paragraph at lines 448--451
+\T1/lmss/m/n/10 (-20) 1111111 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 448--451
+\T1/lmss/m/n/10 (-20) <14:8> 
+ []
+
+
+Overfull \hbox (5.39241pt too wide) in paragraph at lines 448--451
+\T1/lmss/m/n/10 (-20) 0000000 
+ []
+
+
+Overfull \hbox (19.16135pt too wide) in paragraph at lines 448--451
+\T1/lmss/m/n/10 (-20) Start<6:0>|  
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 451--451
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 452--452
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 454--454
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 454--454
+ []|\T1/lmss/m/n/10 (-20) 0x01B9| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (1.95503pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) passed? 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 454--459
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 459--459
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 460--460
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) 0000000000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 460--463
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 463--463
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (2.03694pt too wide) in paragraph at lines 463--465
+\T1/lmss/m/n/10 (-20) regmap. 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 465--465
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (1.88098pt too wide) in paragraph at lines 465--467
+[]|\T1/lmss/m/n/10 (-20) Provide 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 465--467
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 468--468
+ []|\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 468--472
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 472--472
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 472--476
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 476--476
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (2.67093pt too wide) in paragraph at lines 476--476
+ []|\T1/lmss/m/n/10 (-20) B<15>| 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (7.4289pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) SET_FG 
+ []
+
+
+Overfull \hbox (3.92226pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) again?Is 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (7.71202pt too wide) in paragraph at lines 476--479
+\T1/lmss/m/n/10 (-20) CTUNE? 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 479--479
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 479--479
+ []|\T1/lmss/m/n/10 (-20) 0x01B1| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 479--484
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 484--484
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (19.70456pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) d_enintbias. 
+ []
+
+
+Overfull \hbox (7.55168pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) ((VDDH- 
+ []
+
+
+Overfull \hbox (3.9695pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) Vth)/R) 
+ []
+
+
+Overfull \hbox (13.0565pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) VDD_HV- 
+ []
+
+
+Overfull \hbox (8.3857pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) VDD_LV 
+ []
+
+
+Overfull \hbox (3.22575pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) boosted 
+ []
+
+
+Overfull \hbox (54.52248pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) d_en_ndiv_clk2test. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 484--488
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 489--489
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 489--489
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 489--492
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 492--492
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 492--492
+ []|\T1/lmss/m/n/10 (-20) 0x808B| 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 492--498
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 498--498
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 498--498
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 499--499
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 500--500
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 500--500
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 502--502
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 503--503
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 503--503
+ []|\T1/lmss/m/n/10 (-20) 0x808A| 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 503--509
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 509--509
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 509--513
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 513--513
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (2.67093pt too wide) in paragraph at lines 513--513
+ []|\T1/lmss/m/n/10 (-20) B<15>| 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (7.4289pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) SET_FG 
+ []
+
+
+Overfull \hbox (3.92226pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) again?Is 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (7.71202pt too wide) in paragraph at lines 513--516
+\T1/lmss/m/n/10 (-20) CTUNE? 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 516--516
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 516--516
+ []|\T1/lmss/m/n/10 (-20) 0x01B1| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 516--521
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 522--522
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (19.70456pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) d_enintbias. 
+ []
+
+
+Overfull \hbox (7.55168pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) ((VDDH- 
+ []
+
+
+Overfull \hbox (3.9695pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) Vth)/R) 
+ []
+
+
+Overfull \hbox (13.0565pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) VDD_HV- 
+ []
+
+
+Overfull \hbox (8.3857pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) VDD_LV 
+ []
+
+
+Overfull \hbox (3.22575pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) boosted 
+ []
+
+
+Overfull \hbox (54.52248pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) d_en_ndiv_clk2test. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 522--526
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 526--526
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 526--526
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 528--528
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 528--528
+ []|\T1/lmss/m/n/10 (-20) 0x808B| 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 528--534
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 534--534
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 534--534
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 535--535
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 537--537
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.56483pt too wide) in paragraph at lines 537--537
+ []|\T1/lmss/m/n/10 (-20) DELAY| 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 538--538
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 539--539
+ []|\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 539--539
+ []|\T1/lmss/m/n/10 (-20) 0x808A| 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 539--545
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 545--545
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 545--549
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 549--549
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 549--555
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 556--556
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 556--556
+ []|\T1/lmss/m/n/10 (-20) 0x01B1| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 556--561
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 561--561
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (19.70456pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) d_enintbias. 
+ []
+
+
+Overfull \hbox (7.55168pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) ((VDDH- 
+ []
+
+
+Overfull \hbox (3.9695pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) Vth)/R) 
+ []
+
+
+Overfull \hbox (13.0565pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) VDD_HV- 
+ []
+
+
+Overfull \hbox (8.3857pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) VDD_LV 
+ []
+
+
+Overfull \hbox (3.22575pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) boosted 
+ []
+
+
+Overfull \hbox (54.52248pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) d_en_ndiv_clk2test. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 561--565
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 565--565
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 565--565
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (4.88666pt too wide) in paragraph at lines 565--568
+\T1/lmss/m/n/10 (-20) CTUNE, 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 565--568
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (12.80986pt too wide) in paragraph at lines 568--568
+ []|\T1/lmss/m/n/10 (-20) OUTSIDE| 
+ []
+
+
+Overfull \hbox (2.42499pt too wide) in paragraph at lines 568--568
+ []|\T1/lmss/m/n/10 (-20) 0x0FFE| 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) d_lpf_c1_trim. 
+ []
+
+
+Overfull \hbox (33.20746pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) d_lpf_c3_trim. 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (14.4401pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) <1>:30pF- 
+ []
+
+
+Overfull \hbox (7.40555pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) and<0>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 568--574
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 574--574
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (63.73256pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) EN_VCOAUTOTUNE. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (10.73407pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) CT_REQ. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) <14:5> 
+ []
+
+
+Overfull \hbox (20.09239pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) 0000010000 
+ []
+
+
+Overfull \hbox (24.24348pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) FREF_DIVN 
+ []
+
+
+Overfull \hbox (45.4335pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) (2*FREF_DIVN)? 
+ []
+
+
+Overfull \hbox (8.18304pt too wide) in paragraph at lines 574--578
+\T1/lmss/m/n/10 (-20) SET_CT 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 579--579
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (36.05038pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) EN_FUNCGEN. 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (14.06851pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) EN_MOD. 
+ []
+
+
+Overfull \hbox (1.40988pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) PWDN. 
+ []
+
+
+Overfull \hbox (2.23459pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) Enables 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (8.21109pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) SET_FG. 
+ []
+
+
+Overfull \hbox (6.88976pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) ger(Sync 
+ []
+
+
+Overfull \hbox (3.73204pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) pulse)at 
+ []
+
+
+Overfull \hbox (1.44536pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) Change 
+ []
+
+
+Overfull \hbox (11.84773pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) CWLOCK 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) <14:7> 
+ []
+
+
+Overfull \hbox (10.0424pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) 00000001 
+ []
+
+
+Overfull \hbox (12.40735pt too wide) in paragraph at lines 579--585
+\T1/lmss/m/n/10 (-20) FG_NDIV 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 585--585
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (1.74484pt too wide) in paragraph at lines 585--585
+ []|\T1/lmss/m/n/10 (-20) 0x01B1| 
+ []
+
+
+Overfull \hbox (58.23656pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) EN_SDM_MASTER. 
+ []
+
+
+Overfull \hbox (1.22733pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) Needed 
+ []
+
+
+Overfull \hbox (27.11977pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) EN_BYPASS. 
+ []
+
+
+Overfull \hbox (52.7202pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) INV_VCO_CLOCK. 
+ []
+
+
+Overfull \hbox (77.95732pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) INV_DIVRATIO_CLOCK. 
+ []
+
+
+Overfull \hbox (25.66103pt too wide) in paragraph at lines 585--590
+\T1/lmss/m/n/10 (-20) ger_delay_in. 
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 590--590
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (19.70456pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) d_enintbias. 
+ []
+
+
+Overfull \hbox (7.55168pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) ((VDDH- 
+ []
+
+
+Overfull \hbox (3.9695pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) Vth)/R) 
+ []
+
+
+Overfull \hbox (13.0565pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) VDD_HV- 
+ []
+
+
+Overfull \hbox (8.3857pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) VDD_LV 
+ []
+
+
+Overfull \hbox (3.22575pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) boosted 
+ []
+
+
+Overfull \hbox (54.52248pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) d_en_ndiv_clk2test. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 590--594
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (13.96756pt too wide) in paragraph at lines 594--594
+ \T1/lmss/m/n/10 (-20) GLESYNC 
+ []
+
+
+Overfull \hbox (2.83366pt too wide) in paragraph at lines 594--594
+ []|\T1/lmss/m/n/10 (-20) 0xFFFF| 
+ []
+
+
+Overfull \hbox (4.88666pt too wide) in paragraph at lines 594--597
+\T1/lmss/m/n/10 (-20) CTUNE, 
+ []
+
+
+Overfull \hbox (8.18202pt too wide) in paragraph at lines 594--597
+\T1/lmss/m/n/10 (-20) CTUNE?|  
+ []
+
+
+Overfull \hbox (14.91957pt too wide) in paragraph at lines 597--597
+ []|\T1/lmss/m/n/10 (-20) RXRFINIT| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 597--597
+ []|\T1/lmss/m/n/10 (-20) 0x6E00| 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 597--600
+\T1/lmss/m/n/10 (-20) <11:10> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 597--600
+\T1/lmss/m/n/10 (-20) <14:12> 
+ []
+
+
+Overfull \hbox (14.91957pt too wide) in paragraph at lines 601--601
+ []|\T1/lmss/m/n/10 (-20) RXRFINIT| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 601--601
+ []|\T1/lmss/m/n/10 (-20) 0x00FF| 
+ []
+
+
+Overfull \hbox (14.91957pt too wide) in paragraph at lines 603--603
+ []|\T1/lmss/m/n/10 (-20) RXRFINIT| 
+ []
+
+
+Overfull \hbox (4.60309pt too wide) in paragraph at lines 603--605
+\T1/lmss/m/n/10 (-20) changed 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 605--605
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (11.62532pt too wide) in paragraph at lines 605--606
+ []|\T1/lmss/m/n/10 (-20) B<11:0>, 
+ []
+
+
+Overfull \hbox (15.19312pt too wide) in paragraph at lines 605--606
+ \T1/lmss/m/n/10 (-20) B<15:12>| 
+ []
+
+
+Overfull \hbox (5.85516pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) 228Ohm 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (7.41052pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <3>:NU, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <1>:128f, 
+ []
+
+
+Overfull \hbox (5.19386pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <0>:64f 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (10.87605pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <0>:141f. 
+ []
+
+
+Overfull \hbox (4.60309pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) changed 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (1.55244pt too wide) in paragraph at lines 606--610
+\T1/lmss/m/n/10 (-20) 0.511K, 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 610--610
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (2.12401pt too wide) in paragraph at lines 610--611
+ []|\T1/lmss/m/n/10 (-20) 0x40F3, 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 610--611
+ \T1/lmss/m/n/10 (-20) 0x4FF3| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) 0x40F3 
+ []
+
+
+Overfull \hbox (5.60516pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) 155Ohm 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (7.41052pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) <7>:NU, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) <5>:128f, 
+ []
+
+
+Overfull \hbox (5.97606pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) <4>:64f. 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (37.8878pt too wide) in paragraph at lines 611--615
+\T1/lmss/m/n/10 (-20) 0.25pF.<15:12> 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 616--618
+\T1/lmss/m/n/10 (-20) 0x4FF3 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 616--618
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 616--618
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (1.03705pt too wide) in paragraph at lines 616--618
+\T1/lmss/m/n/10 (-20) creased 
+ []
+
+
+Overfull \hbox (9.23065pt too wide) in paragraph at lines 616--618
+\T1/lmss/m/n/10 (-20) changed?|  
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 618--618
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (4.43828pt too wide) in paragraph at lines 618--619
+ []|\T1/lmss/m/n/10 (-20) 0xCA40, 
+ []
+
+
+Overfull \hbox (3.10608pt too wide) in paragraph at lines 618--619
+ \T1/lmss/m/n/10 (-20) 0xCA43| 
+ []
+
+
+Overfull \hbox (3.10608pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) 0xCA40 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) <11:10> 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) <7>:8.18K, 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) <6>:4.09K, 
+ []
+
+
+Overfull \hbox (66.09431pt too wide) in paragraph at lines 619--624
+\T1/lmss/m/n/10 (-20) <5>:2.04K,<4>:1.02K  
+ []
+
+
+Overfull \hbox (3.10608pt too wide) in paragraph at lines 625--627
+\T1/lmss/m/n/10 (-20) 0xCA43 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 625--627
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (1.03705pt too wide) in paragraph at lines 625--627
+\T1/lmss/m/n/10 (-20) creased 
+ []
+
+
+Overfull \hbox (9.23065pt too wide) in paragraph at lines 625--627
+\T1/lmss/m/n/10 (-20) changed?|  
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 628--628
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (3.3785pt too wide) in paragraph at lines 628--628
+ []|\T1/lmss/m/n/10 (-20) 0x0A0A| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 628--632
+\T1/lmss/m/n/10 (-20) <10:8> 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 632--632
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (3.10608pt too wide) in paragraph at lines 632--632
+ []|\T1/lmss/m/n/10 (-20) 0x00CA| 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 632--637
+\T1/lmss/m/n/10 (-20) <7>:8.18K, 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 632--637
+\T1/lmss/m/n/10 (-20) <6>:4.09K, 
+ []
+
+
+Overfull \hbox (66.09431pt too wide) in paragraph at lines 632--637
+\T1/lmss/m/n/10 (-20) <5>:2.04K,<4>:1.02K 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 632--637
+\T1/lmss/m/n/10 (-20) <15:8> 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 637--637
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (0.79181pt too wide) in paragraph at lines 637--637
+ []|\T1/lmss/m/n/10 (-20) 0x130F| 
+ []
+
+
+Overfull \hbox (0.95517pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) 56Ohm 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (7.41052pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <3>:NU, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <2>:400f, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <1>:200f, 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <7>:2K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <6>:4K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <5>:8K, 
+ []
+
+
+Overfull \hbox (9.0051pt too wide) in paragraph at lines 637--640
+\T1/lmss/m/n/10 (-20) <4>:16K|  
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 640--640
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (5.28365pt too wide) in paragraph at lines 640--640
+ []|\T1/lmss/m/n/10 (-20) 0x0DCA| 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) <7>:8.18K, 
+ []
+
+
+Overfull \hbox (17.95949pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) <6>:4.09K, 
+ []
+
+
+Overfull \hbox (66.09431pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) <5>:2.04K,<4>:1.02K 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (2.96957pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) throuhg 
+ []
+
+
+Overfull \hbox (1.54713pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) scheme. 
+ []
+
+
+Overfull \hbox (0.95517pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) 56Ohm 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (2.96957pt too wide) in paragraph at lines 640--647
+\T1/lmss/m/n/10 (-20) through 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 647--647
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (7.41052pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <3>:NU, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <2>:400f, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <1>:200f, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <7>:2K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <6>:4K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <5>:8K, 
+ []
+
+
+Overfull \hbox (8.65509pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <4>:16K 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.60516pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) 155Ohm 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (8.43167pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <11:10>: 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (12.31052pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <15>:NU, 
+ []
+
+
+Overfull \hbox (16.32605pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <13>:128f, 
+ []
+
+
+Overfull \hbox (10.09386pt too wide) in paragraph at lines 647--651
+\T1/lmss/m/n/10 (-20) <12>:64f|  
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 652--652
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (2.96957pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) throuhg 
+ []
+
+
+Overfull \hbox (1.54713pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) scheme. 
+ []
+
+
+Overfull \hbox (12.3616pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) trimmable 
+ []
+
+
+Overfull \hbox (2.96957pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) through 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (12.31052pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <11>:NU, 
+ []
+
+
+Overfull \hbox (16.32605pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <10>:400f, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <9>:200f, 
+ []
+
+
+Overfull \hbox (24.44167pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) 100f<7>:2K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <6>:4K, 
+ []
+
+
+Overfull \hbox (5.4373pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <5>:8K, 
+ []
+
+
+Overfull \hbox (44.16074pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <4>:16K11>:NU, 
+ []
+
+
+Overfull \hbox (16.32605pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <10>:400f, 
+ []
+
+
+Overfull \hbox (11.42606pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <9>:200f, 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (10.3373pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <15>:2K, 
+ []
+
+
+Overfull \hbox (10.3373pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <14>:4K, 
+ []
+
+
+Overfull \hbox (10.3373pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <13>:8K, 
+ []
+
+
+Overfull \hbox (13.90509pt too wide) in paragraph at lines 652--656
+\T1/lmss/m/n/10 (-20) <12>:16K|  
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 656--656
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 657--657
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (11.31299pt too wide) in paragraph at lines 658--658
+ []|\T1/lmss/m/n/10 (-20) RXIFINIT| 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 659--659
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (18.88962pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 112.5MSPS 
+ []
+
+
+Overfull \hbox (5.99966pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8GHz 
+ []
+
+
+Overfull \hbox (9.89966pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8GHz/ 
+ []
+
+
+Overfull \hbox (1.5204pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 1=div2, 
+ []
+
+
+Overfull \hbox (5.99966pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8GHz 
+ []
+
+
+Overfull \hbox (36.96384pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 1=10.8+10.8/4, 
+ []
+
+
+Overfull \hbox (6.71947pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 0=10.8+ 
+ []
+
+
+Overfull \hbox (16.72565pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8/6(Use 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (5.99966pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8GHz 
+ []
+
+
+Overfull \hbox (15.09297pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) fault:0111) 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (3.55446pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) CTUNE 
+ []
+
+
+Overfull \hbox (9.6709pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) (10.8GHz 
+ []
+
+
+Overfull \hbox (18.83089pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) 10.8GHz/4) 
+ []
+
+
+Overfull \hbox (15.09297pt too wide) in paragraph at lines 659--666
+\T1/lmss/m/n/10 (-20) fault:0111) 
+ []
+
+
+Overfull \hbox (6.61743pt too wide) in paragraph at lines 667--669
+\T1/lmss/m/n/10 (-20) 80MSPS 
+ []
+
+
+Overfull \hbox (1.5204pt too wide) in paragraph at lines 667--669
+\T1/lmss/m/n/10 (-20) 1=div2, 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 670--670
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 670--670
+ []|\T1/lmss/m/n/10 (-20) 0x2E93| 
+ []
+
+
+Overfull \hbox (3.3369pt too wide) in paragraph at lines 670--678
+[]|\T1/lmss/m/n/10 (-20) Remove 
+ []
+
+
+Overfull \hbox (10.70058pt too wide) in paragraph at lines 670--678
+\T1/lmss/m/n/10 (-20) RFICINIT 
+ []
+
+
+Overfull \hbox (19.03978pt too wide) in paragraph at lines 670--678
+\T1/lmss/m/n/10 (-20) CLDOINIT) 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 670--678
+\T1/lmss/m/n/10 (-20) 0x2E80 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 670--678
+\T1/lmss/m/n/10 (-20) <13:12> 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 678--678
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 679--679
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 680--680
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 681--681
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (5.82751pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) INT3out 
+ []
+
+
+Overfull \hbox (68.44905pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) 0.9V/0.975V(Default:0) 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) <11:8> 
+ []
+
+
+Overfull \hbox (15.09297pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) fault:0100) 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) <15:12> 
+ []
+
+
+Overfull \hbox (1.34004pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) FLREF- 
+ []
+
+
+Overfull \hbox (15.87297pt too wide) in paragraph at lines 681--685
+\T1/lmss/m/n/10 (-20) fault:0110)|  
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 686--686
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (15.09297pt too wide) in paragraph at lines 686--689
+\T1/lmss/m/n/10 (-20) fault:0111) 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 686--689
+\T1/lmss/m/n/10 (-20) <13:12> 
+ []
+
+
+Overfull \hbox (5.29298pt too wide) in paragraph at lines 686--689
+\T1/lmss/m/n/10 (-20) fault:01) 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 686--689
+\T1/lmss/m/n/10 (-20) <15:14> 
+ []
+
+
+Overfull \hbox (6.07298pt too wide) in paragraph at lines 686--689
+\T1/lmss/m/n/10 (-20) fault:01)|  
+ []
+
+
+Overfull \hbox (22.88257pt too wide) in paragraph at lines 689--689
+ []|\T1/lmss/m/n/10 (-20) RXADCINIT| 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 689--689
+ []|\T1/lmss/m/n/10 (-20) 0xE410| 
+ []
+
+
+Overfull \hbox (0.63948pt too wide) in paragraph at lines 689--694
+\T1/lmss/m/n/10 (-20) <11:9> 
+ []
+
+
+Overfull \hbox (7.78003pt too wide) in paragraph at lines 689--694
+\T1/lmss/m/n/10 (-20) VCASCP 
+ []
+
+
+Overfull \hbox (18.4574pt too wide) in paragraph at lines 689--694
+\T1/lmss/m/n/10 (-20) log(Default: 
+ []
+
+
+Overfull \hbox (40.84941pt too wide) in paragraph at lines 694--694
+ []|\T1/lmss/m/n/10 (-20) RXADCENABLE| 
+ []
+
+
+Overfull \hbox (32.88641pt too wide) in paragraph at lines 696--696
+ []|\T1/lmss/m/n/10 (-20) RXRFENABLE| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 696--701
+\T1/lmss/m/n/10 (-20) 0x623C 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 696--701
+\T1/lmss/m/n/10 (-20) 0x663C 
+ []
+
+
+Overfull \hbox (3.10608pt too wide) in paragraph at lines 696--701
+\T1/lmss/m/n/10 (-20) 0x6A3C 
+ []
+
+
+Overfull \hbox (2.42499pt too wide) in paragraph at lines 696--701
+\T1/lmss/m/n/10 (-20) 0x6E3C 
+ []
+
+
+Overfull \hbox (1.06375pt too wide) in paragraph at lines 696--701
+\T1/lmss/m/n/10 (-20) 0x6E00|  
+ []
+
+
+Overfull \hbox (29.27983pt too wide) in paragraph at lines 701--701
+ []|\T1/lmss/m/n/10 (-20) RXIFENABLE| 
+ []
+
+
+Overfull \hbox (10.29312pt too wide) in paragraph at lines 701--701
+ []|\T1/lmss/m/n/10 (-20) B<11:0>| 
+ []
+
+
+Overfull \hbox (1.87305pt too wide) in paragraph at lines 701--704
+\T1/lmss/m/n/10 (-20) 0x1FFF 
+ []
+
+
+Overfull \hbox (29.27983pt too wide) in paragraph at lines 705--705
+ []|\T1/lmss/m/n/10 (-20) RXIFENABLE| 
+ []
+
+
+Overfull \hbox (10.29312pt too wide) in paragraph at lines 705--705
+ []|\T1/lmss/m/n/10 (-20) B<11:0>| 
+ []
+
+
+Overfull \hbox (1.87305pt too wide) in paragraph at lines 705--708
+\T1/lmss/m/n/10 (-20) 0x1FFF 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 708--708
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (2.4532pt too wide) in paragraph at lines 708--710
+\T1/lmss/m/n/10 (-20) (MIPI?) 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 710--710
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 711--711
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 714--714
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 716--716
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (9.47087pt too wide) in paragraph at lines 717--717
+ []|\T1/lmss/m/n/10 (-20) MIPICFG| 
+ []
+
+
+Overfull \hbox (0.81375pt too wide) in paragraph at lines 717--721
+\T1/lmss/m/n/10 (-20) 0x00E4 
+ []
+
+
+Overfull \hbox (30.437pt too wide) in paragraph at lines 721--721
+ []|\T1/lmss/m/n/10 (-20) MIPIANAINIT| 
+ []
+
+
+Overfull \hbox (5.36383pt too wide) in paragraph at lines 721--731
+[]|\T1/lmss/m/n/10 (-20) 3.6Gbps: 
+ []
+
+
+Overfull \hbox (3.24132pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) 0xD3E3 
+ []
+
+
+Overfull \hbox (15.85599pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) ...Gireesh)) 
+ []
+
+
+Overfull \hbox (0.86868pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) ables11 
+ []
+
+
+Overfull \hbox (44.97296pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_mode_diva. 
+ []
+
+
+Overfull \hbox (32.79948pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_csi2_clk. 
+ []
+
+
+Overfull \hbox (59.64636pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_csi2_eq_mode. 
+ []
+
+
+Overfull \hbox (33.12578pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_ldo_1p1. 
+ []
+
+
+Overfull \hbox (36.52888pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_mipi_iref. 
+ []
+
+
+Overfull \hbox (49.73898pt too wide) in paragraph at lines 721--731
+\T1/lmss/m/n/10 (-20) d_en_mipi_divider|  
+ []
+
+
+Overfull \hbox (30.437pt too wide) in paragraph at lines 731--731
+ []|\T1/lmss/m/n/10 (-20) MIPIANAINIT| 
+ []
+
+
+Overfull \hbox (5.36383pt too wide) in paragraph at lines 731--736
+[]|\T1/lmss/m/n/10 (-20) 3.6Gbps: 
+ []
+
+
+Overfull \hbox (15.85599pt too wide) in paragraph at lines 731--736
+\T1/lmss/m/n/10 (-20) ...Gireesh)) 
+ []
+
+
+Overfull \hbox (5.53947pt too wide) in paragraph at lines 731--736
+\T1/lmss/m/n/10 (-20) <14:10> 
+ []
+
+
+Overfull \hbox (8.1892pt too wide) in paragraph at lines 731--736
+\T1/lmss/m/n/10 (-20) 3.6Gbps? 
+ []
+
+
+Overfull \hbox (30.437pt too wide) in paragraph at lines 736--736
+ []|\T1/lmss/m/n/10 (-20) MIPIANAINIT| 
+ []
+
+
+Overfull \hbox (5.39313pt too wide) in paragraph at lines 736--736
+ []|\T1/lmss/m/n/10 (-20) B<3:0>| 
+ []
+
+
+Overfull \hbox (30.437pt too wide) in paragraph at lines 738--738
+ []|\T1/lmss/m/n/10 (-20) MIPIANAINIT| 
+ []
+
+
+Overfull \hbox (1.41484pt too wide) in paragraph at lines 738--742
+\T1/lmss/m/n/10 (-20) 0x001A 
+ []
+
+
+Overfull \hbox (1.37979pt too wide) in paragraph at lines 738--742
+\T1/lmss/m/n/10 (-20) Marked 
+ []
+
+
+Overfull \hbox (4.16705pt too wide) in paragraph at lines 742--742
+ []|\T1/lmss/m/n/10 (-20) MIPIEN| 
+ []
+
+
+Overfull \hbox (9.66617pt too wide) in paragraph at lines 742--744
+\T1/lmss/m/n/10 (-20) sion.Even 
+ []
+
+
+Overfull \hbox (16.16022pt too wide) in paragraph at lines 742--744
+\T1/lmss/m/n/10 (-20) datas.Clear 
+ []
+
+
+Overfull \hbox (4.16705pt too wide) in paragraph at lines 744--744
+ []|\T1/lmss/m/n/10 (-20) MIPIEN| 
+ []
+
+
+Overfull \hbox (4.26875pt too wide) in paragraph at lines 745--748
+\T1/lmss/m/n/10 (-20) 0x0003? 
+ []
+
+
+Overfull \hbox (17.0291pt too wide) in paragraph at lines 748--748
+ []|\T1/lmss/m/n/10 (-20) LOOUTEN 
+ []
+
+
+Overfull \hbox (17.0291pt too wide) in paragraph at lines 750--750
+ []|\T1/lmss/m/n/10 (-20) LOOUTEN 
+ []
+
+
+Overfull \hbox (17.0291pt too wide) in paragraph at lines 752--752
+ []|\T1/lmss/m/n/10 (-20) LOOUTEN 
+ []
+
+
+Overfull \hbox (17.0291pt too wide) in paragraph at lines 753--753
+ []|\T1/lmss/m/n/10 (-20) LOOUTEN 
+ []
+
+
+Overfull \hbox (19.4794pt too wide) in paragraph at lines 754--754
+ []|\T1/lmss/m/n/10 (-20) LOOUTDIS 
+ []
+
+
+Overfull \hbox (19.4794pt too wide) in paragraph at lines 756--756
+ []|\T1/lmss/m/n/10 (-20) LOOUTDIS 
+ []
+
+
+Overfull \hbox (67.527pt too wide) in paragraph at lines 757--757
+ []|\T1/lmss/m/n/10 (-20) CASCADE_LOOUTEN| 
+ []
+
+
+Overfull \hbox (1.47243pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) 0x00C3 
+ []
+
+
+Overfull \hbox (11.45532pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) B<6,1,0> 
+ []
+
+
+Overfull \hbox (24.03937pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) PLL1CLKEN 
+ []
+
+
+Overfull \hbox (3.83313pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) B<2,0> 
+ []
+
+
+Overfull \hbox (25.61162pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) B<7>|B<4> 
+ []
+
+
+Overfull \hbox (9.59537pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) FANOUT 
+ []
+
+
+Overfull \hbox (49.28773pt too wide) in paragraph at lines 757--760
+\T1/lmss/m/n/10 (-20) CADE_LOOUTEN|  
+ []
+
+)
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 1136.
+(pdftex.def)             Requested size: 113.80214pt x 25.45573pt.
+ [8
+
+]
+\tf@nav=\write6
+\openout6 = `Steradian_example.nav'.
+
+\tf@toc=\write7
+\openout7 = `Steradian_example.toc'.
+
+\tf@snm=\write8
+\openout8 = `Steradian_example.snm'.
+
+ (Steradian_example.aux) ) 
+Here is how much of TeX's memory you used:
+ 28847 strings out of 475385
+ 570201 string characters out of 2786710
+ 2098187 words of memory out of 3000000
+ 49481 multiletter control sequences out of 15000+600000
+ 523011 words of font info for 108 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 128i,16n,122p,1016b,516s stack positions out of 10000i,1000n,20000p,200000b,80000s
+{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ts1.en
+c}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}<C:/Program Files/MiKTe
+X/fonts/type1/public/lm/lmss10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/
+lm/lmss8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmss9.pfb><C:/Progr
+am Files/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Program Files/MiKTeX/fon
+ts/type1/public/lm/lmtt10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfo
+nts/symbols/msam10.pfb>
+Output written on Steradian_example.pdf (8 pages, 563127 bytes).
+PDF statistics:
+ 119 PDF objects out of 1000 (max. 8388607)
+ 26 named destinations out of 1000 (max. 500000)
+ 32826 words of extra memory for PDF output out of 35830 (max. 10000000)
+

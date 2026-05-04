@@ -1,0 +1,353 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames*,x11names*}{xcolor}
+%
+\documentclass[
+  10pt,
+  ignorenonframetext,
+  aspectratio=169]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{array}
+
+\newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+
+\usepackage{booktabs}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, 
+                calc, 
+                positioning,
+                quotes}
+
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+  \usepackage{amsmath}
+
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+
+\fi
+\usetheme[]{cambridgeus}
+\usecolortheme{spruce}
+\usefonttheme{professionalfonts}
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\setbeamertemplate{blocks}[rounded][shadow=true]
+%\usepackage{ragged2e}\title{TE TM Hybrid Modes}
+%\author[Dr. James]{Dr. James}
+\institute[Steradian Semi]{Steradian Semiconductors}
+%\pgfdeclareimage[height=1cm]{stslogo}{Logo.pdf}
+%\logo{\pgfuseimage{stslogo}}
+
+\setbeamercolor{title}{bg=red!65!black,fg=white}
+
+\makeatletter
+\setbeamertemplate{footline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=1ex,dp=1ex,center]{author in head/foot}%
+    \usebeamerfont{author in head/foot}
+        \insertshortauthor\expandafter\beamer@ifempty\expandafter{\beamer@shortinstitute}{}{~~(\insertshortinstitute)}
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=1ex,dp=1ex,center]{title in head/foot}%
+    \usebeamerfont{title in head/foot}Confidential Information
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.333333\paperwidth,ht=1ex,dp=1ex,right]{date in head/foot}%
+    \usebeamerfont{date in head/foot}\insertshortdate{}\hspace*{2em}
+    \insertframenumber{} / \inserttotalframenumber\hspace*{2ex} 
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+\makeatother
+
+%\newlength\tmplengthA
+%\newlength\tmplengthB
+%\newcommand{\formule}[2]{%
+%    \setlength{\tmplengthA}{.3\linewidth}
+%    \setlength{\tmplengthB}{.66\linewidth}
+%    \par\noindent\begin{minipage}{\tmplengthA}
+%    \setlength\abovedisplayskip{0pt}
+%    \setlength\belowdisplayskip{0pt}
+%    \setlength\abovedisplayshortskip{0pt}
+%    \setlength\belowdisplayshortskip{0pt}
+%    \begin{align}
+%        \vphantom{\ddag}#1
+%    \end{align}\null\end{minipage}\hfill\begin{minipage}{\tmplengthB}
+%        \noindent\vphantom{\ddag}#2
+%    \end{minipage}\par}
+
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage{eso-pic}
+\AddToShipoutPictureFG{% Add picture to background of every page
+  \AtPageLowerLeft{\includegraphics[width=0.26\textwidth]{images/logo}
+}}
+
+\definecolor{STSgreen}{rgb}{0.1922, 0.3569, 0.3961}
+\setbeamercolor{footlinecolor}{fg=white,bg=STSgreen}
+
+%\setbeamercolor*{footline}{fg=orange,bg=black} 
+\setbeamerfont{title in head/foot}{series=\bfseries, size=\fontsize{9}{10}\selectfont}
+
+% https://tex.stackexchange.com/questions/56300/how-can-i-vertically-align-a-beamercolorbox
+\setbeamertemplate{footline}{%
+\hbox{%
+\begin{beamercolorbox}[wd=.26\textwidth,ht=10.7ex,left,leftskip=2ex]{title in head/foot}%
+    %\hspace{0.3\textwidth}\vbox to10.7ex{\vfil\hbox{\usebeamerfont{title in head/foot}}\vfil}%
+\end{beamercolorbox}%
+\begin{beamercolorbox}[wd=.18\textwidth,ht=10.7ex,left]{date in head/foot}%
+    \vbox to10.7ex{\vfil\hbox{\fontsize{7}{8}\selectfont\bfseries\textcolor{white}{Confidential Information}}\vfil}%
+\end{beamercolorbox}%
+\begin{beamercolorbox}[wd=.56\textwidth,ht=10.7ex,right,rightskip=2ex]{date in head/foot}%
+    \vbox to10.7ex{\vfil\hbox{\usebeamerfont{title in head/foot}\textcolor{white}{CMOS MMIC for Sensing, Radar and Communication}}\vfil}%
+\end{beamercolorbox}}%
+}
+
+\definecolor{STSgreen}{rgb}{0.1922, 0.3569, 0.3961} % UBC Blue (primary)
+\definecolor{STSblue}{rgb}{0.1255, 0.2196, 0.3922} % UBC Blue (primary)
+\colorlet{LightSTSgreen}{STSgreen!11!} % secondary
+
+\setbeamercolor{palette primary}{bg=STSgreen,fg=STSblue}
+\setbeamercolor{palette secondary}{bg=STSgreen,fg=STSblue}
+\setbeamercolor{palette tertiary}{bg=STSgreen,fg=STSblue}
+\setbeamercolor{palette quaternary}{bg=STSgreen,fg=STSblue}
+\setbeamercolor{structure}{fg=STSblue} % itemize, enumerate, etc
+\setbeamercolor{section in toc}{fg=STSblue} % TOC sections
+
+% Override palette coloring with secondary
+\setbeamercolor{subsection in head/foot}{bg=LightSTSgreen,fg=STSblue}
+\setbeamerfont{title}{series=\bfseries,parent=structure}
+\setbeamerfont{frametitle}{series=\bfseries,parent=structure}
+
+\setbeamertemplate{headline}
+{
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.65ex,dp=1.5ex,center]{section in head/foot}%
+    \usebeamerfont{section in head/foot}\insertsectionhead\hspace*{2ex}
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.5\paperwidth,ht=2.65ex,dp=1.5ex,center]{subsection in head/foot}%
+    \usebeamerfont{subsection in head/foot}\hspace*{2ex}\insertsubsectionhead
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+%\definecolor{lightbeige}{rgb}{255, 251, 241}
+%\setbeamercolor{frametitle}{bg=lightbeige}
+
+%\defbeamertemplate*{title page}{customized}[1][]
+%{
+%  \vspace{0.05\paperheight}
+%  \usebeamerfont{title}\textbf{\inserttitle}
+%  \par
+%  \vspace{0.02\paperheight}
+%  \usebeamerfont{subtitle}{\insertsubtitle}
+%  \par
+%  \vspace{0.05\paperheight}
+%  \normalsize{{\insertauthor}}
+%  \par
+%  \tiny{{\insertdate}}
+%}
+
+\usepackage[makeroom]{cancel}
+\usepackage{array}
+\usepackage{colortbl}
+\newcommand{\formule}[2]{
+    \par\medskip\noindent%
+    \begin{tabular*}{\linewidth}{@{}
+    >{\centering}p{\dimexpr0.50\linewidth-2\tabcolsep}
+                               m{\dimexpr0.50\linewidth-2\tabcolsep}
+                            @{}}
+    #1   &   \cellcolor{blue!25}#2  
+    \end{tabular*}\par\medskip\noindent}
+
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Radar single chip processing stack},
+  pdfauthor={Sumeer Bhatara},
+  colorlinks=true,
+  linkcolor=Maroon,
+  filecolor=Maroon,
+  citecolor=Blue,
+  urlcolor=blue,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, arrows, shadows}
+
+\title{Radar single chip processing stack}
+\author{Sumeer Bhatara}
+\date{3, July 2021}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{RFIC configuration}
+\protect\hypertarget{rfic-configuration}{}
+\begin{itemize}
+\item
+  RFIC is configured with bandwidth \(2000\text{ }\mathrm{MHz}\) and
+  ramp to ramp time is \(36.1\text{ }\mu\mathrm{s}\)
+\item
+  Only 4 real ADC channels are enabled (due to a limitation in the 2.0
+  verison of silicon)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Frame configuration}
+\protect\hypertarget{frame-configuration}{}
+\begin{itemize}
+\item
+  Frame is configured as follows: \(N_{samples} = 1024\),
+  \(N_{ramps} = 64\), all 4 transmitters are used with 1 TX per ramp in
+  an interleaved fashion i.e., TX0, TX1, TX2, TX3, TX0, TX1, TX2, TX3,
+  \ldots, and data is collected from all 4 receivers
+\item
+  Data collected from SVR4414 is in time domain format
+\item
+  Data is only real i.e., imaginary values from the samples are ignored
+  when processing
+\item
+  The data is read using SPI and it is stored as
+  \(1024 \times 4 \times 64\) complex samples. Each sample is of int16
+  type
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile,fragile]{Processing steps}
+\protect\hypertarget{processing-steps}{}
+\begin{center}
+    \begin{tikzpicture}[scale=0.5, transform shape, xshift=-5cm]
+        \tikzstyle{materia}=[draw, fill=blue!20, text width=6.0em, text centered,
+                             minimum height=1.5em,drop shadow]
+        \tikzstyle{box} = [materia, text width=8em, minimum width=10em,
+                           minimum height=5em, drop shadow]
+        \tikzstyle{arr} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{line} = [draw, thick, color=black!50, -latex']
+        \tikzstyle{linelight} = [draw, thick, color=black!20]
+        
+        \newcommand{\practica}[2]{node (p#1) [box] {#2}}
+  
+        % Draw diagram elements
+        \path \practica {1}{Range FFT};
+        \path (p1.east)+(3.0,0.0) \practica{2}{Range Cal};
+        \path (p2.east)+(3.0,0.0) \practica{3}{MIMO demod};
+        \path (p3.east)+(3.0,0.0) \practica{4}{Phase magnitude cal};
+        \path (p4.east)+(3.0,0.0) \practica{5}{Doppler $\mathrm{FFT_{128}}$};
+        \path (p5.south)+(0.0,-4.0) \practica{6}{RX FFT16};
+        \path (p6.west)+(-3.0,0.0) \practica{7}{CFAR detection};    
+        \path (p7.west)+(-3.0,0.0) \practica{8}{Doppler correction};
+        \path (p8.west)+(-3.0,0.0) \practica{9}{AoA estimation};
+        \path [line] (p9.west) -- +(-1.0,0.0) -- +(-1.0,-2.0) node (h1) {};
+        \node (h2) [below=0.05cm of h1] {\textcolor{black}{$\{R_k,D_k,Az_k,El_k\}$}};
+                
+        % Draw arrows between elements
+        \path [arr] (p1.east) -- (p2.west);
+        \path [arr] (p2.east) -- (p3.west);
+        \path [arr] (p3.east) -- (p4.west);
+        \path [arr] (p4.east) -- (p5.west);
+        \path [arr] (p5.south) -- (p6.north);
+        \path [arr] (p6.west) -- (p7.east);
+        \path [arr] (p7.west) -- (p8.east);
+        \path [arr] (p8.west) -- (p9.east);
+
+        \path [linelight] (p1.east) +(0.5,0.0) -- +(0.5,1.8) node (t1) {}; 
+        \node (t2) [above=0.01cm of t1] {\textcolor{black}{Range = $512$, RX = $4$, Ramp = $64$}};
+        
+    \end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Test setup}
+\protect\hypertarget{test-setup}{}
+\begin{itemize}
+\tightlist
+\item
+  A corner reflector (CR) was placed about \(1\text{ }\mathrm{m}\) from
+  the radar unit and 10 frames was collected using the visualizer
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Calibration files}
+\protect\hypertarget{calibration-files}{}
+\begin{itemize}
+\item
+  For a single chip, the range calibration is not needed. The range
+  calibration values used in the stack is 0.
+\item
+  Phase magnitude cal is needed to align the sensor phases so that an
+  object at boresight appears at boresight. The first frame of the data
+  is used for phase magnitude cal
+\end{itemize}
+\end{frame}
+
+\end{document}

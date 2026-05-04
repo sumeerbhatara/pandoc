@@ -1,0 +1,16 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.3.31) (preloaded format=pdflatex 2024.4.22)  22 APR 2024 23:47
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./letter_RERA.tex
+(letter_RERA.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-03-14>
+
+! pdflatex: security risk: running with elevated privileges
+
+! Sorry, but C:\PROGRA~1\MiKTeX\miktex\bin\x64\pdflatex.exe did not succeed.
+
+! The log file hopefully contains the information to get MiKTeX going again:
+
+!   C:\Users\MyPC\AppData\Local\MiKTeX\miktex\log\pdflatex.log

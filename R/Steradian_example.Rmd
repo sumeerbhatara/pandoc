@@ -1,0 +1,77 @@
+---
+title: "Untitled"
+fontsize: 10pt
+output: 
+  beamer_presentation:
+    template: "template.latex"
+    #includes:
+    #  in_header: "preamble.tex"
+    keep_tex: true
+    slide_level: 2
+classoption: "aspectratio=169"
+date: "2022-09-29"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## R Markdown
+
+This is an R Markdown presentation. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document.
+
+## Slide with Bullets
+
+- Bullet 1
+- Bullet 2
+- Bullet 3
+
+## Slide with R Output
+
+```{r cars, echo = TRUE}
+summary(cars)
+```
+
+## Slide with Plot
+
+```{r pressure}
+plot(pressure)
+```
+
+## Figures
+
+```{r, out.height="80%", fig.align='center', fig.cap = "My cat", echo=FALSE}
+   knitr::include_graphics('./cat.png')
+```
+
+## Table
+
+```{r table}
+library(kableExtra)
+data <- data.frame(Heading1 = c(1,2,3), Heading2 = c(4,5,6))
+
+knitr::kable(data, format = "latex", booktabs = T, align = c("c", "c"), caption = "My table") %>%
+  kableExtra::kable_styling(font_size = 7, latex_options = c("striped")) 
+
+```
+
+## Flextable
+
+```{r table2}
+library(readxl)
+library(flextable)
+exceldata = read_excel("C:\\Users\\sumeer b\\Downloads\\API_REG_WRITES.xlsx")
+dfdata <- data.frame(exceldata)
+#dfdata <- dfdata[, (names(dfdata) %in% c("#","API","Address", "Bits", "FW Ver: 0.8.0", "Comments"))]
+knitr::kable(dfdata[1:6], format = "latex", escape = TRUE, booktabs=T, 
+                         align="lccccl") %>%
+            column_spec(1,width = "0.5in") %>%
+            column_spec(2,width = "0.4in") %>%
+            column_spec(3,width = "0.4in") %>%
+            column_spec(4,width = "0.4in") %>%
+            column_spec(5,width = "0.4in") %>%
+            column_spec(6,width = "0.4in")
+```
+

@@ -1,0 +1,220 @@
+---
+title: "C Programming Tips & Tricks"
+subtitle: "Optimized, clever, and efficient techniques for C developers."
+author: "Quantum Learn"
+date: "2025-05-09"
+output:
+  beamer_presentation:
+    theme: CambridgeUS
+    latex_engine: lualatex
+    fonttheme: professionalfonts
+  ioslides_presentation: default
+  slidy_presentation: default
+monofont: "JetBrains Mono NL"
+---
+
+```{r setup, include=FALSE, warning=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## **1. Swap Two Variables Without a Temp Variable**  
+### **Using Arithmetic**  
+```c
+void swap(int *a, int *b) {
+    *a = *a + *b;
+    *b = *a - *b;
+    *a = *a - *b;
+}
+```
+### **Using XOR (No Overflow Risk)**  
+```c
+void swap_xor(int *a, int *b) {
+    *a ^= *b;
+    *b ^= *a;
+    *a ^= *b;
+}
+```
+**Use Case:** Embedded systems (where memory is constrained).  
+
+---
+
+## **2. Fast Multiplication/Division by 2**  
+### **Using Bit Shifting**  
+```c
+int multiply_by_2(int x) { return x << 1; }  // x * 2  
+int divide_by_2(int x)  { return x >> 1; }  // x / 2  
+int multiply_by_8(int x) { return x << 3; } // x * 8 (2³)  
+```
+**Why?** Bit shifts are **faster** than arithmetic ops on most CPUs.  
+
+---
+
+## **3. Check Even/Odd Without `%`**  
+```c
+if (num & 1) printf("Odd");  
+else printf("Even");  
+```
+**How?** The LSB determines even/odd.  
+
+---
+
+## **4. Fast Min/Max Without Branching**  
+```c
+int min(int a, int b) { return b + ((a - b) & ((a - b) >> 31)); }  
+int max(int a, int b) { return a - ((a - b) & ((a - b) >> 31)); }  
+```
+**Advantage:** Avoids CPU pipeline stalls.  
+
+---
+
+## **5. Check Power of 2**  
+```c
+int is_power_of_2(int x) { return x && !(x & (x - 1)); }  
+```
+**Example:**  
+`8` (1000) & `7` (0111) = `0` → **True**.  
+
+---
+
+## **6. Count Set Bits (1s) in an Integer**  
+### **Brian Kernighan’s Algorithm**  
+```c
+int count_set_bits(int x) {
+    int count = 0;
+    while (x) {
+        x &= (x - 1); // Clears the LSB
+        count++;
+    }
+    return count;
+}
+```
+**Performance:** O(k), where `k` = number of set bits.  
+
+---
+
+## **7. Fast Absolute Value**  
+```c
+int abs(int x) {
+    int mask = x >> (sizeof(int) * 8 - 1); // Sign bit
+    return (x + mask) ^ mask;
+}
+```
+
+**Example**
+
+```c
+x = -107
+mask = 0xFFFFFFFF
+
+return (-107 + 0xFFFFFFFF) ^ 0xFFFFFFFF = 107
+```
+
+**Works for:** Negative and positive integers.  
+
+---
+
+## **8. Reverse Bits in an Integer**
+
+\fontsize{9}{10}\selectfont
+```c
+unsigned int reverse_bits(unsigned int x) {
+    x = ((x & 0x55555555) << 1) | ((x & 0xAAAAAAAA) >> 1); // Swap odd & even
+    x = ((x & 0x33333333) << 2) | ((x & 0xCCCCCCCC) >> 2); // Swap 2-bit pairs
+    x = ((x & 0x0F0F0F0F) << 4) | ((x & 0xF0F0F0F0) >> 4); // Swap nibbles
+    x = ((x & 0x00FF00FF) << 8) | ((x & 0xFF00FF00) >> 8); // Swap bytes
+    x = (x << 16) | (x >> 16); // Swap 16-bit blocks
+    return x;
+}
+```
+**Use Case:** Cryptography, checksums.  
+
+---
+
+## **9. Fast String Length (`strlen`)**  
+```c
+int strlen_custom(const char *str) {
+    const char *s = str;
+    while (*s) s++;
+    return s - str;
+}
+```
+**Why?** Avoids function call overhead.  
+
+---
+
+## **10. Debugging with Macros**  
+```c
+#ifdef DEBUG
+#define LOG(msg) printf("[DEBUG] %s:%d: %s\n", __FILE__, __LINE__, msg)
+#else
+#define LOG(msg)
+#endif
+```
+**Usage:**  
+```c
+LOG("Error: Buffer overflow!"); // Only logs in DEBUG mode
+```
+
+---
+
+## **11. Zero an Array Efficiently**  
+```c
+int arr[100];
+memset(arr, 0, sizeof(arr)); // Fills with 0
+```
+**Alternative:**  
+```c
+int arr[100] = {0}; // Works at compile-time
+```
+
+---
+
+## **12. Ternary Operator for Compact Code**  
+```c
+int max = (a > b) ? a : b;
+```
+**Equivalent to:**  
+```c
+int max;
+if (a > b) max = a;
+else max = b;
+```
+
+---
+
+## **13. `volatile` for Hardware Registers**
+\fontsize{9}{10}\selectfont
+```c
+volatile int *hw_reg = (int *)0xFFFF0000; // Prevents compiler optimization
+```
+**Use Case:** Embedded systems (memory-mapped I/O).  
+
+---
+
+## **14. Fast Modulo for Power-of-2 Divisors**  
+```c
+int mod_32(int x) { return x & 31; } // x % 32
+```
+**Why?** Bitwise AND is faster than `%`.  
+
+---
+
+## **15. Static Assert (C11 Trick)**  
+```c
+#define STATIC_ASSERT(cond) _Static_assert(cond, #cond)
+STATIC_ASSERT(sizeof(int) == 4); // Fails at compile-time if false
+```
+
+---
+
+## **Key Takeaways**  
+
+- **Bit hacks** optimize speed-critical code.  
+
+- **Macros** reduce boilerplate.  
+
+- **`const`/`volatile`** improve safety and hardware control.  
+
+- **Pointer arithmetic** simplifies array/string ops.  
+
+

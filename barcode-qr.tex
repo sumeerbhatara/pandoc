@@ -1,0 +1,14 @@
+% This is an example document accompanying "LaTeX for Administrative Work"
+% See www.dickimaw-books.com/latex/admin/ for the book details,
+% including licence.
+%
+% arara: latex
+% arara: dvips
+% arara: ps2pdf
+\documentclass{standalone}
+\usepackage{pst-barcode}
+\begin{document}
+\begin{pspicture}(0.8in,0.8in)
+\psbarcode{https://teams.microsoft.com/l/meetup-join/19:meeting_ZmY0ZTI0MDMtODZkNi00NjcyLWE3ZTMtOGJhNTEyMmIwZmYw@thread.v2/0?context={"Tid":"031e69bb-7f09-4fd5-b2fb-fad3029509bb","Oid":"15904922-c8ca-4085-be80-6c42987d4595"}}{}{qrcode}
+\end{pspicture}
+\end{document}

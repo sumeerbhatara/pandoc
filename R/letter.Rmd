@@ -1,0 +1,30 @@
+---
+author: Sumeer Bhatara
+return-address: 
+  - 11, 1st Cross, 8th Main
+  - Srinidhi Layout, Vidyaranyapura, Bangalore 560097
+return-email: sumeerbhatara@gmail.com
+return-phone: +91-9448549223
+date: "January 24, 2022"
+place: Bangalore
+address:
+  - The Manager,
+  - SBI, Vidyaranyapura
+  - Bangalore 560097
+
+subject: "Sub: Home loan interest certificate"
+opening: Sir/Ma'am,
+closing: Yours sincerely,
+signature-before: "3\\baselineskip"
+signature: Sumeer Bhatara
+
+output: komaletter::komaletter
+---
+
+I have a home loan account no. 30637404010 and have additionally taken a top up 
+loan account no. 38458434210. I can download the interest certificate for the 
+loan account online and I need the interest certificate for the top up account
+for tax purposes. Kindly issue me the interest certificate for the top up loan
+account and oblige.
+
+Thanking you,
